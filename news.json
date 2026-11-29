@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:16:54.110Z",
+ "updated": "2026-11-29T23:28:17.243Z",
  "items": [
   {
    "topic": "5G",
@@ -7,6 +7,13 @@
    "source": "Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaE5tQThxcDNFMFhKVkhBdjE0MXczRnNaT2Rza1BkQ0NPYlZHaUNpemNVYzdQUUJoZ1VOVHlrY2JoZ2o0c1pnVE9SNWc5ZjB1QVg3VFdldWlIYkctNlhYd3lqbm5laTNWNzVwTHVZVGp4UmRUcE41c1VyN054M3pUVG1QVXNMdjJxWURXUWV5Y0FsVUdUeDI0cQ?oc=5",
    "date": "2026-11-27T07:11:09.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Private 5G, 4G LTE projects show strong yearly growth",
+   "source": "Computer Weekly",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVBVSVRuV21wX1MxU0FfWndjQVJCSm5SUHM2VW5UYXNIMWpITGszV2xWQ0tkNVJvd1NmazVrWkVWaUdKWE82RGZGUGRGV0hOY1BwN0JULW5UY0N6RkRHVlZNQTlZV1lVc3h4cmgyTlJwT3picklvM0t1eWVjd3NLeFZBTEJ1RHBib1AtTG9FOEZSenU4ZS0wZ3U4cmdrQTA?oc=5",
+   "date": "2026-11-26T17:26:32.000Z"
   },
   {
    "topic": "5G",
@@ -37,18 +44,18 @@
    "date": "2026-11-25T08:00:00.000Z"
   },
   {
-   "topic": "5G",
-   "title": "5G Networks (ASX:5GN) Shares Climb 7.6% as Market Revisits Growth Strategy",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSUY2ZkhFU3B5V2c2MEotLS1UZ01Xc2pZcmZ3Y2JVMlV6ck5MZ1gxWWU5SHlVeDBKbEt3TVk5RHZPOVhFOV9ZMU1nZ2NLckNyUFR5OXZoS0IzZUlBSVVBdGtuRlVpQV9EcHVQYmlBQmNJOU1VenM3VVB0QUg2YVRkNXNYNkJvUHFKeUcwcTFEeVNUTWNUaUpDTDJaYmtYUk9kV2NmYTRKNUVodTBW?oc=5",
-   "date": "2026-11-25T01:12:00.000Z"
-  },
-  {
    "topic": "4G",
    "title": "Get free Netflix, Hulu, Apple TV, or YouTube Premium with your T-Mobile plan – here’s how",
    "source": "ZDNET",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQazR3REpqc193bHhYTDNoZGNGcXNxUUtHQksxNFgwblVIUzFkU0lpbVNVZGJtNXZ4RWRuc1FpbXl1VUMwTklOcFZfdHB2d0s4eHNWbVNDMlpzNzFJdGRFaElUWm91bXF3MXBuYzdnRlRROXllWUZqQVZFcjFKR1ZPZkNVZWNmY1dZbF84MGx6VTczOUtPTV9vVVd3?oc=5",
    "date": "2026-11-29T03:13:24.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Best 4G Security Cameras for Homes without Wi-Fi",
+   "source": "Analytics Insight",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVB1eHljT0NrSUpCblVaRnFoanNYdzRMd3htb0RNOG9ock9UbHVfN3VqY090MVRSZnNNSEF6RXYweUFiZ09GeUpsbFc4aTRWS1dlV1hDanp1Z2pMRGRteWQ2X0pFSGJ1WVZXNmFhbUhhTldIRmstOTZ5azE5c1FPLTJFMU1Xd183LS1KeXBrZEd6VUHSAaABQVVfeXFMT0xIbVlvZWRhN1JMLTRJZndkXzMzdTJXWk5fQS1RMnF0TVR3Z0JETHl4YlM2a1kwWkF1RHJnUnJtbFNtSnZsWGhTYWJwalBGVEVzT1dVeHlieWpUQ2JrZ3kwVlRDNWUwOExyaU1kLUszRTFZeUMxNkluZ2RyRThYOG1Neld4Sjg0ak9YbXE0OVNlOGVPenhKU1hWbzJtVXdjOA?oc=5",
+   "date": "2026-11-28T19:30:00.000Z"
   },
   {
    "topic": "4G",
@@ -79,24 +86,24 @@
    "date": "2026-11-26T16:22:15.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Spectrum concessions to fund US$37mn Dominican telecom plan",
-   "source": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQenZZT1hPTzZqSUgzZ2prWUxHNm9Fd21yS3RuTHBNVTJJYm81VnlxVEs3UzlmTGtWU3Bxb3FmWktMQ1NFcnRjT1BOU0ZMaW1XeVUxdUU4WlRHcnhiNkExNzFoV1h0MC1YT2hoQUZuVGZCNTVPWmNsaVgwOExPUDZzZGtJc1pIMG9Cb1VSMWFhS2xRTktBQUxVYQ?oc=5",
-   "date": "2026-11-26T16:22:15.000Z"
+   "topic": "Optical fibre",
+   "title": "Africa's rural internet expansion depends on making network investment commercially viable",
+   "source": "TechTrendsKE",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Fc3lyTURjUzlEYnp1WlBYbTAtUUxXakc4TTk3anIyWEVlZUxheDVHX0JoOThxX2ZYTE9ULTlwLVFoREpMWGcyXzFoQ3ZGa1BUNHF3YWVyMk5Ec1I5bF9RUGpxdXlIWDBTRnZwOXpYV0U5UQ?oc=5",
+   "date": "2026-11-29T16:55:17.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Fiber-optic cables reveal hidden secrets of small earthquakes",
+   "source": "The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEdJbm0xWEloamhtck9qV1NCUDZvVWx6RjRyX1RDcjRZZ1pMOWh6Vlo2NHdtOWwxQ2hab3VTZER4NTBxUjM2MjVjOVdPR2U5X0ZRYW9ncl83NGM5YzZCUmNvRHZGd0JNb2ZCcFJkSW9XTnlEUDJZbEpnellWVHJpZW1zZll2QlZ4d1ZkdWlYc1UtWEZua0p1REtyMVJ2U1ZSaW45ejFiajVJaWpBSkpuVmJLaG7SAbQBQVVfeXFMTWhHSW5tMVhJaGpobXJPaldTQlA2b1VsekY0cl9UQ3I0WWdaTDloelZaNjR3bTlsMUNoWm91U2REeDUwcVIzNjI1YzlXT0dlOV9GUWFvZ3JfNzRjOWM2QlJjb0R2RndCTW9mQnBSZElvV055RFAyWWxKZ3pZVlRyaWVtc2ZZdkJWeHdWZHVpWHNVLVhGbmtKdURLcjFSdlNWUmluOXoxYmo1SWlqQUpKblZiS2hu?oc=5",
+   "date": "2026-11-28T22:00:04.000Z"
   },
   {
    "topic": "Optical fibre",
    "title": "Fiber Optic Network Reveals Two Stages of California Earthquake",
    "source": "Demokratis.co.id",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Y2FNYjljN2docDlMa3NxdzdOS3pFUmJlandKVXNDSEczZjN0U0pyWkhBZzRPaHpMM0o1WXhmSDFYSUhqWXZxR2JGNlA3NkJPMVBFSlg0bmJNcVZ1RDhyZXV6QzJhcUVKRXc?oc=5",
-   "date": "2026-11-28T17:59:00.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Fiber Optic Cable Reveals Two Stages of California Earthquake",
-   "source": "SuaraGarut.ID",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzQ3Y5c25LWnVUYWVMblpKNEsxSFQyeFNXSlN1UzFWODdYVnRBOHhfZzZlWjRqb3dGZ2JqeG42M1VNVmJEeHR2eEZoSGtDLTctNmtKU3lrMDZTSDZMNWg0WDBYVzZhQQ?oc=5",
    "date": "2026-11-28T17:59:00.000Z"
   },
   {
@@ -108,24 +115,17 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "HFCL Limited Stock Analysis, Defence Push and Telecom Infrastructure Growth",
-   "source": "Telangana NavaNirmana Sena",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU1E3WW94aXF3WVZ1dmJBUzVhYzVQcXhrUFU3aVJLQlhsdmNvNU0yWEdaVTMtaDhkS2o1WFQxNVA1QWhSMi1neUJiU0REa3hYbHB0WndqRUxnZHptX1FxNTdFMkdzZkF1TmhvT0FWN05KMWppOWsxTVExU2xMTS1YbVlES19NTVp1bGEtcXJuMlhpUEJFWGtYQw?oc=5",
-   "date": "2026-11-28T13:09:22.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Fibersmith - Rural Broadband Engineering",
-   "source": "yespress.io",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2amVJTGJzdHlXNTN6NURmQ3BwTThWcG11RUZqR2Fwb3pocGhPckNzTmE3dnkxb2NsRjYzRV9vSzNhUHRh?oc=5",
-   "date": "2026-11-28T08:00:00.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Rostelecom expands fibre in Rostov region and Komi republic",
+   "title": "Vodafone Germany adds 78,000 fibre connections in October",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQi1RRVR6R2lSZm94MDRkWTY5THhHejZQZmRqN3pnYmVuSXhSYl9SMXliSnh0aE1sc1h5c3EwVUY5WmMtSGt6eFhKRVJCNjJ5SWJySFMtU0xQOWRVN1lKcWU5dE1nWng3NTJNZjZwemkyMG5kd09oQmNIZ0VCUHkzNDNQbThrNmhfdUZtRlJSeWlGQWI2VXhTaC1IVFVTTi1pYkoyaQ?oc=5",
-   "date": "2026-11-27T13:26:19.000Z"
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMzZNN1NQOGo2U2hpR2RNRmJTbXkzbDhPUzlYdnYyZnVfWVNIajBpQUZmcENfNGJDYWttTUZ6ZmxPWXAxc2lQSklVdng3MG1UaFVBNC1SaGMyd1Z4bDdfQXd1OEhkNWZJOUJ5WXdOcUMzd0J2ejJZREF4d0VUNTdpMUhyVWJtSTNvRE9ucVQ0TXpsbFl4SlBaNXc5REJLakQ5?oc=5",
+   "date": "2026-11-27T13:11:21.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "SoFiN advances fibre optic sensing for smarter critical infrastructure monitoring across Europe",
+   "source": "CBN.com.cy",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYWdjbzNGNElzcE5RZEd5MVNGQXBfejMzLXh6SWcxbHNmb2lNYWFqdlNEemIwZ0syZ2Fycnc0aUVqY0NkM3BYb3ZmN3R5MDFDZFh2SEFnbE9oTTI1eGJqOEg0VkxGQTVvZlNjY3UzR1FiUmp2YW1OVjRVTG5rQ1VIQ1RHQkx6ZmJZTWdtN2NQODlFQU5HR3l4SjJkVTBpMmpOOXlycDliQ3FCV0g3bWVZNl9ydG9FNVV1WTRiYUx1cGRxYkh6RmJ4Y0NfOEl0Zw?oc=5",
+   "date": "2026-11-27T08:01:34.000Z"
   },
   {
    "topic": "DWDM",
@@ -143,24 +143,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Prime Minister Shri Narendra Modi Inaugurates 10th Edition of India Mobile Congress 2026",
-   "source": "www.pib.gov.in",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVdpYkZweVhFYU03b09EaXpMektyaEdDWGNEcVlLaHMwYVIyeUdNelRxRnFBVmp5aEFZSWMySnJ1anNyVW5NcUNTUkNhYnlZbFV3bUF5LXdITjVJa0lETUZVNElXRm8wTnZ4bFZnZlV1eTk3QmdLY19WTE1LdDZQb1lRNA?oc=5",
-   "date": "2026-11-27T17:47:08.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "What’s up with… WhatsApp, 6G testing, China Unicom",
-   "source": "TelecomTV",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzA0X2lQMXZYUWZyYWF6MlVudW9MbG9wbzUyYlRidFFyWVplVUcwZk5TWXVMMlpRdVBhZ0d5OThFUEJRcElOTV9GVF9mdUVEeHQtVDlYeW11ajZwMUJJcVR4a1IxQXQ4djdJbU1IU1IwUXItanpOeUxWdFpOV0RxYmNwS3pIcGQwbjBuZ0cyTUFwSjE2RzR0MDM2akY1SzN3Wk9YTllMcS1YSGpIcXJpRkFSbVd2UdIBuwFBVV95cUxOd3FudFpiWjN0RFdRMHczVWxMeldaRDlOZ2N5bExYWWlpaU8zdjh2bHRQZkVTZXNweUlqY2pOV0ZpQllSMkZkNC1Zek1aYVJQc2hDTFFkVzFpTFlCVndJVEFGcVV0R2lzZTUzSHZaVHo5YXhzajA3cDRjQnR5UWhqVXZjTERpTlNKX3VCZUxFTmJrZjNSV3cyVW1LVnpTNlM0eWZMc1R2ZGNhVVN3VmFhOW5kd2RPVVFibThR?oc=5",
-   "date": "2026-11-27T15:56:35.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India Endorses Global Call to Action for 6G Leadership and Security",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
-   "date": "2026-11-27T06:42:57.000Z"
+   "title": "India joins 24 countries in global initiative on 6G technology | Akashvani News",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-11-29T21:13:50.000Z"
   },
   {
    "topic": "Innovation",
@@ -171,24 +157,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "China launches 6G trials across eight regions, eyes 2030 rollout",
-   "source": "TechNode",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFdCVFA4QVprZ3ZjWGJBa0lwV1Rhc05kdm05SjdoS2h3dm9kVXJzbEtLM3lnTHRjY0lIRTJ3NFpvbDBVR1dyWGdTdTlZT3VIcHh5WGZqX1J1Yi14VmhCb3N5UWFFdDMtZXdMaHZpckF2eTZLZFhTTFJSb2NXUjdwZVhDaHJnLUtlLUFkTHpNYVkxSjZTOWhmR25VZkw?oc=5",
-   "date": "2026-11-27T03:28:08.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "China launches 6G pilots in eight provinces to coordinate its development",
    "source": "Foro3D",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmJqcDdIal9mZENBMmJOblE5SW1ZSUpHNFN1NmRVM0o3MVpqenhXZGlHRUtGdXVsNzdjNm5xbUptdXZNZHhpU3ZlX3JsVGdwc25FZ2VBR1oxUXZlc2J0OTk3dEhzQWNDczJydXdkSEtaUHVIUzl6ZHNOZ1lnNFlvdHh0YXNOYnFaalRmWTNNdFpjYTlOZjZmdDBMT3ZEVG9XQ1cxZFdpS3AxblZzTG9iSGRB?oc=5",
    "date": "2026-11-26T11:04:41.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "China unveils 2030 roadmap for next-generation communication networks and 6G development",
-   "source": "Dimsum Daily",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd1RPc1NPQXgtS0Q2TDRLb2V3WEF5M080YVpSMkFMN2lrNFVVWjF5U0h4VkZfSnpMdW5YbTUtWGRMOFdRVWRzaWwxVHEzNF9DUmlqYlhEYnVxTzBmeGZ5T3FPZWtvcXRTSzFiM0RmeXJfd2d4SExDSE5iNFB2UW9iaTRmSWhwOXJoZF9jUjM4b0lCdWd3S2ZLUTd1S1JEcGFjMDU0WkpVLWhnVWs4YlhrYTJhb05wbTQ?oc=5",
-   "date": "2026-11-26T10:20:23.000Z"
   },
   {
    "topic": "Innovation",
@@ -199,17 +171,45 @@
   },
   {
    "topic": "Innovation",
-   "title": "Tanzania seeks Ericsson partnership to advance its digital transformation, telecommunications",
-   "source": "Daily News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGlhNFBEZVoybGpBdWlMUHBpWlVCOFNQcURzMmRJZ1hFVVhMdDloUVlvWVloWGxLWHFTekcwTTJxUzVDSFNIZWhEWmdTaWVDcy10aHc2S21vSlgxTE9uSm9YU3RHcUlLbElkZWw1aktSR21WNk9ObjhfSVM2dVBkQTdfTUJIZm5UckhSa1pIckdIRzcxVkYzTkxNTkFTOXF5R1cxTWttRkJzLVRHM0VCeUFoMmpnR053?oc=5",
-   "date": "2026-11-26T09:31:59.000Z"
+   "title": "China unveils 2030 roadmap for next-generation networks, eyes 6G rollout and computing power expansion",
+   "source": "Global Times",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OQ2hKQkdONVZfWG1IUTFDbU10Z1ZLdFl1cktVT055d2lYY2JMTVRROEdVQTVxcml1YmdLZS1EYl82QmR1aTUyMURmSGV0VUtMeXFZQlBNcm1QTUY5QnlwMk9n?oc=5",
+   "date": "2026-11-26T02:05:00.000Z"
   },
   {
    "topic": "Innovation",
-   "title": "China unveils roadmap for next-generation communication networks",
-   "source": "chinadailyhk",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42emJRcGFXakJ6Q1NrLUwzQXNrQVlYenZtYUNKa00taUVpbEd6ajFIYlkweFo5UG8tUHUzdmhWMHFPWWp0ejY3U0hKczJka3RvUEpCckdFUWI?oc=5",
-   "date": "2026-11-26T08:20:55.000Z"
+   "title": "China launches 6G pilot program across eight provinces as standards work enters final stretch",
+   "source": "digitimes",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNnJaaTFuYWo2eFFva0t2U3daWEJVZTRYbjJ6UDU5MDBsY2Vkb1F5WHRJN2MzNGp3dGszajRldW55R3JhRnVGUW4zT2FyQnA0V1RFYnhOVzd1VlVrZlBDUVh4STdPZHd0THJhbWNLM0hHdkRJSFVuYUJqbnl5MDk5RFJjWlp2Zkw1Tnc?oc=5",
+   "date": "2026-11-26T01:54:06.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "KT, LG record upload boost from potential 6G tech",
+   "source": "Mobile World Live",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYVVtUmxQQndNakJzNjdQSGt6Vk1pR1pTaDRYVWNDUzhldG9GeHFwcEVEZG96ZGZBNUxDN0JyY1plZXQzQ0xNaEQ0NTNrcHYwOGZZeFZCbHdwN2J5MkZsUFV5RUVTcXB6NVNkSmcweHVSX21ydHE5WHphLUVack1MRGlFaEVVaHRsOU4xbTZhd1E1SUwwSld5UWJB?oc=5",
+   "date": "2026-11-25T14:56:38.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Global 6G Declaration Unveiled in Shanghai as 30-Plus Organizations Build Integrated Space-Air-Ground Ecosystem",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9adTRYU0pXemVfaWg5bzNyYTlOTHJJd0xQdFZ1Mk9hTXhpdFRfS1RGcVI2QnM1R0FmbFcybXp0eXhOd20tVTRnQzdxdzYtaVZqM0lEckZKV2lXWTlkTUtEaUlnb3h4VDNkUzJIZU50Tjh0N01NSXc?oc=5",
+   "date": "2026-11-24T18:15:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "China launches 6G innovation pilot across eight provinces and municipalities",
+   "source": "China Daily",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hb0pfbV9rWVktbVVqZXNhWXlPUkdWVms5bzlrX2tNNWRnQVhiWnJfemxsdjZRNnNBTVNfNmlZRzZZdC1SQmtCckZIUEl5ZEtCUUp3ZUZ4eXZXOGhNNDAzSlhZTjB4a0ctNEh3OVljV0NFZS1NODdPTkFwMF9VUQ?oc=5",
+   "date": "2026-11-24T11:40:12.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "China ranks among global leaders in 6G patent applications",
+   "source": "Xinhua",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xbzN5QWlZbFNCZ3o4ZlhYVWM4alBpei14Ui1fc0UwQjMzRkdkTGhyWjJXQlZMdVYzdTktRHVTWnloRnBia2YzYk0xZVpFbzlkSUtnVkx1ZWlMZWJ2U2xDZHpjNVZ6Q1JiUV9tYWFUNUotdzZ2MUpMcVRsamI?oc=5",
+   "date": "2026-11-24T10:45:15.000Z"
   }
  ]
 }
