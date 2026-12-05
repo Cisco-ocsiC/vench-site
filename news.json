@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:57:17.366Z",
+ "updated": "2026-12-05T12:51:59.869Z",
  "items": [
   {
    "topic": "5G",
@@ -10,10 +10,17 @@
   },
   {
    "topic": "5G",
+   "title": "Enterprise Networks Grow Through Acquisitions, Fibre Orders and Services",
+   "source": "Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGc3MlFwNmMwd0lCbFRyUUs0NTc0Tmdicjl2Uk9jNkRxRGhlZ1pMNThIMDBsZVNyRnlOekh0bXlDa0ZuV0V4TzN1b2twamtYYjZYcEc2d1JtZlg3T3NwVUg0SVRZX3MtQ1BNWmlvcjVnRF9hUUZQRC1GZnBxSld2NTFaUWk1aVZMdDJ2MzlBMExRY19DaUhWYXlHWThwMGJZNVQ3b2I0R1VDcXgxME5F?oc=5",
+   "date": "2026-12-04T06:08:00.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "TPG Telecom forecasts lower depreciation following review of asset lifespans",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFhGTG0tMzVmSXFLSUZrc21qMFpDcDR6eWhpT3dRcl9vX2h5Q05kMDFUQXdoaFBOVXA4ajZsNDBRRXB2dFVpX3dSUzRSV0RCSnpKcjZsZ0s1NVZ2cXExdkpwOGxWelZnMTFubnhYNnI5YWZQTVh6QTNxVWJtS2ZEVENkQTd3X1ZXWVhiUkxnbkNQMDdMRnFua3NIc1RZMmpXQnBRVWs5azIzRFB6OVI0dDlpamM3dmwyUnJV?oc=5",
-   "date": "2026-12-04T05:42:41.000Z"
+   "date": "2026-12-04T05:40:02.000Z"
   },
   {
    "topic": "5G",
@@ -37,11 +44,32 @@
    "date": "2026-12-03T02:37:00.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Why Is Telstra Group Limited (ASX:TLS) Returning Capital Through a Large Share Repurchase?",
-   "source": "Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSnkyeTI5bUtHakZqT1ZGRFV6YnZWRXItTmNjQXZtaEVOWmtZdUdxQ3pJMnA1UWVySjRQdDZmU29UejhYTFZORGJSaGV1aU00X2hPUjRWbDBUNlJZR3pFWDBOUWFXVm4wTHM2dElkQURsaDl3b2p2ZVBNN2QzNk9wUlZXWmx5NEhzLWVTblV6QUpnTDFNOE44V1U1cnJ1MHVtUWthNW5DVzlXajdWamJ6dFRaSkY3amdsVUR5Y3pvR3R1MV9NQThkNDNrbklKemdj?oc=5",
-   "date": "2026-12-03T02:35:00.000Z"
+   "topic": "4G",
+   "title": "4G Modem vs 4G Router: Technical Selection Guide from a Wholesale 4G Modem Manufacturer",
+   "source": "openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ2N3TWVpTUFiWEo0eXNibm9ySTh4U2FoV2k4R0R1WTdiSll1UGdlUE4tVExpWm85ZzNEbDlWOEg5Q2pfOTBzbEdlX0N6SkdqODVSSDNkSzA3WEVVcHZvbmdLRHlsX1h6Slc5cnBoZXVJejhyUkY1eVZNTk5XM203akJHTFVGVTRaX254ci1Td2d1Y1ZwV2NfWHlrQ0pQVUFDc1E?oc=5",
+   "date": "2026-12-05T08:24:03.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Top Rated 4G Lte Router Factory: 5 Reasons E-Lins Delivers Unmatched Dual-SIM Reliability",
+   "source": "openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjE0Vk9oa01ybkFvQll4a000RHo1S3BiNmJNbVhjamZYemZVOUJjNUdtSmlJMDFNMW9kUmJ6WnFOT0ozT1BrVzNSYXFjeGhINldiWU1GU1R0TGxZZkxLNF9OY1l0VmtOZGptbDhjMFpENGdlYk9LQmRrOWJZN0tZbEdoX3ZtZlpiYjVJaHBvXzdIZkdhUnNYNA?oc=5",
+   "date": "2026-12-05T08:22:04.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "4G Users in Nepal Crosses 1.7 Crores, Ntc Reigns Tall",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SEtnRnJxRlJJX0ZuNkV6ZzAxNmoxYU5HQ01QUjZBcmJGcGM5WkFMdjVEVEd4bjIxSGczb05KZTQ3b2h3dnMyUDhZWUpob3NVUElGbzZMQVNrZE0?oc=5",
+   "date": "2026-12-05T08:02:44.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "New Industry Buying Guide Highlights the Best 4G LTE Dash Cams for Businesses in 2026",
+   "source": "openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTWxXYlgzamlhX1pKUXMzX3RucnpzNlRLTXZRSmZ1T0hNZzZMYlhLd214eEtYMGl2eVlUVmZvQ3FaSHEtMmQzSUt0TmNoZFUtbzE5WUl5aTFIYkcwSG5SVDNxQWF5cGRISTNCdldUb2tUSnRfNXQtdlVRbFRpa2lyVkQ5T2o2ekhvVTFNVzV4QnNXdUdyM3BUNHhZX2lhNDg?oc=5",
+   "date": "2026-12-05T04:40:05.000Z"
   },
   {
    "topic": "4G",
@@ -56,34 +84,6 @@
    "source": "Data Center Dynamics",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2s3dldIbWpTXy1faUV4dmw3OG1LN1prWHREWGNWam9xc0FqZnZkdHFjS0FOTzlHcGhRWF9aVlBfT0o1T2ZTVFVWak0tT3k3ZVBoOHZPZFFpc3Z2aGdDQjlmdkFvdDRTZ2twRHhkUl94Y01DTGVhTzVpWlowc0lNcGNDRmwyQzFGVFY3dUFDSGxxazVIaG5wNUZxREQ0bWFYUE0wd05tSkszd01DX3JidUdkYThlZ1Rn?oc=5",
    "date": "2026-12-04T17:02:41.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Viavi confirms site spacing rApp works with Samsung non-RT RIC in 5G, 4G networks",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV2FyY0J2cEtRcFpyZTRkRFV2cUxtbFl1M0dZVW9ucmVtZ0xMU01mNnNEZVNmV2FCRXBlYXVaV1ZYeWp1enc3TlcyV19tUTJZc0dEbDlzZXM1bUZWOUstVjZWcVNyS2ZaSDBxeFR4UjhCWTJzWkJZNlQyblRoUGhsdXdCQ1ZlRGxqMWpnUjZYUi1lVktZbW9SNWI1eHlkTVhBSnlfVk03amZra0NMTEI4Tl9SOFpjRVlqR09PcXZWVVI?oc=5",
-   "date": "2026-12-04T13:55:59.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Swisscom, Sunrise, Salt plan to take part in Q2 mobile auction",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelVZdFl0MHMtT3BsTlRwdkVlVXluOEFFMHZXM0FHdUEzMjQ1amVfR0RWRkMtUFgzSmRHeUNNWWlMNS1fRmRHczFZRTlkY1FlcW83cE5RaWRUM1VLYk1CbkJaUE5BYVZucGtleWlrMHNLZTFwSFJpS0ppNlpIcW9Gc3hzYk1MTk1tOEE5a2xvYnczTEljYUk1TUtsYUtZLUtZc0JoSFp3?oc=5",
-   "date": "2026-12-04T09:59:32.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "French operators boost 5G coverage in November ahead of 2G sunset",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMV9BVFNDaFE2QUpBSm8wVloyQ3JtVmVKWVJwenY3MVp1V3dDTFdTMHd5TGVZZDlLNFBkeC1lakNpWkhET0RDeEQxV3JWcTZReC15ZGhYZGF4cUswZVB2SVB3WnpEeGl1OEUxSlk0ZjBVTC1mekNwUUtGcVhpUUd5eGh3cmZIYmVmRXNTUTFSRUZ0RXl3WXJsQThFbmJSQmp2MF96Wl9RWXptSGJr?oc=5",
-   "date": "2026-12-04T07:58:51.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Are We Already Setting 6G Up for Failure?",
-   "source": "Sebastian Barros Newsletter",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yZmUxUDE2NUEtVXAyMW5IaWRyVjNqeV9rYVBITkpRNXozVFJodGlkd0liQ3AweDRRT25aLUE5anM5Q2NkQXZGNTZ3WWQxVXJQNEN1OWtIcnRsT3JfN2tTLVlfaFFmWUZSTUVxM0pfT213eWxCNVVhMVktSQ?oc=5",
-   "date": "2026-12-04T03:47:06.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -129,17 +129,17 @@
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks Q2FY27 Results: Loss narrows 32% YoY to ₹208 crore",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVMSG8zcXBZdXB6MjRkYnBSSVBDZEZsWHJFOVpleFQ0VmZrMFJVRngteFhzblhBVDV5dlZHSGM0VXhaY09SOVRiQlNGQXVUcmd4Nzk4WmVyR2ZaQWFwc2Z3dk1IWVQ2eXl2QUZjaEktbHVfSDhvQ0FCLUtVZ3dGOHp1ZFV1bHRUeXBkTllwRXZudUNLNHV4Sm85N0FyT0hqaG5SWWJfLXVZcFU0WXQ4WE9uZE8?oc=5",
-   "date": "2026-12-03T19:18:53.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "AI Boom Drives Optical Equipment Shortages, Lead Times Hit 18 Months",
    "source": "THE ELEC, Korea Electronics Industry Media",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vX25yd0k0Y0tTTkhxWWhybV9kUENBRFRVZlBNcjRUaDdZdXJTVEd5aWo3QWdrSUxjTkd2clF6SHZWS2lUVkRyRjd4V3BEcVBoSUpKLTZKWEx1TmswYUxET2xlT1JGOGc?oc=5",
    "date": "2026-12-02T00:21:39.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Launching a competition to find 5G application solutions for students.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVzBWTzE3SzU3U185ZnlSenJZUlR5Ui1XRWx4aEVGYTNwbWRDUlpJdWxPNWZaQ3hkQ3RzemtWVi1WQnBjQUtfdGJYaVdvdjdzc0RIUVIyS2gwc3lfWVJhUzFNZ25HRnpPQ1ZlOXpsdTk5NF8yeGRSa2stT2NOczJmdFBOTFctU19GenNOcmdtQW1FOHlaWVA0aGF3?oc=5",
+   "date": "2026-12-05T08:33:58.000Z"
   },
   {
    "topic": "Innovation",
@@ -203,13 +203,6 @@
    "source": "BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sSUoxV0NCX2NneFU4bFVjeU9PTEYxU05vZl80ME1zeXlwdG1IX1hRQmVOWS12eE1hbEs4dlczZHU4elJRMDI3c3NDcV9QVGpCajU2NDBNWi1XR3ZlUHhBSkUyNVhWSmxqSVBMMmdRS19weHIzMmc?oc=5",
    "date": "2026-12-03T23:25:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India joins 24 countries in global initiative on 6G technology | Akashvani News",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
-   "date": "2026-12-03T23:11:01.000Z"
   }
  ]
 }
