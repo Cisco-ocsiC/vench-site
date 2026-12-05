@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T22:51:59.402Z",
+ "updated": "2026-12-05T03:57:17.366Z",
  "items": [
   {
    "topic": "5G",
-   "title": "Enterprise Networks Grow Through Acquisitions, Fibre Orders and Services",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVGc3MlFwNmMwd0lCbFRyUUs0NTc0Tmdicjl2Uk9jNkRxRGhlZ1pMNThIMDBsZVNyRnlOekh0bXlDa0ZuV0V4TzN1b2twamtYYjZYcEc2d1JtZlg3T3NwVUg0SVRZX3MtQ1BNWmlvcjVnRF9hUUZQRC1GZnBxSld2NTFaUWk1aVZMdDJ2MzlBMExRY19DaUhWYXlHWThwMGJZNVQ3b2I0R1VDcXgxME5F?oc=5",
-   "date": "2026-12-04T06:08:00.000Z"
+   "title": "5G SA Cuts India’s Loaded Network Delay by 39.7%, Ookla Finds",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VYWh0WGpWV1pVMEd5enlqT1BkTG1VUW1JUW9lZDlfT3cyU21NOEp3STRraGNvbDk4TW5aTUlGWkJGdzB4TTBkU3M5WU82WEI4QjZKWVpuODAtZHNqZ29TN0tITDRkX21qSGpoN0VSOA?oc=5",
+   "date": "2026-12-04T14:20:54.000Z"
   },
   {
    "topic": "5G",
@@ -45,6 +45,13 @@
   },
   {
    "topic": "4G",
+   "title": "PTA receives over 30,000 telecom service complaints, NA told",
+   "source": "The News Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3ZMUnZETW8yQTYxTHpRdDFRNUUwTXVBREVuNTJVMFpTWDJrQ2RFUGkxVHRXOWtYVFYxcS1ZWUhWQ0FGMVFrWENvWmJZUG4yWGlMR19UY0hWUFBNQTE5eWl1M2Roa0drNFZGNGNJQjVJMmUxNV95R3htcnlVSlozU0pPdnozSlFQUm9iNEVjZ0M4QlRPbVBYc1Rmb28?oc=5",
+   "date": "2026-12-04T19:00:00.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Network responsiveness in AI: A look at North American mobile networks",
    "source": "Data Center Dynamics",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2s3dldIbWpTXy1faUV4dmw3OG1LN1prWHREWGNWam9xc0FqZnZkdHFjS0FOTzlHcGhRWF9aVlBfT0o1T2ZTVFVWak0tT3k3ZVBoOHZPZFFpc3Z2aGdDQjlmdkFvdDRTZ2twRHhkUl94Y01DTGVhTzVpWlowc0lNcGNDRmwyQzFGVFY3dUFDSGxxazVIaG5wNUZxREQ0bWFYUE0wd05tSkszd01DX3JidUdkYThlZ1Rn?oc=5",
@@ -79,11 +86,25 @@
    "date": "2026-12-04T03:47:06.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Cheapest Truly Unlimited Plans on Verizon’s Network",
-   "source": "Clark Howard",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR0ozdnlMSEIzelRJSmI5Rk5BbzN0bnp4a2c5M2tjc1VsUGx4YWtUbGJNNUNEcVI5SzB0bzBsR0d2Z2tjSnlwTlRfZVBVOGNHQ0NmSy1pZkI2WE9IN0FTM0tVLVEyQW5EZWYyaTFNOC1vSjk0R3k2bmxxQnZ0N3k2ZFZQaw?oc=5",
-   "date": "2026-12-03T16:38:58.000Z"
+   "topic": "Optical fibre",
+   "title": "Govt to expand telecom infrastructure, NA told",
+   "source": "Business Recorder",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xLVZpVnBURE5FbDRlQmczc05jV0g1Y0M4Ulk3WXFORGJURDl4YzdZNVhaSlFTXzRXQnB6OTRlVXlhd0xHYU9IRUtqRHdXcS1lTDhSMEhn0gFWQVVfeXFMTjEtVmlWcFRETkVsNGVCZzNzTmNXSDVjQzhSWTdZcU5EYlREOXhjN1k1WFpKUVNfNFdCcHo5NGVVeWF3TEdhT0hFS2pEd1dxLWVMOFIwSGc?oc=5",
+   "date": "2026-12-05T00:10:47.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Glo Partners NCC for Telecoms Campus Conversation",
+   "source": "The Boss Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3hQWTctbi1XZFdveGNkcmdLa2VXZDRJZlZNQ1dQS1ctdHlINDRDYmJ3ZzJsUVV4R1VCNGFvcElOazBzQmZpYXZOakpZaDk2NC1NRkhtSFBLcXVOX252NkhFU2o0c3BEUHRSWmdldlNkSFg0R3VMQ3lLMndLNmZDUUE5T3pWMmN3NW5ncVhrYkRoNVE?oc=5",
+   "date": "2026-12-04T22:49:49.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "USF extends telecom coverage to 38.4 million people in over 120 districts: Bilal Kiyani",
+   "source": "| Associated Press Of Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0pkREhYWVEwTi1wNlU4OUlkYmVhNEdQdmZTaW1aTmJIS1hLZFQ4QkZCeFp6QnJzX2pWaGdJNjBTbW9JcG9uUDZKdlFYODYySUJBMmpRNGpVbjFNZS0zZUlsUGJJZFRBaVZzSmFYSWY5SGJXY05DeEU1eGk1ZUJEdlNtRTdkOERJZ2tSSDd6V25SQ3hIdDlPSDJXVEN0cjBTUG9pQ1BoTFN5QVFOOFkyQ0Y5RjZKNjlNZFZV?oc=5",
+   "date": "2026-12-04T21:35:12.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -107,27 +128,6 @@
    "date": "2026-12-04T09:04:26.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Glo partners NCC to enlighten students on telecoms consumer rights",
-   "source": "The Nation Newspaper",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM3RKYlJuM2prRGs1NEJMb29yenZ4bVRoekNIX0ljdW1mdXRaaDg5dmdEZXhtVzB4MVliSm1sZ0k3NHJ1T3FFdFY0TjNrRi1MX0JZSDExRXkwbW1lakFkVWVVOE5kWXpvMzdiMWdzS1B3OS1PNkUxU1ItOFZKOVgtUEotMHc5M08wSHBVNDdTVkVXMmhnanBaUVRZSHNRQdIBowFBVV95cUxNN0k2Uk41d0NtQUpaY3NPQVNfLU9tVHEwZkRiSkhlMVZONDRZeExxVnNtRkNMdEE3S0xsMzNuQkpxN2RhY2VQTmhCaFhEY2ViOVVfTnNkR295TTJwSk5wQmo5c0dkRm5kUXlsYmp6NXNDOW1ZSnotdXB2WlRVX1V0YnpKNk00dWtRZ2RsUjdyTGQ3aUlLYkJwdldmU1dnQU02Mjlr?oc=5",
-   "date": "2026-12-04T06:20:04.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Nigeria starts work on Project BRIDGE fibre network",
-   "source": "Developing Telecoms",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN2cwYkFocXNCU1hMRXB1bnNpUDNXVG14ZERvclIwZ0ZkdGFlTTFmUG9NZ05BeWRmQkdMTWhoWVAxVnpVaFo3dnZsaGZMMmp1MjBpbkF4Mnp2TWZ3d1g3V21ESEtZMnhzT3IwRXZMWWN6b3RGbVZNVmMyQm02U0xTdjhOVHJtM0UteE9UbTdyT2RnZ2ZFbHZUMVpLNkdPS0x6RUpLTldXRnNXbjlJaXV4dGFJMnFxb0NxTjRIQ0phVkNxQllQTGY5cUNKTnBKTUJ0?oc=5",
-   "date": "2026-12-04T04:29:48.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Rostelecom expands fibre coverage in Yugra, Khabarovsk regions",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2JCYllyVFdOZzJVZE1DYm44cHFueXBuNDVJa1RUTHBPMkhUX1FBbk5kUmoyWUd1bzlEelBQZy1TRGtlNFdPd1dFdmw1ajJTLVpfUVBRQnFoT3J4eG1qelZhQml6c0lSdlNDcnlqRVVSLXV3LVFqazhZMzhVUGtzSlJLMnRvUXFGT0h1aFlsbnhtVjFueFFESk9xR1ZOWjZRcEZKUlRzYw?oc=5",
-   "date": "2026-12-03T16:09:46.000Z"
-  },
-  {
    "topic": "DWDM",
    "title": "Tejas Networks Q2FY27 Results: Loss narrows 32% YoY to ₹208 crore",
    "source": "scanx.trade",
@@ -143,10 +143,31 @@
   },
   {
    "topic": "Innovation",
+   "title": "Obasanjo unveils Alpha Technologies new headquarters, hails firm’s telecom legacy",
+   "source": "The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzVGbU1zck9rdkRhenNHWTZlNkxHRE9JMGNtVUpYYnJjTEFiOWkzR3V1NFM3T3FJaFZxQUZCQUo5X2NZSTV4WW1rM0pUQmp1TVQ5WEVuUENad19JRTduRjhhZWVGeUF1Wjl6dHFmcXRLczRFZ3ZFdXgtblg0MXdCMWtPVmpnbmFZR0tKSVVOYlFBa2I5YjBpUm5KdzdDelk?oc=5",
+   "date": "2026-12-05T00:19:15.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Telecoms: Ex-NCC Director Ojobo Unveils TRUST Score Framework to Strengthen Consumer Confidence",
+   "source": "PRNigeria News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkazVLZ0lfcC1hV1ZQU3VPanBXWGpEd01KNlI5Q0NIblM5a2pHQ2RoemZNaEVGZmZEWGlpLVJvUWpiZThlMnc1aEdZb0p5VmM3MWVJUzQ1bGYwNmJXYmpNa3dwalkwMTlURmZwR3VB?oc=5",
+   "date": "2026-12-04T19:37:12.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Qualcomm sees SpaceX partnership driving cellular innovation toward 6G",
    "source": "RCR Wireless",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wb0xGa1U0aXNtdkJLNXpXRXVsaEI4UlFyS2czU2lMc1dTRlAzVEg2Y0YwOXg5VU9uWFVTSUxNZncyMnd3aUIwODJ1dHlpUlNXNjRFZjR4NGcyZnBsbFkyYTYyQ2dsZGEyVVdXTXMxNks1UWswcGFaN2xFTHFaS28?oc=5",
    "date": "2026-12-04T13:01:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Obasanjo Celebrates Alpha Technologies’ Telecoms Journey, Unveils New Headquarters",
+   "source": "THISDAYLIVE",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkVfdVVZMDFfb2hzSVRpaEpZV0VGQmdEN0dOZ3lHSnlSMjh5LV9HMjlGWllvTEVIaDBPcHhEdlNYTkdxYkg3VmQ0aU1qSkRNZFdhM3hDTG1PU1MxSWJVVTBZLUtBZUtVSjlXX2ZYWl9WQkgxLVhDZEJ1S01HQ1FHVkV5c0Y1YlpWLTFhN3BHNFAtS1hsNTlqSVpnR2N1cGNPcEpDdDMwXzhBcFg0eGJzSndtSWZMZmx1dFFORw?oc=5",
+   "date": "2026-12-04T09:35:39.000Z"
   },
   {
    "topic": "Innovation",
@@ -189,27 +210,6 @@
    "source": "News On AIR",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
    "date": "2026-12-03T23:11:01.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Obasanjo Celebrates Alpha Technologies’ Telecoms Journey, Unveils New Headquarters",
-   "source": "THISDAYLIVE",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkVfdVVZMDFfb2hzSVRpaEpZV0VGQmdEN0dOZ3lHSnlSMjh5LV9HMjlGWllvTEVIaDBPcHhEdlNYTkdxYkg3VmQ0aU1qSkRNZFdhM3hDTG1PU1MxSWJVVTBZLUtBZUtVSjlXX2ZYWl9WQkgxLVhDZEJ1S01HQ1FHVkV5c0Y1YlpWLTFhN3BHNFAtS1hsNTlqSVpnR2N1cGNPcEpDdDMwXzhBcFg0eGJzSndtSWZMZmx1dFFORw?oc=5",
-   "date": "2026-12-03T09:50:16.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Prime Minister Shri Narendra Modi Inaugurates 10th Edition of India Mobile Congress 2026",
-   "source": "www.pib.gov.in",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLVdpYkZweVhFYU03b09EaXpMektyaEdDWGNEcVlLaHMwYVIyeUdNelRxRnFBVmp5aEFZSWMySnJ1anNyVW5NcUNTUkNhYnlZbFV3bUF5LXdITjVJa0lETUZVNElXRm8wTnZ4bFZnZlV1eTk3QmdLY19WTE1LdDZQb1lRNA?oc=5",
-   "date": "2026-12-02T22:30:59.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "A new silicon chip that could unlock faster communication for the 6G era",
-   "source": "The New Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1hDODRJendBS1RiRDF2T3hKSDZoem1BWGRsMmlwc0ttSERuQ21fZE1seV8yQWlSU1JpQ3g0WTd1U3BIcXhfUS1DT1RsdWF3X0YwODBHajBqczVzbzk4U0hySVlnbURfVF9SblQycTNqTGVmNXlMRk9YUS1MNkFJQW5tQml1TFV5ZTZrMjdqOUlkci0tdGJ6VHpWZXNEd0VBV0xpSXY3MjdTOXpqUmxXaWFBVFd4VVd5bm93NzRvRXlMNWQyb24zNnptb2E0NF850gHeAUFVX3lxTE9CTEY1U1NZRk1DS2JmQ2plMEpVcF9FYkNSWjVneF9GSzNaeXg0eTRpczUydXl6RmdNaXp4eDVhcms2UHVuN25QNjkxV2RMaGVIdXZJWmE0bmRpLVZVVWxGY3FPVUtSenM0UlBBeWVpa09nWDZZSzM5VGcyb3VyUkYtY19HSTlVWkhTQWFPUnFQY3BERVdRTmk0VXdHb2lIcURhQ1BDdUFzYjlkc1pRVXFrRlpBZjZ0dk4yZFpfOF9lZHhjODVuVWVKVDFvb21lZ0JKNVhtYjB5Z3ZMVmRJZw?oc=5",
-   "date": "2026-12-01T19:52:00.000Z"
   }
  ]
 }
