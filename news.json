@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:00:23.765Z",
+ "updated": "2026-12-06T02:51:28.909Z",
  "items": [
   {
    "topic": "5G",
@@ -17,6 +17,20 @@
   },
   {
    "topic": "5G",
+   "title": "4G and 5G home internet plans are surprisingly good value (in case you're sick of the NBN)",
+   "source": "WhistleOut",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXpiUTQ4U240SXQtY3JaV0NUbXBfMkNBa3d4cEFXZnVzQUp3eGFabDc3VS03bXZ3Y21SYUFfUHBGUlV3c0syc09fbU1RSTFJWFdlLXdUMGhLZVBzQjJkNkJ1T0Rwcm1Gb05VODU2Ni0xQWlGMlJIMjZKVTZTYi1zYkZ5VllMUnQx?oc=5",
+   "date": "2026-12-03T08:00:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "The best mobile phone plans for kids in Australia",
+   "source": "WhistleOut",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZVg0TWFNaGV3ZjdmUm1JYmIyTEZBTk9zSzZHbHpya251OS1mMlNRZWo1LTFDNmRGREJjM3lCcnRTQWpGTmVwLWl4Q2JSZWdWWjdBZmgyZldwT0p1Ty0tMDRfM3V6Q2t2bkpfM2I3ZkUtZGtaTk5xVlM5X3hZbkFnQWZSZ1BLQUZsYXc?oc=5",
+   "date": "2026-12-03T08:00:00.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "Hybrid Wi-Fi and private 5G for changing mine layouts",
    "source": "Australian Mining",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnkxcE9PMFZLUDZTV01WZDN5N1JpRWxvWW9Xb0lqYjVHMzRIdHM5U3JZWDV4QnFnbTlVdXVlV3hWOGtscE1wYUVJM3NBeTlZbGJlRnpYWkFOa2tlLTBuOGVjWnlBQ0FqV0lRaWw3dk5TVUdjUm84bWNDd2lSYVdPSFpTZ3JFQk5IWUtiMXhkRlotNVZO?oc=5",
@@ -28,20 +42,6 @@
    "source": "Kalkine",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEV1RUFBSS1qZllDcVU2NnppQ3FpZ0JYZ3hHejVSNmRWTkp5cXZlamhSTXkxRzJTZ3hTdi1fTVpGTUdkR0ctNlROejBjYy1ReWZ4N0JpVWgzYlNSX25HdnIxallKajk0aGx2RnhHMTJRdkhqQ0NJY3NOTDJUZHlSUEhMZ1BGdHdvcVRqYkp2R3BXSXZ1OGpZSS0xd2FnX2xaT2R0aTZkUEM2VTJUMVFFVFBxRlEtdVNHeEV6ek0xS1NwMlk?oc=5",
    "date": "2026-12-02T11:14:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Enterprise Networks Expand From Cloud Connections to Offices and Remote Workplaces",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON0JoeFNHN3pnU3FsN2VRU3FUbFNtNGFUMzF2Ui1fTmNxclVnenRPNmFTcDJxTXliN2IyUEZnXzZkZzB5d0h3ZTVDNzMza3ZjRFBpNE9PczVPQVlLVm9LQ0stNVFFQ3dVVzZ0WGhuNTdsbXFSUXJpVTMzMjd5OXd1a1p5dWU2eDN4NUZSN05RUzdsNXFfXzk3VFphaVROX0tMcGNnSExmaUp2RTFNOElxM080SEhrN3BIVEZkcXZB?oc=5",
-   "date": "2026-12-02T07:44:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Optus Leads Opensignal Australia Mobile Network Awards",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXd6TEdlTk5NUHdoOUpSN29MMjZBNWRKcGZDQ2hjZDJWRmJYRXdSSzBESXBnc2lXVWlIMDlkZl9WVXJkWkl1WmtpTzBHeTJhSWc4VmtVY1hCTk5tLWJ4V01wN1RfUHBBSFF0UENmeE1QTDdqc0hvRVVhOEJZbnBMOGpMWDdsR1B3dzZKUkVUaE8?oc=5",
-   "date": "2026-12-02T06:17:01.000Z"
   },
   {
    "topic": "4G",
@@ -142,13 +142,6 @@
    "date": "2026-12-02T00:21:39.000Z"
   },
   {
-   "topic": "DWDM",
-   "title": "Passive Optical Component Market Size, Forecasts Report 2026-2035",
-   "source": "Global Market Insights",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPci1iR0NvUWNDM0lLeGs4OUVkTy1iMFBEU01seWtUTVNxTzZ4OGd6NTRWd2ZKRmU3Q01pT21xSkxHdXdfOWZEczR2TkRqWGFQWlJhbGdhT292dGNUcXVNMFBkWnhPMUFxTGcwdE54VkRrb1FVcjRRbXN1WlE5OEh2VGRFbw?oc=5",
-   "date": "2026-11-27T08:00:00.000Z"
-  },
-  {
    "topic": "Innovation",
    "title": "Obasanjo unveils Alpha Technologies new headquarters, hails firm’s telecom legacy",
    "source": "The Sun Nigeria",
@@ -185,16 +178,16 @@
   },
   {
    "topic": "Innovation",
-   "title": "Ho Chi Minh City: Positioning capabilities in the 5G and 6G technology value chain.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDdXQTNleEZPODFXNXFnZE41Nk10X1ZWMXNWdlRuT1UwbGs2WWdGbkpZcTNLNlRseTA2OFd2dU83MTFMUXQ2ZFhTbTd2aldsalEta2RCMHFKNVNsV18wSHpLVm5pOWlFcmlJZktJd0xJS0d5YUZndm9EdFNKdllYUnhSeUFqQUFBSWNSbncyQzlKR3VUcjd6WQ?oc=5",
-   "date": "2026-12-04T06:34:25.000Z"
+   "title": "Nera Telecommunications: Returning to profitability and positioning for growth",
+   "source": "The Edge Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcGw2c0w0Wk1HSnhBTENNQlA5eVBwdTI3cmZmOTVsVW5WSmNiU3Nlam54Vy1rY2tUU1djUlJfRExyd0txRFh5a3VqcjJuNEFkLVpSVE0wQlR1akt5UjN0MExpNkFScm5DTjJhanA2VFZXdjdOVUJkTjNUcEktOS1aV2ZkcHUzdVV4dVhKck5jdFNfNm5kV05PQzdQUDdOSTBwNTRUUDExUkk4YnhHcHpESEVQNzBKUUExdk9zWFpLSk9rOHJoaW5RbUdR?oc=5",
+   "date": "2026-12-04T03:40:00.000Z"
   },
   {
    "topic": "Innovation",
    "title": "Korea Unveils Its ‘AI-Native 6G’ Vision to the World as 6G Vision Fest 2026 Opens December 8",
-   "source": "Shoreline Media Group",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdUFmem81QWxMRExDYWZBVmc1aHVMUVdIcUlkb0ZNUTIzdW16b2pRMzI1dDlGN3FNaWJXWlM4Rk9ZMkpack95NEdienh6V193Tlp2SUJxUV9BT3IwM2JJMW9OVi1aVXRxQ1RPUzRPNWY5a2tudjJxWUxKMGxBT05vZTVlY21FWThRRWtzMVZXbWstamI4cG5tOGh2Yy1SVU5WVjhaeV9vQVNhYVYwYVVqdDZhZVZLYXo4clB6STA4cXhaTFFESkxDWEdYNDJJMTFjZDB0Vkx0TURwSU1RUG9mcEZ5UnAycFl4T3Y1MDFvZ3F2UzVaMzVDZGhmWFJrODNMNERVbk1VUElBUEZ6V0xrYlZNRQ?oc=5",
+   "source": "Gwinnett Daily Post",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNWHNiTk9WOTRxR0pBdXB3RmJ6cmhQQXJndUpPX3dXZFhDZjItZElveVhFYjhiQnVobGFYeHFRemlmWWRXT0RXUGJxLXF4OVdZbEMyOGgydUNHa0JOcnU3ZWFRTnhnNHMxVm9yQjFyMFd5S19QNGJyTjZ3d2lIZmFmTnp5QjNuaUdmY2EzLWVNbWhNeVlUS3g5YUlqWWF0UzhPRnlRWGdRNU9SOFFSSWtRY3gzSzU5M1FVbmVJVURzSlRORHNsLUdXSHhkOS1JS01BY21rb1UxeTFEaTZxRERWazVhUzFRRTl1SmZRM2EyU25nRVZ3X1V6b29fakZOaTVOeVNNT0p2YmR3S25jZ05hU2hqUERTM1k?oc=5",
    "date": "2026-12-04T01:25:02.000Z"
   },
   {
@@ -213,10 +206,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Obasanjo Celebrates Alpha Technologies’ Telecoms Journey, Unveils New Headquarters",
-   "source": "THISDAYLIVE",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkVfdVVZMDFfb2hzSVRpaEpZV0VGQmdEN0dOZ3lHSnlSMjh5LV9HMjlGWllvTEVIaDBPcHhEdlNYTkdxYkg3VmQ0aU1qSkRNZFdhM3hDTG1PU1MxSWJVVTBZLUtBZUtVSjlXX2ZYWl9WQkgxLVhDZEJ1S01HQ1FHVkV5c0Y1YlpWLTFhN3BHNFAtS1hsNTlqSVpnR2N1cGNPcEpDdDMwXzhBcFg0eGJzSndtSWZMZmx1dFFORw?oc=5",
-   "date": "2026-12-03T06:15:44.000Z"
+   "title": "Nigeria’s Broadband Penetration Crosses 60% as Monthly Data Consumption Hits Record 1.81 Million Terabytes",
+   "source": "Innovation Village",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjZIdlVwY1dqZDJLb0xOQ05wbThRNWVFNUV6cTQ5eGtGZ3otVGVQRlJlM25nd3lFQXZ0RlM1WWRfUzJlNFQ3cWFTRWxUMDQyQ2tMbEF4MHFJRS1pQklNU2JqTmdING1QLTYwSG53dGNmbnFIN0FkblMydFpHeURybndkSmp0eWhCWXR1LVJWbmh4XzlPRElMX3Bia3NfczVxWkxWQmN2eXRQOFdieVZFREV3bXZoeHRwbHhleDR6V3BvSDJIc1JkTGJmLTBPVTVYMGc?oc=5",
+   "date": "2026-12-03T14:57:30.000Z"
   }
  ]
 }
