@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:51:28.909Z",
+ "updated": "2026-12-06T11:07:04.500Z",
  "items": [
   {
    "topic": "5G",
@@ -17,6 +17,20 @@
   },
   {
    "topic": "5G",
+   "title": "5G Home Internet: Optus AU$59 vs TPG AU$29.99 a Month",
+   "source": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGY4NmRnUVYyMmxvcDVyQXlPNWRpeXNwVFNMSnJ2V0J0Vl93RDBxTUU3MTNlQ3QwRmtwN2Y1TjlnaHVoQi1HT2VMeV9GLUtrb0kzelF6VGZVYVFXSFBtUlFiWV83X1N3R2trY1IxZEJmemJpZi12b2lEMnZBMG0ydmZiZkhLbzdRM19DMHRR?oc=5",
+   "date": "2026-12-03T14:18:52.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Serve Robotics tests real-time conversational AI over 5G network",
+   "source": "IOT Insider",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSFpjVWl1NHhGcnFHTDh1TkdnOUk5RjBKNndOWGNUaWdSR1VONWFCcmpiUl9zbkF2V1l3MXFFZ0hnM3pWM08xNnRHcWhXSjZiRlBPUWZfclZ4ZkFUNGxxSTZ6NXl4YTI2Z3NrVWRnaXlnamxCVlhVX1pqTjNwZGtkQ0Eyb3ljcTVvWkJoQ3U4U0U5aWpqa2I0WWJuU3ZDRXlBV00yaGhqNy16OVNzQjlsSlV4TDAtQQ?oc=5",
+   "date": "2026-12-03T13:19:57.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "4G and 5G home internet plans are surprisingly good value (in case you're sick of the NBN)",
    "source": "WhistleOut",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXpiUTQ4U240SXQtY3JaV0NUbXBfMkNBa3d4cEFXZnVzQUp3eGFabDc3VS03bXZ3Y21SYUFfUHBGUlV3c0syc09fbU1RSTFJWFdlLXdUMGhLZVBzQjJkNkJ1T0Rwcm1Gb05VODU2Ni0xQWlGMlJIMjZKVTZTYi1zYkZ5VllMUnQx?oc=5",
@@ -28,20 +42,6 @@
    "source": "WhistleOut",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZVg0TWFNaGV3ZjdmUm1JYmIyTEZBTk9zSzZHbHpya251OS1mMlNRZWo1LTFDNmRGREJjM3lCcnRTQWpGTmVwLWl4Q2JSZWdWWjdBZmgyZldwT0p1Ty0tMDRfM3V6Q2t2bkpfM2I3ZkUtZGtaTk5xVlM5X3hZbkFnQWZSZ1BLQUZsYXc?oc=5",
    "date": "2026-12-03T08:00:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Hybrid Wi-Fi and private 5G for changing mine layouts",
-   "source": "Australian Mining",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnkxcE9PMFZLUDZTV01WZDN5N1JpRWxvWW9Xb0lqYjVHMzRIdHM5U3JZWDV4QnFnbTlVdXVlV3hWOGtscE1wYUVJM3NBeTlZbGJlRnpYWkFOa2tlLTBuOGVjWnlBQ0FqV0lRaWw3dk5TVUdjUm84bWNDd2lSYVdPSFpTZ3JFQk5IWUtiMXhkRlotNVZO?oc=5",
-   "date": "2026-12-02T22:28:39.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "What Does a Strategic Review Mean for 5G Networks Ltd (ASX:5GN) After FY26 Revenue Growth?",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEV1RUFBSS1qZllDcVU2NnppQ3FpZ0JYZ3hHejVSNmRWTkp5cXZlamhSTXkxRzJTZ3hTdi1fTVpGTUdkR0ctNlROejBjYy1ReWZ4N0JpVWgzYlNSX25HdnIxallKajk0aGx2RnhHMTJRdkhqQ0NJY3NOTDJUZHlSUEhMZ1BGdHdvcVRqYkp2R3BXSXZ1OGpZSS0xd2FnX2xaT2R0aTZkUEM2VTJUMVFFVFBxRlEtdVNHeEV6ek0xS1NwMlk?oc=5",
-   "date": "2026-12-02T11:14:00.000Z"
   },
   {
    "topic": "4G",
@@ -66,13 +66,6 @@
   },
   {
    "topic": "4G",
-   "title": "PTA receives over 30,000 telecom service complaints, NA told",
-   "source": "The News Pakistan",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3ZMUnZETW8yQTYxTHpRdDFRNUUwTXVBREVuNTJVMFpTWDJrQ2RFUGkxVHRXOWtYVFYxcS1ZWUhWQ0FGMVFrWENvWmJZUG4yWGlMR19UY0hWUFBNQTE5eWl1M2Roa0drNFZGNGNJQjVJMmUxNV95R3htcnlVSlozU0pPdnozSlFQUm9iNEVjZ0M4QlRPbVBYc1Rmb28?oc=5",
-   "date": "2026-12-04T19:00:00.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "Network responsiveness in AI: A look at North American mobile networks",
    "source": "Data Center Dynamics",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa2s3dldIbWpTXy1faUV4dmw3OG1LN1prWHREWGNWam9xc0FqZnZkdHFjS0FOTzlHcGhRWF9aVlBfT0o1T2ZTVFVWak0tT3k3ZVBoOHZPZFFpc3Z2aGdDQjlmdkFvdDRTZ2twRHhkUl94Y01DTGVhTzVpWlowc0lNcGNDRmwyQzFGVFY3dUFDSGxxazVIaG5wNUZxREQ0bWFYUE0wd05tSkszd01DX3JidUdkYThlZ1Rn?oc=5",
@@ -80,10 +73,17 @@
   },
   {
    "topic": "4G",
-   "title": "Viavi confirms site spacing rApp works with Samsung non-RT RIC in 5G, 4G networks",
+   "title": "French operators boost 5G coverage in November ahead of 2G sunset",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV2FyY0J2cEtRcFpyZTRkRFV2cUxtbFl1M0dZVW9ucmVtZ0xMU01mNnNEZVNmV2FCRXBlYXVaV1ZYeWp1enc3TlcyV19tUTJZc0dEbDlzZXM1bUZWOUstVjZWcVNyS2ZaSDBxeFR4UjhCWTJzWkJZNlQyblRoUGhsdXdCQ1ZlRGxqMWpnUjZYUi1lVktZbW9SNWI1eHlkTVhBSnlfVk03amZra0NMTEI4Tl9SOFpjRVlqR09PcXZWVVI?oc=5",
-   "date": "2026-12-04T13:55:59.000Z"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMV9BVFNDaFE2QUpBSm8wVloyQ3JtVmVKWVJwenY3MVp1V3dDTFdTMHd5TGVZZDlLNFBkeC1lakNpWkhET0RDeEQxV3JWcTZReC15ZGhYZGF4cUswZVB2SVB3WnpEeGl1OEUxSlk0ZjBVTC1mekNwUUtGcVhpUUd5eGh3cmZIYmVmRXNTUTFSRUZ0RXl3WXJsQThFbmJSQmp2MF96Wl9RWXptSGJr?oc=5",
+   "date": "2026-12-04T07:58:51.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "How wireless connectivity creates seamless mobile experiences",
+   "source": "Nokia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFVsSkpqbWFQWW1ZQUw5Yy0xTmdtYkt6M3N0VU5leVRVVHZoRHpNYVg0OG9tdHNwQXh2RlZvbkNDQjBuLTIxSVVsS0J4eVQ2RmVheEpUeE9ZZnB2ejM0VllLN0JFSDkwOGhiRHMyajg3MlFKWVZTU0I0bDVGMG5BNGhPbzVnS1M5S0hpM2NmM2ktdw?oc=5",
+   "date": "2026-12-03T15:41:44.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -157,13 +157,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "Qualcomm sees SpaceX partnership driving cellular innovation toward 6G",
-   "source": "RCR Wireless",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wb0xGa1U0aXNtdkJLNXpXRXVsaEI4UlFyS2czU2lMc1dTRlAzVEg2Y0YwOXg5VU9uWFVTSUxNZncyMnd3aUIwODJ1dHlpUlNXNjRFZjR4NGcyZnBsbFkyYTYyQ2dsZGEyVVdXTXMxNks1UWswcGFaN2xFTHFaS28?oc=5",
-   "date": "2026-12-04T13:01:00.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "India Endorses Global Call to Action for 6G Leadership and Security",
    "source": "DD News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
@@ -175,6 +168,13 @@
    "source": "AZoM",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LTFVxU2dNWlpPaXp1TDZITzlVSjRTWG5Wd0xTOGtqMFM1YS1IbUVRZkJPWFJucEkwQWhDSTRCcmZ1Z0lBYS1oVm9Jc2tCZWhjOFFxWlhR?oc=5",
    "date": "2026-12-04T06:35:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Ho Chi Minh City: Positioning capabilities in the 5G and 6G technology value chain.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDdXQTNleEZPODFXNXFnZE41Nk10X1ZWMXNWdlRuT1UwbGs2WWdGbkpZcTNLNlRseTA2OFd2dU83MTFMUXQ2ZFhTbTd2aldsalEta2RCMHFKNVNsV18wSHpLVm5pOWlFcmlJZktJd0xJS0d5YUZndm9EdFNKdllYUnhSeUFqQUFBSWNSbncyQzlKR3VUcjd6WQ?oc=5",
+   "date": "2026-12-04T06:34:25.000Z"
   },
   {
    "topic": "Innovation",
