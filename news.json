@@ -1,47 +1,61 @@
 {
- "updated": "2026-12-07T10:42:11.607Z",
+ "updated": "2026-12-08T00:09:02.163Z",
  "items": [
   {
    "topic": "5G",
+   "title": "Hosted Network Launches SD-WAN Platform for MSPs",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUGVfRVFzSWpOSWt0TFdwaG9KdEx2ejBxbHhpaC1uMFdscWk5U295YXhSZkh3bGpYWnc0alZibE95WElBVXlSLWd2X2VhSXFxcWJ1Qmk3bHBCdDVuZVJFWW9GcU4wbUxDeVdwZTV4QWRkbFNnZXlNTTlreXg4RGRhUkFpMA?oc=5",
+   "date": "2026-12-07T22:28:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Hosted Network launches SD-WAN for Australian MSPs",
+   "source": "IT Brief Australia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUjNBTFpMMkw0VXdXZl9DSW1BMFhrcEZSTXpKMlpFYTRXX2R6dTZyYnZMbndubzZ0c1FUZmdzVGpGb0s3cWtxc3RWVG9GUU5vclNTaTN6OHQtVEpldDMtT1NrSXQ1aXNOdTRPRnktUm5KR1U5SVp0UzZxcS14c25hUHJnTV96dw?oc=5",
+   "date": "2026-12-07T22:15:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Review of Neosapien Neo 1, HMD Vibe2 Pro 5G, and Titan Celestor Swift",
+   "source": "India's News.Net",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHFNaTV1amFjZkF5TkZtUVdqbE1pcENQWGQ5ckNNbFBCU3djZzc0b2F6aGlzZ21hdERWNFVjZmV0YUVrQk5yZG1CUzB5dlI1dU5sLUVSYzVLdE9vV3ExMlF4NjhmUlREYXVMM1VCbW5LTHpBUGc3VTNVMTdVbDZ1NVlMN2xMLXNkX1hyWUd2dHF2YnY0d0o4YW1KVFdsWUpoZm04MDN2N0dGQ19wNEE?oc=5",
+   "date": "2026-12-07T21:50:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Canada’s 5G Upload Speeds Fell 16% While Downloads Rose, Ookla Says",
+   "source": "iPhone in Canada",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb05uWGo2VktqTDhxdjlDRmRjMEN6dEZWY0V2a0JjTGlndGpnZmtTRnRTUlFHVHptekhlZUNSbk1yTFRDVkdhU3N4TTlPS21SUW9Od2p4d0plX2JNWDZQMXgwU0UwNWVwU0V2dEhsMFBZN1NlNEFNaFM3S045YVdWV3VhaC0xdw?oc=5",
+   "date": "2026-12-07T16:10:18.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Ericsson provides 5G connectivity for Melbourne Uni Racing electric car",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDlXc3F4MDNOd3BDblFfZE9rYjNfdGlFX0dMWjRFNXpKS09iOURTNXcyRFdBMVB1aHNPTm9kUUdqNVgxZlNPUERxcmR4Ny1sOWl6R1U0Nm9YMXJ1NGx5VmlnNHBvOUJTZTBFcWVTdnNJMlZkSmJRcGJnYXhqMy02OFA3eTFIdnlsQmk0ZllTM3JmRmhNRFViSTFJSjM3ZlFUWFg3MU8yTHdCTUsyRFVTY1dIRXQ?oc=5",
+   "date": "2026-12-07T06:12:53.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "Ericsson brings 5G telemetry to Melbourne Uni race car",
-   "source": "TelcoNews Australia",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWVZJR1VWZGJCbjgyTzRseVM5Um1oRWg0cnhyN1hITmFWZEcyU1JlYWk5aDNxR3QtYlNrV1dhUHp2eEVzektHckhZMkZMNi11SFM4anRGa1llNWNKMXplcW1Na2NRc2RnT3B2NlBJZXI1UV9GZTc3Q2VlZC1KVVp6cXh0OFFYY1A2UWFpQW9B?oc=5",
+   "source": "ChannelLife Australia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMS1UNGpvU0lxTXdEVzBERGFzdWlnUkhqRng4eE1HVkhrYk5STW1zbmp2cTNYOGUxQzZIU1J0VGkxd0kxZXdoWGlpVlBuQ1NHOFEtQnRqNUhqbE5PNE5Oc1lwelR6UTdqMnJBUTVNNTF0UnhhcE92Rk1FYnp4eU15YUR1YWRMalZyd2JFY1VwYkM?oc=5",
    "date": "2026-12-07T01:04:40.000Z"
   },
   {
-   "topic": "5G",
-   "title": "5G Networks Issues 1,945,581 Shares to Directors at $0.074528 in Lieu of Cash Fees",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWdfUlY2VUNibTQ4TUxxLS1JRms1dEpkaFAycV9hSmVIOTZ3Wkw5NEFIU0ZnWjQ5VGN0YXVleWN3WUZoMXI5bURSOWtCSVJoSElnUWJ1RVduOXZYWmM0XzJDMmdDcFFrQ3lhZDBOWDdrN0Z3b2xHbEt4T0NvSGYzZ2xsdUgzZWlZSXpXRjFSSmMzc2l5d1FHWFVrMGl6R1dJQUdGLVZSelR0T3Zsc0JCbFJOeFp2WEZ4SURVaw?oc=5",
-   "date": "2026-12-06T23:15:02.000Z"
+   "topic": "4G",
+   "title": "Digitel lines up US$200mn to fast-track Venezuela network upgrade",
+   "source": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaHh0MC0zMjR0S043SDl1dXBzSDA3VW5ZU0FTelkxUUpyQUo3VzBLRjBIaW1fWXRwdjFrMXJvSnlXbUFCWFB3ZDRWUzg4OU9BVU52UWFxb1JZVHhZeDVJRjd4cVo4QWI1YlI5NEJqNG5NRmJ5NTEwbkpaZmV5bHZpTnBobjdVem1LUlA5djJFdVdoVHluSWdYc2ctRGJSUklu?oc=5",
+   "date": "2026-12-07T14:49:14.000Z"
   },
   {
-   "topic": "5G",
-   "title": "D-Link brings 5G on the move to Australia and New Zealand with the DWR-500V Wi-Fi 6 Mobile Hotspot",
-   "source": "Adventure Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWlFOeTJBU3pQMmlDcXV0RDVzMkdCZnVrbzBOWmh0Rk5DLWgwTzl0bUt4NzY4eVYxTGxFSnNzOC1TU3dDUmdubkJtQ09PekhzcHA3OGJudlhTMHhvNmEwRXZpZGUtbEJnZ0RZcnM4S0FOY2FtemZaUnQtOFIzZTZuMUZfT09EWTNoSVdrNTNHSXo4ZWdHbHVXMnBCQmVhNFdSMzBSakxreWJscGl6b2FNWWhDYmhBSUxueGNHX1hiU3pNUmU5WTAzazE0TQ?oc=5",
-   "date": "2026-12-06T17:26:28.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "TPG Telecom forecasts lower depreciation following review of asset lifespans",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTFhGTG0tMzVmSXFLSUZrc21qMFpDcDR6eWhpT3dRcl9vX2h5Q05kMDFUQXdoaFBOVXA4ajZsNDBRRXB2dFVpX3dSUzRSV0RCSnpKcjZsZ0s1NVZ2cXExdkpwOGxWelZnMTFubnhYNnI5YWZQTVh6QTNxVWJtS2ZEVENkQTd3X1ZXWVhiUkxnbkNQMDdMRnFua3NIc1RZMmpXQnBRVWs5azIzRFB6OVI0dDlpamM3dmwyUnJV?oc=5",
-   "date": "2026-12-04T05:40:02.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Dito’s 5G slowest vs peers in AsPac",
-   "source": "Philstar.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR00tbTV2WFZGdDVHci1Xb2RqTDdncDIwdEJ6REhJMGRzU1dmb283SERHZjA0OG9MTzJYYlNLbUF0Vnk3THlqb2lqaDE1RHprS0ZmSTVIX0JFT3RUQVBBTTFGLTUySUdfYmx0eGZQUWNSeDBWai12MEpuUnJCNFFfZ2s1bEhPcWlpUVhLbdIBkwFBVV95cUxPdVNyOGxpaDlrYUZMUE5ZSXRheElRWXhvUW5TZGxVSWU3d1o3SHJFVG9OWkhUdU1RLW1SaHVUcE1YSFVEZUZVTW1hOUFfSWt5NHRVYk9zMzQ5WWlkdXNyeFQ1clAxbnk2c2JNcmEwdWlCRFBnbXFwMVpjdk52dVl4NWNNRUhMSGZyalA5SE8yOXFGaDQ?oc=5",
-   "date": "2026-12-03T16:00:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "5G Home Internet: Optus AU$59 vs TPG AU$29.99 a Month",
-   "source": "shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGY4NmRnUVYyMmxvcDVyQXlPNWRpeXNwVFNMSnJ2V0J0Vl93RDBxTUU3MTNlQ3QwRmtwN2Y1TjlnaHVoQi1HT2VMeV9GLUtrb0kzelF6VGZVYVFXSFBtUlFiWV83X1N3R2trY1IxZEJmemJpZi12b2lEMnZBMG0ydmZiZkhLbzdRM19DMHRR?oc=5",
-   "date": "2026-12-03T14:18:52.000Z"
+   "topic": "4G",
+   "title": "Tower Equipment Thefts Weaken Mobile Service in Pindi Gheb",
+   "source": "TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQck52MFVCWjI0amlCYUpIV3ZBVjFqUGhwNklTSGh6YUFGUHdzNnlzTVBJNHhVTjhySU1SdFgyelFUXzRIR0hWcFh1Q3VkSzF2TkVpWUh3VkVyV1VxUnA3TUx0R1hpTHFScDhXZldudHVyYm1fZnRlQkxMdHVMaUFFZmttb1NXV25rZXB0Yg?oc=5",
+   "date": "2026-12-07T14:44:11.000Z"
   },
   {
    "topic": "4G",
@@ -53,9 +67,9 @@
   {
    "topic": "4G",
    "title": "FreeCast Expands Nationwide Mobile Telecom Distribution with Mingle Mobile PaaS Agreement",
-   "source": "Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnpVdXp5VVhJUTc1Y01TUHludDAyY2tDTUx3dFhiZG9qY2o2ejdjSWFZTDg2REZUc29NMDlyS3VnWXNFTGZqMktndnJGTjVnOVB4bV9QREhNZHFVdnZaQ1J6OFZtU2VjY3c1X052VVlsenpQRDFOMU5ObnRudWdQZ2txN1lPNDdya3l1TzliYmtFaFV5N2s4UWVoX3hxQXJGTWNxZ3ZBbW1kRWl3cU9YSlprSlYyZG9PV3c?oc=5",
-   "date": "2026-12-07T09:09:59.000Z"
+   "source": "Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUnhLQ1c4OEFJb1ROdW1FczNPLU9TME9sY2tyVERXZklyOHg3c0dfS3ZCck9NZm5sLXc5NU5GYVNmeEdRbXRzNGZZWnpXdy1YcHFMcTVEYTFxOUNOTnFrVFRFQmRGM0hYRGh6bHptRFhqY2dmYS1rSElGWGRTcFN4dGR4OE1EbEdROXRmZnkwSUFyamU1ejBtQjFpNWp0U3R0V3hURDBjWWl6Z0tKQ2FRdVF3M1UxdDJWdlNNT0NJdnhaVU9pWklTZkduaDFSVlUwcWxWeVdoVURzM1dtd0pj?oc=5",
+   "date": "2026-12-07T09:00:00.000Z"
   },
   {
    "topic": "4G",
@@ -72,60 +86,53 @@
    "date": "2026-12-06T13:30:24.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Streetwave UK reveal results of Somerset’s 4G and 5G mobile network study",
-   "source": "ISPreview UK",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQWx1cExTNDFXWHJiaEs0cThLNi10dk9nbGpGd1BseUJSazhCZmxYUzhUTktfSDVlZERjSW1RS1F0Q3dOOW9CUXFoR2c5UzU0dFJncU4xZHRqR3hBVW9RV3Y0TVlFTXlLa21NVjBzUVB0WlNXMmVVRjU2SkQxM1doSEVac0JVOFpBZGowdU9zS3UwTDRNNTNKMDFVa1ROamI4UzlLTkVOaGRsRDJlZm5TQVlQbFJCTDctMUxwUUJ1cG0?oc=5",
-   "date": "2026-12-06T00:01:00.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "4G Users in Nepal Crosses 1.7 Crores, Ntc Reigns Tall",
-   "source": "NepaliTelecom",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01SEtnRnJxRlJJX0ZuNkV6ZzAxNmoxYU5HQ01QUjZBcmJGcGM5WkFMdjVEVEd4bjIxSGczb05KZTQ3b2h3dnMyUDhZWUpob3NVUElGbzZMQVNrZE0?oc=5",
-   "date": "2026-12-05T14:17:45.000Z"
+   "topic": "Optical fibre",
+   "title": "MTN Nigeria blames fibre cuts, others for service outage",
+   "source": "The Nation Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjRQeWFRcUxPVWxnUVgweHhoZ180Ml9wTUtDOG1JQTRRVTR1WlpGYng1UGgxRTE1MGY4UXE4eDJ5QkRiU3JRa3JoVWU5UnBIeTJ1anlUcjQwMm41dGJ0UUF6eEFFNGdBTWNpOC1SVFU5a2g4Zm1wU1FteWVaY0dldlZidzVkdUk5LVJsLWJWZ9IBlAFBVV95cUxNbjVHMXgxMTNBZk9DdVlySWVCbW1KekUzOEZzTDNvdEppS1NoNk9GdEU5SFlneFY2VWFFVGZ4NFZlODNtR2dsWVlIRk1qYWxzYWNCSGFacVVWa0lXdUhCcXlzYkxQQ2VIeVRjNFRFNks0WDNCMkN1b3RvcmVZYmxONjFXelQtdEdQSjBFWHF1RWZMTkhq?oc=5",
+   "date": "2026-12-07T21:15:03.000Z"
   },
   {
    "topic": "Optical fibre",
-   "title": "From probabilistic AI to deterministic carrier grids: Engineering guardrails for India's next-generation telecom infrastructure",
-   "source": "Communications Today",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTkdFTGpjeEY1NndaSUl3Nm5pQTA1VDY1bDZPbjJiYjhmbnd2VHpWNkNsRi10QmxEWURMczV5MnNyQTRWVExGT0xkaUljREttN29aSVFPV1l0eGZ3RENfS0ZWa0hQRnAzeTZ0T2dDa0dsZ2d6ZXg1RzRLeWVuV1ZhYl9TUXlnN2RibnNzc0tGRlEyYks0aEVha0tXRDYyN2d2UTNOMGJqNDdIUXdRaWV3eWpLRktMRmJFRS02NjlraXgwVzVXT1BKcVdGVXVXTTVjMG1JNHE3VUhUYm1acjcwTXhiVVZ2UDhRaVpoU3VuRnhBaHZTcEl3?oc=5",
-   "date": "2026-12-07T10:30:17.000Z"
+   "title": "MTN Counts Cost of Fibre Cuts as Network Downtime Exposes Nigeria’s Telecom Infrastructure Challenge",
+   "source": "Techeconomy",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82a3A5UGk0bjlFUGw3WTluM2NnSVNGeFo5a1lsSzVNblR0THEzSEpHUmF6dWdUTnJUTlpuSWZBV1hwb0s0aFVjdGZNOHZyNXlfQ3J6bWV3ZmFRaHk1dFRwdkx3?oc=5",
+   "date": "2026-12-07T19:34:12.000Z"
   },
   {
    "topic": "Optical fibre",
-   "title": "MTN Nigeria restores voice and data services after numerous fibre cuts",
+   "title": "Top Fiber Optic Network Construction Companies: Customers, Revenue, Projects and Growth Strategies",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUTVoZEh6S3NaX2JiWXZkQ0FFQ2taNERTUFBteEZkQVBNY0JBSmNaQ2VTdGhQZk1UYVB3WU5sMWRuclVjMUQ1SWhZLTdFTmRxbkMwOThtVHlpWklSU05YTzdqSzRqUW51YWhidXRHSlpsQmhjVXRtRUc0QldHbVZrUEp0TGhsRTQxaTl1b2hYUkxEWjFFcFpUWWFQc0RhMk5oVng1TGhUVV9YcDFKRnNrVmNWOXBuYXpRRnBDRkZ1UGpPUHlsTHh1V2NERC1ucmFMMmxGc2JIZ2s2Y0MzX3ZLTGUxQ2fSAeQBQVVfeXFMTlE1aGRIektzWl9iYll2ZENBRUNrWjREU1BQbXhGZEFQTWNCQUpjWkNlU3RoUGZNVGFQd1lObDFkbnJVYzFENUloWS03RU5kcW5DMDk4bVR5aVpJUlNOWE83aks0alFudWFoYnV0R0pabEJoY1V0bUVHNEJXR21Wa1BKdExobEU0MWk5dW9oWFJMRFoxRXBaVFlhUHNEYTJOaFZ4NUxoVFVfWHAxSkZza1ZjVjlwbmF6UUZwQ0ZGdVBqT1B5bEx4dVdjREQtbnJhTDJsRnNiSGdrNmNDM192S0xlMUNn?oc=5",
+   "date": "2026-12-07T17:13:25.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Top Fusion Splicer Manufacturers: Fujikura, Sumitomo and Furukawa Target AI Data Centers and Fiber Broadband Growth",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT0VVdWx5TmJQd1lYZkZGbGhMRzNvOXZzd0hEcERpTjNJZGdWVFhFalh2c1N1U3pYQzI1SzVCVlR3YmpBRFljeTVGUzg5a2J6SWxGeXp0M1VRUW1udUxBczhubExPYnR0ZDNCVE1UcWNlQ2lIb0ZOTk45SjNjZm80QXRMQ3dwNHNZMWtyZHdWRHA1M2xKUzFSNHBXM2Z0SEZsYkNMRnNiaW03T2ZXdjFRejg0cDBfdks0VDBmdW1ZYUR0bm45dEpXeFNsN09jZXlaR0x1V2V6LUJwSUp4WHlfQk1xSEh2OW55WUZ0aVFIUGJnOXNO0gH8AUFVX3lxTE9YMlRlTWZveGN3VjVlZXpNVl9WV1hHeHA4NW95SDBRR3cyb182T21la0V1SWVoS1FWd0YxdmdMMEtvRUhaVmdZdF9Sd0FwcU5QdG1DSENOWV9QUWlzeUlQTmpyZHpqVS1sRFlOZWFKYUhrVE5peDRUdkJZckh6RGlGT3VJU19TbDgxVnNqUl96UVhPN2VaajEtR3hfQk9McV9ISi1wMmZ3clJVODhtUDlpczJiZWZLUThtSGEzREo4b3hkdkhOV1FmOHJmeTVrS0hLVGstUkdOZVIzUFdVWjVBdWdkejZUS01TaTdUd0hVUldVcWdIeng0V3dYRg?oc=5",
+   "date": "2026-12-07T17:00:03.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "From the Minister's Office to Koura Streets: Agreement to Build Fiber Optic Network and Improve Telecom Services",
+   "source": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWmtFbGY2T0J5MHA1T1Y0LTkyVXFVd19oeHRXMjMtT0duTUpnc1dRNXI2Z2xhU2szejhPWndBeGY0X3RxYzdubWtKTC1oMTBpd29OTlhIRXJTdjZuWnFZa2dGdUFfVFpXOFZ0WDdSQk85QmY5c3FCRDdjWHh4ejhwWjdFeGUwWW4zNE5hSDJ2UTAxYTBmMVYwbkk3V0dZSmhtZ3JmRVBDbWxKQmcwbHUzTXpmdTVMZzhtZy1paEtB?oc=5",
+   "date": "2026-12-07T14:25:43.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Deutsche Telekom builds two thirds of new fibre-optic connections in Germany in 2026",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1JETUhqRUNTM3pXMnZnaE5TRFRybndFWHkyakpxSXBkaEhzZWZnT053TGF3eE9WUnhPeDB3ZEhZekhEalBxRnh2VlZESTlQYVdOVUI0a0VnV1ZuVjZRQUhSbW1PeDc5MVFOZ0djZlFNQmhZcEpDZ09vaWJRZWR1Qml0VFhQSi16TGl1TXBEZ1pOMldMMmt3em0yLThoM3lselFrU0lab0JhRE04OU5QMllRVQ?oc=5",
-   "date": "2026-12-07T10:05:03.000Z"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX09EM09Gb054WXg4eDFiX1JObkl2VXV1WlNrYVpoLTJQMlpkWi1WQU5SRW9HTUtuLUNvVDBVZEx4VHNOZXlTdXFHZGJ4SmNGRDNRV0VNWElYQWdGM2J3bGpIUFpFUjNUQW91Q1lyYi15a1BVLU90bS1mSTF6N3VWRzRDYUtZSzFrVEtIdGFhSnVUbnJHZUN5NXdRU1lEX05fTHlhYi1sMWhhLWxLNi1ocDFpdktIOGpvQzZKMWpWNUZ0T2lYbFE?oc=5",
+   "date": "2026-12-07T14:21:05.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Zambia plans to lay fibre-optic cables alongside roadworks to reduce costs and network damage",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOWRtYUxyVm92WnVxSTNuMHVOVE1LamNmYmxfUFVSR3E2bHNLSzdVVE9rUkJnN0pKN2IzQWJ4RmFLWXotWERGMFQ1Zlk3emE4QzB5bWlLNGZCTFlHVVJma0RsSDc1SVhueUJlZ1lwYmNScGlnZGEzNTNxQjAyYml2VW1PdTh2OWFwTVJkWHN1MkhFanZVanhRZVo4bm15NmUwRHBnRkNVMFY4Z282azZLQnE2S2ZwTzRSZGR5cGR5eV9FR19nVjdTYnJtUlF0TzRsU2c?oc=5",
-   "date": "2026-12-07T08:44:51.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Telecom Egypt Lands 200 Km Gulf of Suez Cable at Sharm El Sheikh and Ras Ghareb",
-   "source": "TelecomTalk",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5TS1oY3kwT0NaXzl4cUxYNDB0YWljV0NfOUF0bjJhaFcxQ21MN09OdUVzbXpJUDJWNjJlemI5MEk1VnVaV05NRmJmUzRDbld1bHpMdFZKSWNBTGRvcXRGNi1iVGpRT0c2RnFhY3ZKYVp1dFNBV01uQVltcVE?oc=5",
-   "date": "2026-12-07T07:00:33.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Zayo launches managed optical fibre network for AI and cloud customers",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRkRGYVRMQkUzZG5WRmo4ZTdYUWZ1YUFnVUpDSkhwY1RUZFFRYm13ZU1XalFPTTFCaE8xUTR4ck9NYjF2REFFd3pPWnpUS1FVM2FnRkd2U3gwNnppb2U2YUhxUjUwUFFJdlBhQnZXbXVYSV8yZTJiM1Jjb0oxRmpjQndoa3dRUTJ3Z19CVWpZcVV0ZVNsd19sNkZRcjhVRjBUbG0zQmxfR2dmS1N2MlhPS1dkTQ?oc=5",
-   "date": "2026-12-07T06:08:43.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Optical Fiber Splitters Market To 2035: FTTH and 5G Densification Support 6–9% CAGR - News and Statistics",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFhjMTZYR0dYejVFcFdBQjJ1TUd0SGp5TWsxVUktbzZFc2d3cUtDTThaMXRFRXM3anUyd0FVNmtmclVCOEx1LTFiV21CYUFVUTlRUjc2WUN1OWVDV3dDMFhfeVZ4Xy1Od205TldYT0hKclNHdTR1Q0dTOWxlVVgtWTRqYmtjR2JYQ2wzQ0F5eXZqWmNjQXpKVnZ4b3dxSjRFUnlMV0V5ZzZvSzJUbTZwcGRfUFZzUTRBSVE?oc=5",
-   "date": "2026-12-07T05:31:07.000Z"
+   "topic": "DWDM",
+   "title": "Ciena Q4 FY2026 Earnings Preview: Can AI Networking Sustain Growth?",
+   "source": "MEXC",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWZyXzNST3NNdFBVSHJiY29uWjBpMWwwZHRRbzFMVHZfQW53OEdYaXlrcEpPZElZMVJsdENYWVg1MzM2LUNocFJTZ1FlN2tXNGFaUVhqMkt0T3hra3FWRi1hRUxfS1pKWWFVV2FMT3dFYW4ycVFiZF9pR0doak9RX0dNZlVJLTVR?oc=5",
+   "date": "2026-12-07T10:48:46.000Z"
   },
   {
    "topic": "DWDM",
@@ -135,25 +142,25 @@
    "date": "2026-12-05T17:57:04.000Z"
   },
   {
-   "topic": "DWDM",
-   "title": "AI Boom Drives Optical Equipment Shortages, Lead Times Hit 18 Months",
-   "source": "THE ELEC, Korea Electronics Industry Media",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vX25yd0k0Y0tTTkhxWWhybV9kUENBRFRVZlBNcjRUaDdZdXJTVEd5aWo3QWdrSUxjTkd2clF6SHZWS2lUVkRyRjd4V3BEcVBoSUpKLTZKWEx1TmswYUxET2xlT1JGOGc?oc=5",
-   "date": "2026-12-02T00:21:39.000Z"
+   "topic": "Innovation",
+   "title": "Etisalat UAE Doubles Previous 6G Speed Record with 350 Gbps Sub-Terahertz Demonstration",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTERkWGJmTlcxZHlBcE5QYkZrQ29ydzdhSmZjT1NJUXZSdGRVeWxpV1ZRdjR5SmdZRXhjZEo2MkcxUXUzb1BxeUFDQTVyeTRZSDE2blNtOUJHOXRzMFFwMWNpNU03XzJRaFRTRmMtQkxDYlphMXdMZl9vd2YtN3FNYU9EVUdpZW5OWE5aN0p2YVBiR04xZ29YUkFKLU8xbzBzMGlKdDM4Y2MyLXZjNk83MzluQXc5T2YtYVE0VFlBRnhjdUFXckVVOEhET0lJc1hmVzBPOFB2aEJLdw?oc=5",
+   "date": "2026-12-07T23:22:30.000Z"
   },
   {
    "topic": "Innovation",
    "title": "etisalat UAE reaches a new milestone with 350 Gbps sub-terahertz beyond-6G demonstration, doubling last year's achievement, with Khalifa University, NYU Abu Dhabi, Keysight Technologies, and Virginia Diodes",
-   "source": "PR Newswire UK",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNSEYzYUdxb2hfOGs3ai1ZZktJallkTzhyZWNsZXh5N2hDSVJWTDIya0tHZEtHS2lGajVhcERhX3VwX3hhODQ0UThic0RHSkZDTTloQnFzMzF5anpCc1ZXTVpUd0dmOWd6R3o2dnlaS3lVR1RxYWdNTUJfQW1xeGNqQk1CUmFhci1JTE9CTXJnR29DcDZUekdHMU5LS0kxcFkzMG8xd1BuR2NTNTIzQkZPNE9JN0lRcmJxS3lkbjZJdWthem5fMi1xdHI1YVZOdnlXcUR6Y3NDb1NnaF9iNmdBbU15NVY4QXNPZ3ZPbFo0RmdpUFBfdkZSODFEX3VIa0J4YjFDN0ZYZFlscEwzS1JhYkt6MnZreG1SYlJnWFlzYUNxNVR0TUNXOWFtYnV1anZqNE9EaGdFVnVodkZZaW5EUk00WFRDQldVRWVtc3M0REtkSE5NVFJfU3NsZzJkeXpIWnl3a0tWQ0RGbWc2Ykw1V0ZrUlQ?oc=5",
-   "date": "2026-12-07T10:03:00.000Z"
+   "source": "The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNMExob3VYZW9kNnpYRU9HZC1mRUtxWmZfamF1LXdyX0xmVnJtVE0zYTRJY0ZpX0Y0dUxOQVN4OFJyWjBFOXkyUTBxNGVrSTBXc1Z4R0J4dzVOLXdqVHQyaWd2VzNROE1fU1R5d1FMT25Mc25UWFFTcXNsN3NjUTdhMlJEak9KeTlRbjd6M29tUU1FZml4cmlnaktoaUY3Sk90RU1GZW1QR2x6X0JXVWpQNkNGcXN1Qm13M2piRlFodnljNGw0Q3FPa0ZTdTBDaFhxR3ZmM01melM2Y3hLckNuUEhDdXBYZjdXNVQwRDE3WWUzekFCc241SjNDVzRsV1JQSXZyU0E3WFppTEh5bzB2UUdnVkhIWVc1Ui15UjNZQlpmcEd3YkJqdF9DZFFtd2pMbi1EQkhqMjlYaS1RT0Y0dUhqN0VmbVBaMnd3SkF4MWJaU3Vqekk1czIxN1ZibVBNeEdWbElwbWYtVzgwb1VCSFIzZVZ6aWZjS0FUR19tX1NJb0gydk9Va0tqSnjSAYwDQVVfeXFMTTBMaG91WGVvZDZ6WEVPR2QtZkVLcVpmX2phdS13cl9MZlZybVRNM2E0SWNGaV9GNHVMTkFTeDhSclowRTl5MlEwcTRla0kwV3NWeEdCeHc1Ti13alR0MmlndlczUThNX1NUeXdRTE9uTHNuVFhRU3FzbDdzY1E3YTJSRGpPSnk5UW43ejNvbVFNRWZpeHJpZ2pLaGlGN0pPdEVNRmVtUEdsel9CV1VqUDZDRnFzdUJtdzNqYkZRaHZ5YzRsNENxT2tGU3UwQ2hYcUd2ZjNNZnpTNmN4S3JDblBIQ3VwWGY3VzVUMEQxN1llM3pBQnNuNUozQ1c0bFdSUEl2clNBN1haaUxIeW8wdlFHZ1ZISFlXNVIteVIzWUJaZnBHd2JCanRfQ2RRbXdqTG4tREJIajI5WGktUU9GNHVIajdFZm1QWjJ3d0pBeDFiWlN1anpJNXMyMTdWYm1QTXhHVmxJcG1mLVc4MG9VQkhSM2VWemlmY0tBVEdfbV9TSW9IMnZPVWtLakp4?oc=5",
+   "date": "2026-12-07T11:04:12.000Z"
   },
   {
    "topic": "Innovation",
-   "title": "etisalat UAE reaches 350 Gbps in beyond-6G demonstration",
-   "source": "Big News Network.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTlYcFd3eFM0R2ZtSzdwNkNSQjFyXy1lamNib0RrZTNGNklNWnRaX3N1VjdVSEJjbUI4akt4S0JOaEtVRHY4MFJRVWw2R0N0UmpQX2N5bTd4NEZNOGIxWG9YY0ZBQTdRbWo3OG50STkzV1h0SFdDd3I0RjA1Unk5c2pUWC1nVXpRMnllV1NhbkZvUU1COURSWkhoazFCRjNzbjJYVQ?oc=5",
-   "date": "2026-12-07T09:36:00.000Z"
+   "title": "Etisalat UAE reaches 350 Gbps in beyond-6G demonstration, over double of last year",
+   "source": "Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU08zWDN2aGhYcUExakEwSlFlcklPTFduWFZMWV9FaFZFazVHTzJxZVNER21QS19id0dRWGhtTnNIX0RnNUtxLXpWSEJUMlVaY3ZTaC03c3ZjTm5ackNveVFLckVtNGdJU2MzUl9xa1RTNXU5T3c2MWNDUVFYUGh4V0k3SVY5ZjczZTUzMTM2UdIBlwFBVV95cUxOUWFYUGpaM193NEE4LVF1cXdTMUNFU05aOEp5c2xBLXppZTV3c3o5VEFTdGo5N3ZGR1ZzeGlOLWN1bHpaN0FlX25lWkF6bWYycEt3d3BiUHRBc0pKSW1RbmU5NklCM3l6LVl5V0tCYzdtOWVxVlhzUDdfTjhEdUVteFl0LWVSY21RSjVfWVJYemNLTW4xLWZN?oc=5",
+   "date": "2026-12-07T09:56:03.000Z"
   },
   {
    "topic": "Innovation",
@@ -185,6 +192,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "Qualcomm sees SpaceX partnership driving cellular innovation toward 6G",
+   "source": "RCR Wireless",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wb0xGa1U0aXNtdkJLNXpXRXVsaEI4UlFyS2czU2lMc1dTRlAzVEg2Y0YwOXg5VU9uWFVTSUxNZncyMnd3aUIwODJ1dHlpUlNXNjRFZjR4NGcyZnBsbFkyYTYyQ2dsZGEyVVdXTXMxNks1UWswcGFaN2xFTHFaS28?oc=5",
+   "date": "2026-12-04T13:01:00.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Researchers Tackle Wireless Power Bottlenecks to Support Ubiquitous 5G and 6G IoT Networks",
    "source": "AZoM",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LTFVxU2dNWlpPaXp1TDZITzlVSjRTWG5Wd0xTOGtqMFM1YS1IbUVRZkJPWFJucEkwQWhDSTRCcmZ1Z0lBYS1oVm9Jc2tCZWhjOFFxWlhR?oc=5",
@@ -196,20 +210,6 @@
    "source": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcDdXQTNleEZPODFXNXFnZE41Nk10X1ZWMXNWdlRuT1UwbGs2WWdGbkpZcTNLNlRseTA2OFd2dU83MTFMUXQ2ZFhTbTd2aldsalEta2RCMHFKNVNsV18wSHpLVm5pOWlFcmlJZktJd0xJS0d5YUZndm9EdFNKdllYUnhSeUFqQUFBSWNSbncyQzlKR3VUcjd6WQ?oc=5",
    "date": "2026-12-04T06:34:25.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Korea Unveils Its ‘AI-Native 6G’ Vision to the World as 6G Vision Fest 2026 Opens December 8",
-   "source": "Shoreline Media Group",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdUFmem81QWxMRExDYWZBVmc1aHVMUVdIcUlkb0ZNUTIzdW16b2pRMzI1dDlGN3FNaWJXWlM4Rk9ZMkpack95NEdienh6V193Tlp2SUJxUV9BT3IwM2JJMW9OVi1aVXRxQ1RPUzRPNWY5a2tudjJxWUxKMGxBT05vZTVlY21FWThRRWtzMVZXbWstamI4cG5tOGh2Yy1SVU5WVjhaeV9vQVNhYVYwYVVqdDZhZVZLYXo4clB6STA4cXhaTFFESkxDWEdYNDJJMTFjZDB0Vkx0TURwSU1RUG9mcEZ5UnAycFl4T3Y1MDFvZ3F2UzVaMzVDZGhmWFJrODNMNERVbk1VUElBUEZ6V0xrYlZNRQ?oc=5",
-   "date": "2026-12-04T01:25:02.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "MediaTek, Ericsson and T-Mobile Complete World's First Cross-Vendor Pre-6G Live Connection, Download Peak Tops 5Gbps",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sSUoxV0NCX2NneFU4bFVjeU9PTEYxU05vZl80ME1zeXlwdG1IX1hRQmVOWS12eE1hbEs4dlczZHU4elJRMDI3c3NDcV9QVGpCajU2NDBNWi1XR3ZlUHhBSkUyNVhWSmxqSVBMMmdRS19weHIzMmc?oc=5",
-   "date": "2026-12-03T23:25:00.000Z"
   }
  ]
 }
