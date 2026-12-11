@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-10T10:56:34.497Z",
+ "updated": "2026-12-11T04:02:03.202Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Optus demo cuts 5G handover breaks by 20% in Sydney",
+   "source": "TelcoNews Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmt4R1QybzVONWg1THJPWmNGSEdSUFB1aTNMSzdNSHMzRUQ5ZnFOblhPWEQ0OTN2U0NCLW5OaHZ5WjRNRTVsQUVLNGV1emZ4SjlXQ2YtYVFySFRybDVETnUtN3NCajNhLVEyNHNyRTItSmFaOWZSaTdsV0RoMzc2UnRjcGx4OFVP?oc=5",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Optus, Ericsson and MediaTek Achieve 5G Milestone",
+   "source": "Content + Technology",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMWdKV2VwZkxlTXlsTHVTcGdIOVN5UGlMNlpBOEVNYWM1SFd6emhsTm5zSFBHd3VuS0FFQ3pDWVlWSjdYdV8zeTV0bUVyZVRXYWxBS1JJTFQtN1JtMDByM1pTbnplblJiUUE1OERMVWJyYlpXUVl0ejBqVjc4bzJGODIyamlkMVg2Q2M4bkI0bk43XzZ1NnlMUWU0T2xpaW8?oc=5",
+   "date": "2026-12-10T23:31:51.000Z"
+  },
   {
    "topic": "5G",
    "title": "Telstra to upgrade mobile coverage across Tasmania's west coast",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcE9XQ05pMW16S1IyZzRBYmFUUks2NDE0RHN0b01xVmJxZi1pTFFFSVd2Y1NwdVF0WUFNc0JrM2hiTi04dEQ0aldfdjFUeDZJWkhIdFpJeGdUOVh3Nm5rcmZ4Mlgza3lMZFdKdUw2bmFmR1hKbkZMUlhGUUx1bTZZRVNfYTVVNFQ0bnM2ckZNNmRBUEZDVW9hanROZnJxS19RS0JyX1RjcW4?oc=5",
-   "date": "2026-12-10T05:51:10.000Z"
+   "date": "2026-12-10T05:50:45.000Z"
   },
   {
    "topic": "5G",
@@ -24,20 +38,6 @@
   },
   {
    "topic": "5G",
-   "title": "Major upgrade to boost mobile connectivity for Adelaide Oval fans",
-   "source": "Australasian Leisure Management Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHNvTjcxTmlfS3A5c1U3MWMzUzZ4bUdzSDBOSlRCLTlUdmQ0T0ZBVWlRNy1zMGxHdC1vQURiQ0FYM2FjT19fMHg2WTZHVlZELXpoQ25RdHlNMDdSV2Q4NG5fd3ljbEI3ZEdXTGxGUDc2Mk1Ddkc1OF9MQnJTMVRxVm1EYnpocUR2c2JHdU5ZdTlrMm84Z2xET056ODhJeGkzLXc?oc=5",
-   "date": "2026-12-09T10:37:06.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Independent Telstra Speed Test Adds AI Outage And Router Diagnostics Ahead Of Christmas",
-   "source": "SMBtech",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaDRlb01LandRMzFKTzdiX1M2RzdLWUtaM3hVY21iVVg2MXhjdzFQRjVjbDByTzVkU295aUUtYkdpMlFJdm5FYUJtNGl5SDRGUXEtSWpJMGd4NzNKV0s1cnI4bl9XVnp6SHFmb2Ewbzg3aDN5cTIzWUlHTFY0TzB6RndGNEF6anhiWjRZRzhGWHEwM0tHMEdrQlRGdjZCNnBBYjNMOTd2Zk5xSFFmV2wyOUlR?oc=5",
-   "date": "2026-12-09T06:51:44.000Z"
-  },
-  {
-   "topic": "5G",
    "title": "\"Starlink Mobile\" is pie in the sky thinking, at least in Australia",
    "source": "WhistleOut",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAyRUtZem9paVBPM1NhU01hbmcxdUx6Xy1QTUxPRGdfOVVVR1RkeGk5SUpwdkxfYXVmU0FWTnhHN3dJWnBmeWhxYXp6dEM5U2lYM1MzOFNXZDFpaHRqMjVFUHRZM0l0UWtxUk5fRWJHLS1hYk1jU2gzZVN6T2txdw?oc=5",
@@ -45,10 +45,38 @@
   },
   {
    "topic": "4G",
-   "title": "MTC taps Q-KON for OneWeb satellite backhaul",
-   "source": "ITWeb Africa",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGgzRC1URlZhakdqX2RJS2VDellsWnd5a000V01fREh5bXBPRjhWclllREhrMTNYczN6UXBvb3puczNDLVhFOE5LWFNVMEE0anV2aFdQandDb1dvRVYySXNhUjNydmE5dERhbG5TWXdtTnNyREhFYXN2bkxHVnlkcGdHT1RtbkZjYUUtQmdLRmZJczA3?oc=5",
-   "date": "2026-12-10T09:24:02.000Z"
+   "title": "Telecom news: Ooredoo Oman, SatMENA, Starlink Direct-to-Cell, Millicom",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWnVUYkd4UTl1LU9nWGRCQWlZMU4yZUVKUzlqN1dFb3lIY05xQ3d1YkZ5aDFoYUxmSzNtLUpXRk9TOUphZm1MblMtNER2Q0V3Z0pGWVlPdzdrdUZqejhma050MlFFUE56ZVpCRzg4OVFTMUJXS1psaDJLUF9xRmQ5YXdpeDRkRmZkY0Qta3oxa3UycHR5dTRNc0V4VGxUc2VVQXBSRtIBrAFBVV95cUxOSXk2NUhXQXQ0S1VMMXJtTklaMlAzcU5QZkUxOFBQWWNObkNyTExSRjk3UXQ0MlRFYW9tdDFZQ1FKNHpSTGFNYmt1TzUyTGNrR2RGS0FNTFBwTHAwN2c4T2lzWUt6cTktRVZnZnhDVjBRbHVaNFFWbVhZeWw1VFZUdEFySF81Z2w1RUF6bmw5Z1ZOVEZNeGU5NTRucXZueTZwMlAzc0tYMUNiYlhz?oc=5",
+   "date": "2026-12-11T00:38:45.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "MTC Partners With Q-KON to Upgrade Remote Network Connectivity in Namibia",
+   "source": "TechAfrica News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEpKOHhubVhjUkpGYTZZem01b2VGY0UtUmVyS3M1SFpjUjRtRzlLS0QyNzJTMC1Qc3Y5UWF4Uk0zRm9CVHFJMlJiZmxjMDl3dlc0aFBHZUtLdkJXY1piT09TVFF4RjJtTW5RVnVlM2JNY0pEa1hOazZkcG9CeTlDci0xZ1ZCRTRlRWRr?oc=5",
+   "date": "2026-12-10T15:29:18.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Ericsson Expands Swisscom 5G Deal to Italy, Challenging Existing Network Vendors Nokia and Huawei",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWxpVlpHdW5hV0lWOThibXpSTjktTlpPSHdsWmtLSmtxN1pscW1nMG52dGNySlp0VDBuWjhjUzM5YjRnRXR0WDZlc1FCM0w5S21UV1gtNDZXRTdqbWVMU1ZFZ3BWYTNJMHJpZGM2RVF6b2REMk5qRDlBdUJzaFJnSjdxVFVYQVBCREZ5b2h2dVNEcWJRRTVGWVFERHJ6VkVpdzlYTGc0WklvSmZQTm5mSDFDbFVIMmFPLVhwV2hQVXVkUjdNVnJ5ei1wVGhPTGh6dnpiS3haNV9JdnlEU0HSAeYBQVVfeXFMUHpseElBa19RaHBBTjRmSm44MzRRYlZtazNLWVRuYWk5enJfMU9RbS1lNUxuMHZtbkJrQVdwOFRqM1BobnFGQ1Ztb2hMQlBZNWxVNUxtUExBSm9xSTZVVjJFTFNWU05nYVNTZmswbjJKS3JyeGh0UG93ZV9jZEs0TzRtdWFSWWdoUDk5aHVtMWllcVpKdzlKTmswdmVIWVR2T0prMHB2bmRiVVR6QlhfTEhubzBLTUgyXzNzOURuUUItUTV4T3kxZ1FxUFU0U1NDbS1VaGRoaDF6OWFRcEpfWFFEZjJXdHc?oc=5",
+   "date": "2026-12-10T13:24:14.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Bell and Telus to Shut Down 3G Mobile Networks on March 1, 2027",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVZUQ0NrMnFZa2xZb3FaczVCcGhLcUQ4T1BPcGJsZnJ3ZlBSUEdocE5zOUZQSTFfenJpLVE3bW1Qd2l0emtRRGhvZ2tEMGtrVjE3NV9xd04tZjB3S2FZNFhGRnB5TVB3eFFzc196TDMzZk10M0hRVFAydGh5U011WA?oc=5",
+   "date": "2026-12-10T12:43:00.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Reliance Jio Leads in 5G Download Speed, Airtel Excels in Voice Quality in TRAI Rajasthan Network Tests",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2RVN2pFd3FYT3Bkc1dCTnR4Q2FiNXU4SUpQOFAxZFdKV3AyRm83MEEtZ3RPa2pYLTBfX3RKT3V4bklYSUJZX3ZjQzlxYW1MWUxNanlpOVliRUtISTV1Vzg0OFJzVzlGZ0J4WHFmYVFYeWc1NF9oLUxORDlRMGk0cGFPY21aSnFOd09ySjJyVXZrVnFHTWRMNEVFYWJVMVJ0amJQY3JpVkp6dnMtOU5NYlBsUjYxNXVBNlJKVUNTYnllTjMxWEpXUThsY0dpdW8wbmtOeWFTZ9IB3wFBVV95cUxNSy1SMmN0WDM2dWs4TzNVT0tzLTc4Wmk3aGJlRjVmRGJyaGVleVdGTjBESENiZGd4QWxsM3BDX2J6OTAwcHY0YlpaUDluV3FmOHpfVk5zdG9tNldUVmZRVlVjcF9RTzBzM05weVEwVHk4eF9HNGJaNEhUWmZSemEtcXJxRUZ3R0xhc1lsamo0QThhNWFHdFJpZEpqSDJTSG1NdE9DNkJ4SjhHOWw3cXYwUGYyUlJXMEVjZEJZYXJQd3d6V3czWVhocmpsclI4c0p1eFhGdk1BVEJVV2NqNEhn?oc=5",
+   "date": "2026-12-10T10:25:56.000Z"
   },
   {
    "topic": "4G",
@@ -56,41 +84,6 @@
    "source": "arabcanadanews.ca",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRFVXU3NabUdQYmtjY2J5WU1QamNoeEVkdDRmMkNlcy1nZ1BVcUdhRjBGc0YxUkxUdlZzajRYYzc0Uy1oSkFOWXQteENGOVFhYVlCRjhydXlQTlZfTVJBWnFfSWp3Tmp6WWFjcWJuYnhQMmxEZzhraEE3OU5VYVlPODhBRlFfZWlUOUdWTXZKN0V6eFg5OVhzVGdCTUk5dGg2blZDWEp3aVVXTGRqUWtqMDdtM1M3UQ?oc=5",
    "date": "2026-12-09T18:04:29.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Russia to deploy LTE in additional 4,300 villages in 2027-30",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWURWY1A3YUdkWVg2NEdhNkd6Um5iWUI0T0UtU2FhT1NyNTBsNGlyQ1pLU2J2R3JLU3NvUS1EMndVZWVtWnd5eE8yaUZzNjd1NnBjSFZzTTRPOFBYekE0ck1obGlpM1V4NlpfWFdOM0hTaGMtZFgybHFZcEdMLTV0bHU2YTlQMHdPbVRJaTBHWWJpZUlKWmRtMGxjcU5lYjhkR3F1MQ?oc=5",
-   "date": "2026-12-09T15:44:47.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Telcos Claro, Tigo win US$60.15mn Honduras spectrum auction on second attempt",
-   "source": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZTI3M0V2SEpYYThGMDZfQW1LVDhONVhma2dsdmZHXzIzcjZPREFqYlNuSXc3SElLSHVEMGNRb2podFFWcGhaV195aVFSVkN5ZlpUY0NTUTEzY2ZuRW52anl4ZDFma1NVdDd3cnA3UlcxeWR2QW1XdlBveFctVXlXc2lDZlVDRDRnc3FhZUF2NnhwQk12RGxDN0xzem00ejdISW9QdE1hLVlwQ2h5b1E?oc=5",
-   "date": "2026-12-09T13:00:39.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "EIB signs EUR 4 mln loan to fund Rock Mobile's 4G build in Jamaica",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFBwM2xVdVc0NmstWTZFeTNCWU0wR0JQdzB1dHYxUl9MeU9vZDhJSlljVTVlZEFzdU1Ebi1iWGZYY3dGY3lFaDFSdlpkblRTZ0tBU09FV0puMnlXS3ZzQ3FvMU9sN01RbUV0YjlwMjYxOVlMWVdYTXdYWTlGcDZQek5iY0Vhby13bERlYUVBYWVuWVdvNEtQY1daajl2NFVBUHpWTVZidU1zZHFh?oc=5",
-   "date": "2026-12-09T11:22:05.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Ethio Telecom Extends 4G LTE-Advanced Coverage to 33 More Ethiopian Towns",
-   "source": "TechAfrica News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXduWHVIcmpzSkgwOF9LTXBWTDFFOWZvWVd3OWpWbFdkZmhFN1RpUmhGUmVWUVdMYVJhdlh1cVowTTJGS2syUEI1V19DRjM3VUZIZ0ExR1VubWk4dDZBZnNZb2hLYkdWQWhCZG85UHpWOUdtT0lsU29ub3VPTUxibk9WWVZsMW5JSDRkaXF1QXlYRE9LdW9CT1FUbXF0QVJPUjRCSHRtQQ?oc=5",
-   "date": "2026-12-09T07:32:36.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "PTA Logs 30,000+ Telecom Complaints in Two Years",
-   "source": "Bol News",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEZpcDN5cVk1Z1RPVHROVWpscXB0YWFrNnlhdTc5a2FGTmEwMzNCcmNOUmRqYmUxREFOeGJTeEFrV2tXeFZLNHMwVVo4RWdPWDNmb2pCOTRkcUNSYXcwYkNwUFR1Q256QmNuSENjaFZQR3dzbE1QNHE0dUZvOVEtODV0N1R2SHQyS0lxelNzZWxjSzdKZjVtWHFNR2ltZFhQOEM1RGdmanNPX1EwRU1JQW5xNmZhUXBuRnBpS2xNNXlfOGc?oc=5",
-   "date": "2026-12-10T06:09:14.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -101,6 +94,20 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Optical fibre makers seek five-year extension of import-duty exemptions",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMXJDR09MU1VybXE3bTdGWV9xdjI4cHhPVmZCam8yam9DRHc4VEFyS3F5cDdvRzZiUXZFZFlpUUxPanVNekdIb3NmMjZtN2h4cjc3S3dpSVlzLUtWbHo3dExUU3lfbm4wS2Z4V2I4QlBtYWZ5V3J1N1Y1QktTLWpwdDdhVmNFUmZQV1ZhamJDOFNtRXRlSXctYWMxbDVhQktucXBFaHRTaTVnUjVCRTFGRlgxVnhVazFyMDNxZE8xcF9peFZjZWdzNnA1SzFjanlqSlY1eUNwdXNQdGhvNVRPUUFtanJMbVNkbHVZ0gHwAUFVX3lxTFBZYUZLYk12SXJNc0VrZVdHTXlTSmIwSUtueWFuOU8ybkNwU2NPTEVReHJLMGlJNF9GMzVMdUZzQktKODNzQ2ROSGpCM2lmRjVsUmxTTGNYR1F5cUZhRnpvVG9zVWxVSTF4VFJZVy05Nzg5YktIaGRodWtkRy1ROGdoNVh6dk93eFNVNlJtQ2Y3X3YxRmxjbnJ3Z0hyM0duS095eF9icmozS09NdGNWYWNjMjhzS1ZVRkNKT3ZLNWJCLXlkdDFoRWt6OUlDdnVTbFd5enZndHREWjA2MXhOdHc1ZXdzSGx6dlgwTmN0eVNtdQ?oc=5",
+   "date": "2026-12-09T17:42:25.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "FG begins South-West rollout of 90,000km fibre optic project",
+   "source": "Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRXdyMmdJMzlZR2JmZ25WZThNa0Y2Nm9BeDZOLTNzdmtOYXQzUUNZTWk4Wnd0X3hOQ251VmNHd2owalJlU2RNSVFDTDRZSDdDT1RmUUg0aklQU04xUVQzUW9HNXJrdUJHQ3BlREtHczRsYXd4RGl4QkYzb09zdWNZVTFTV3pqMVk?oc=5",
+   "date": "2026-12-09T17:42:11.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "Engineers use existing fiber-optic cables to detect ground vibrations",
    "source": "Tech Xplore",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFQxaGw0RnZTOER1N2VDMENHeDFIRldfT0w5RU1saXZsclJMQkNFMWlCbjBiNTNmT25iSEFQb3J6d1lkY0JSbnVOU19GMWJQbmhqNWJ4SkxWQjQzWUEyZ2hPOWFvZ0ZCTVN1LURhVzJmWjdHbjU1UjZUWmVHNEptVGhBcw?oc=5",
@@ -108,31 +115,17 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Fibre cuts, weak enforcement, and the case for shared telecom infrastructure in Nigeria",
+   "source": "Techpoint Africa",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fN25ENGlhYkJVa0lRSUhNeUFoQ2pjVjB0dE05NUtMVDl6VHFTM05PVU83ZFRTQ2xpMnNuSTU1ck9OZ0xDN1ZoR2F5OWF3enZFUDlFNzRuQ2k1SGVO?oc=5",
+   "date": "2026-12-09T14:08:40.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "Telecom Egypt expands subsea cable network with new 200-Km link",
    "source": "Communications Today",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVRUNlVwNk5QQ0hrVnZMM1hmRmpBU2lmdTZUSzhrc2p0bnRRLVNmbWtweWhmNTRfNVE5aFZ1aVcyWlRaaVFXNFd3SlVaeVZOdUFzS3dxeHNtUG93LVdfeEhSdFYyalhzbG5wWmV1alNFZDAxUWxQb1AybXlyb2N5UXV0UXBKM1hONVpTb1g3SDBWV0QzZnZGaGVGZXduSnFaYjFwWQ?oc=5",
    "date": "2026-12-09T09:34:44.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Fiber Optic Cable Market 2025-2035: Expansion of 5G",
-   "source": "openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUctMUFyM1FTMFFJR3BHOTh3ZnRMNURydHFoRU84NW1kbEpaMnRlem5RWnRUdXFGbDRWMDJSNjI2TGE4YWdqaGh6dFRrcGFDcHNuaUMydG9pdmYxN2wwandWV3Q0NTQ3SGotNjNGNWJxQVNXZUFJTFNHZm1mMDRZbzFXemx1cUxjQ3RSZS1Jdw?oc=5",
-   "date": "2026-12-09T08:29:44.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Optical Transmitter Market to Reach USD 14.75 Billion by 2036, Reports Future Market Insights",
-   "source": "openPR.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjZGSGRieWNWTWk1OGJNUDBVNkNxVkRCSU1ONjdqYVdHMUNLb041V2R1aU5zanBXbmxIVkdfR2ZQSHo1NEh3Q1ZzMkQwMlNRa0FHQUlpeUhBREl0LW1NSy1RM3BKaU5YWWduaWxESEhSdXoxUWZnNE1YUUREVTgxd010dXJmUV9aZU5yRUlIZGVCWlhYaEwwNzcwYUsydw?oc=5",
-   "date": "2026-12-09T07:37:39.000Z"
-  },
-  {
-   "topic": "DWDM",
-   "title": "Wavelength-Division Multiplexers Market To 2035: DCI and 5G Build-Out Support 8–12% CAGR - News and Statistics",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbnQybE5iU3FZVGdlc3hHUkxPQldiMVJwMUc2emtGVS0wQ05aYWM3bExrc1p5Yk1SNC1RSHRER1ZhZUx4VUM1SWFrbXVyLUNRVm5ua0FUTGhPTm5HMjhmWVo5bEp4SnlsV1ZlWEE0ZmMwcjYwZk9TMkE4OGZuOWZxOWpvV2QzZk91N041aktrZ0h3SDFzOHh0ZXZmWm5TYXZYYldzN3Zwa1o0VVdGZ0FtaGVoWFB6eW1OTGcxcEFQcjczN3I2NTRhamFaOUpDakVY?oc=5",
-   "date": "2026-12-08T12:31:14.000Z"
   },
   {
    "topic": "DWDM",
@@ -150,73 +143,73 @@
   },
   {
    "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-12-11T01:10:17.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Comtech Telecommunications Corp (CMTL) (Q1 2027) Earnings Call Highlights: Margin Expansion and Record Bookings Signal Turnaround Momentum",
+   "source": "GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMW9UYzVwX05nZHJnbjFsTnpIS0lTSVBFWGljZUhLNjBkY1EwWG05Yk5CcHU2YXl3Rmdxd1gtb19BZTE2bU5vTS1halluSG5CcDA0M1RwRm1XYzdydkFiWXFkdmsyVHJaZFNXSnp4Z0JhVGtMLWN0elo4NGc5QVFkOE1Vemo1NV8tU3N5LThlMHhCUnpuQ1llaC1saUJPWFV0empXbDJSZDROd1AtaUJIUVU4ZU9WWFMtZXVXQ25VTlpoMnpoaFcxUFdNdV94RzNNUjkxekEtUHdEVmZ5MTlic1VocDVvTjFsSm83VXJIbnN1QkV2YUpCd2pKLU9UM2RMRXc?oc=5",
+   "date": "2026-12-10T23:44:23.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Korean telecoms shift 6G strategy from 'world first' to profitable services",
+   "source": "디지털투데이",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlpXdU5LaEtGQlVMZy0yZkkySnBnOW5HUFBJaU9kZGJQNGs3cFFQcWtXU2dnblhzYmViZTcybzNCVENUcU5SWmY2eFFtNHJNLTdTVjVPSUM3RHNnWWRqVmZaR2N5Z2NaRi1lWE0zRmhzWUZhV3JORTVoRFpmR1JPUFo2djdYLVd6TFJxem1qWFBoZzJkbVFCallCYjJqODZnTHNZUTZxd2FKeWxQQjk1bjhB?oc=5",
+   "date": "2026-12-10T22:30:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "FCC Launches 6G NOW Series to Meet With Wireless Innovators",
+   "source": "ExecutiveGov",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN0lsYVlwamlucVdpTllSZF9RUmxKUzJrM2tLQjdzQkdCNmtyRGZkYVVZVTQ4ZUJOajhSd19IRGN3Y1MyYXFZVVVHWVVPbkpQVU5DdkRpUFN0bHRTdXhienVXZVMxZVlfdkZabUgzcjBYQmpBN3hzYjRCcGh3SXg4QnU1aE9NV25PdTdBdlV5MA?oc=5",
+   "date": "2026-12-10T21:09:37.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "FCC Launches 6G Now Innovation Series with AT&T, Verizon, and T-Mobile",
+   "source": "SammyGuru",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUZWZE9nS0RsQTFSVjZfek1hWkNid1BwbUV6SUtUeU1mY3lmWFdOYTVyZkU1WGttZEVRMFpYLUMySGlxdTNVaWs3OWJCMFRNTXNzTkN2Tk1naHRXdktRcTZGeE5sVzBZVjNwZGo2NlY4VXVOTnM0VVMwendodHFDSDA4UV9IWVYw?oc=5",
+   "date": "2026-12-10T15:48:45.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Ericsson pre-6G test shows cmWave can maintain links to moving user equipment",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWHRBVTVvMjZ1Z3NIa3oyejQ2QnVQb05LaTJhZmFER3VFbnNXQkEzYkxUdWJCSHNMeGlHamQzR3RoM29CM0FwZFdnZU51cktvVXFDdE5zRzRVVXU4ZzVKTTltblpubkpCV2VsOV9lc1NEVThMTk1XaHJJNUYzdENsSng4ZVdOWk5qc3VHaXhWdFBPcXVCVWtVdTUwZ2RqRGdSWEsyMFJhdGk1QUVkbzROX3J6VVVBaTlhNF9jQQ?oc=5",
+   "date": "2026-12-10T14:23:57.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "FCC Launches 6G Innovation Initiative to Advance Wireless Leadership",
+   "source": "Inside Towers",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWXNXSDd5cHc4Nzl5elRIUWxoV1Z2Nl9NQ1hYM2s0Mk1FWjZDYy1MaGRLV0Ztamc2LUZYVllxUUttRll3aWxWQWJJVmxkREpUM0NCNmFZRm1oUmtxbS1tbGlRdklucjljc1dkV3B6RkttcUdYRFBmamxsN2JNbTV3SUZ5eUkwTFhkdTFiNTB5UjBxT0tQZnlyeFJ3?oc=5",
+   "date": "2026-12-10T12:01:54.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Commissioner Trusty Launches the FCC's 6G NOW Innovation Series",
+   "source": "Benton Institute for Broadband & Society",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdVc1a1R1Q19pOTBmZXdRc2lyNEstcDVua0VlWUlubU5QVlVDNlVOQXBsZlRpRUxUWDRJeHFaNFBCLUJFN0RkMU05N0gyOW5qZ1NMNDF1dlZ5Umd4YXg4LUF4TGNkaUZkd0JPbnc4NEFzTEVvWHdLQS1rNHBIQ19zcENnVzlDZThqaU1oQkczOUQybUE0MWc?oc=5",
+   "date": "2026-12-10T11:41:20.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "FCC ramps 6G arms race against China",
+   "source": "SDxCentral",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16M0o3VGRyRUQtRGdycW51djJhRGp0aFZiUV94V3B6TGliSHkxV0xRQ0M1NDBnZzNyUUJBV0swVWhxTnNINnJTZ1JIOWpqUkgwS09WcWxaZzJ0bEhiUHJfdU9YU3pZX2tfYy1XM0JIdjRRMmZIdU9NTzFWNGw?oc=5",
+   "date": "2026-12-10T11:33:11.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "The FCC is preparing for 6G with the help from AT&T, Verizon, and T-Mobile",
    "source": "Android Authority",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iMENDZlpLTDNGSmJEdmVYcGZETHlwUnpzMGRrVGlsV1h6TVp6QWV6TkhvakMxeHZJcHpDaFBWeWRWbXR6WHUwT2htMXVkQ2dTdmoyazdEQU9BZVRWeDd1RHREcUFhdXl6S1Ew?oc=5",
    "date": "2026-12-10T10:41:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Hanyang University partners Viavi on digital twin-based 6G testbed",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXZoZXVnRFp6bmkwWWpxX3I2aXdiRVRybDhaQ0dHeG5VZlpXZFBiS0EwYlRxM3JBRUlveXFnSERrNmU4UjFlYlpVVzBadDF4LWhhakNnX0NfYXhLYmJTRXVVRkE0aXFBcUxFbGpoMTAtMEhQajdHZVZtVnNBeUFnMFJNVk9JejB6RF9MdEhSZUstVGp5LUZERjJFQnVZTnNCMGUtSjhNeC1yNjduWGc?oc=5",
-   "date": "2026-12-10T06:01:06.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Market and regulatory evolution towards 6G and edge AI",
-   "source": "CEPS",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVdGT1dHOWZJdElCWER1MGJyWFROQS1Pd0JWVXNaTmttSmdOeGlXOS1ReE9LamVDNFMxenlRZnpPYmpUWjBZVlhsM1ZWR29LNThNbWZ3UGhLS21ESG9yNjZZWVdQTzR5R3JDd05mZno0WXNxOXZ4Z2tpMS1QNlZsNUl4Sjl1ZHZEYWZ1emxPckw?oc=5",
-   "date": "2026-12-10T05:51:35.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "5G vs 6G: Will 6G Smartphones Launch in 2027? Expected Speed & Feature",
-   "source": "Times Bull",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmhma2t1Q2tzVnZpd3RNZHdfRk5wRlNWS0NtRE9xTXJTQXRLemU5LWF2Qzl1emYwYWVqR1VzRnlZWFhRaEUzaFUzaHRwcE5DMzFxVGJkcWFhc1dfNmF0TDRQNkZna3QzZVBZNU5lZkNuREw0b1k1V3dIR3FaR0U2U01VaDlHUnBiSk9CTm9tTVlMb2I1bm1PRw?oc=5",
-   "date": "2026-12-10T05:00:29.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "The 6G hype cycle has just begun",
-   "source": "The Verge",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wSUx2dHdHYUpLTENTZVVBSVAtdHNJb29wdjJ6U3lYbG1WcVRkMnc0Qi1GVndXdWlQUjNtWWdMVkV5alljQ19xZFBBb3Etc2c4ZlhwVk9rYWRoWXd0cDlyVGJjU2prTjZJSWJz?oc=5",
-   "date": "2026-12-09T16:59:24.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FCC Launches 6G NOW Innovation Series to Accelerate U.S. Wireless Leadership",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeE1xV0RZamxMVjdPYm1CbTZuSFpLc1NpT1YtZTJxRHBMbmFVZjN1bFMweV9TNkVvTmtyNDlKbkw3ZVdUZEZTTWtjWjNKMzhFUkxXcDVKNjNWTElOY2sydGtyWGN4WHFMUDVmY3ExX1FQZ2xtLWhRSnR5WlpwXzl2NUY0cm41Zw?oc=5",
-   "date": "2026-12-09T15:01:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FCC Launches 6G NOW Innovation Series to Accelerate US Leadership in AI Networks, Spectrum and Wireless Technology",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeU9oVkdFLWhQcHZSWDdrRS1DbkdHUUJvYWpqWEtFWHdEd25CdlUtUUJqdHUyc1N2VkdmYjBpc2E3VTYzdnl0U3NHa2FGTEJtZ3A2TG9LTmYya3JOVkZwaWpjbjBuVmJzVjJVY2pLQzVJdFlaWTBBYjFqQ2RmLVNVU2d3ZzBpYVJ2OGtRbWgtUEh4QVZiTjIwU1Vsczk3MEIweUMtdUhZUTNNYWpoOEE1cnFySGRVaXZKcmp0SFQ4OVhIakp5a3hiWEsyWXFreE1jQjc1ZVk0NHFmaDk0RFBwMNIB6AFBVV95cUxPQy1kU3ZFRU01QXo4b1ZobFhkRGlWMGF0aHZqd0JEVzBOY0I4U0llMEJzYWl2Y0p4TkJILWN2bnFtcy1kYlpIN1pWbS0talQ2S2pLbUdGRTh6WlJ6NkMyZXZ2eFFuUWpYSGZXQUNSeDN3cFdTZWhidGYwN19fWmVoNWY1enc0dFpMY1lEMnB4N1daQ19jUzFiVVlUWDRTY1UxWVd1YmNMblBPQlJKejlJWTFsWUg3bWs2bUs5enRrWk55UE1YRkg3SzBZOTZ6eUR2bHQ4cExSWEx2Y053Q3VXY3RYSk03QnFq?oc=5",
-   "date": "2026-12-09T14:40:22.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Trusty kicks off FCC's '6G NOW Innovation Series'",
-   "source": "Light Reading",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeXAtTjNpVHhuQjlDTGgwQnBkbmFTc2JfN3l0X2FmNWduY2pDSG5JRWpUbGg2WVpVVlNIcXdVWG5aeXRURkFSSElUT096MFNVOXZRZ05QMzJkYWVkSmx0UGpVRExBSDdEMnlNQ19BQ2ZVN3A4MDRDTEZnTEp0VnRCVjMzS3FlUQ?oc=5",
-   "date": "2026-12-09T14:27:28.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "AI central to China's next-gen network",
-   "source": "chinadailyhk",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SUGhkNk91dVN5VG5Ddm9ZZm5mVkZiNmlVMDR2VWVfcHhYSmZHY3FCSUlja2lVWmR5Wi1ITHdrQnB5SGxOeUNjTmdEWDZTQ2Vwc2NGX1hjNFoyZw?oc=5",
-   "date": "2026-12-09T11:44:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "e& Unveils Sovereign AI Security, 6G and Autonomous Network Initiatives at GITEX 2026",
-   "source": "Konsulteer",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHlSOTRDR3VDWGRWS1hiMi15TmF5MEhxbFFLVVdhVllKT25CWXNUeHI0OHBHSVk0SFIyZ24wZUpJWGhxbFlTYjdXTVY3UHVVaWFrLWdZQU85by1rb25FaE1iZEZ0VmhGQk5CTVlBeHpZcFdvZjFlaVlLWHRnY3g1UkFucXVIS2Vwa1N3dnJucG1RRlNydURZSnB3cnVPMXYzeFJLQm10R1AxaHgxMm10UFdwUGxRQWc2Ymc?oc=5",
-   "date": "2026-12-09T11:26:46.000Z"
   }
  ]
 }
