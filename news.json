@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-13T03:29:27.460Z",
+ "updated": "2026-12-13T18:37:24.045Z",
  "items": [
-  {
-   "topic": "5G",
-   "title": "Optus, Ericsson And MediaTek Cut 5G Handover Interruptions In Australian First",
-   "source": "SMBtech",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmdmTE5TSF9BbDB2aDhsU1FVcVBBQW5jYy02MEl4OFFhWm95cnhKVnBWVFlKRGZjSkcxUFAzVWNfZ1BHMDV1WEQ4YWV2VGNQSDdfNGVyWWtxdjlXU2VEWUJ3amoxdk1qOWxPeXhRdmo4bmhTZkVYbUtZYXAtazNLaldIMkI5ZkhnLWx6SWtZV3RIS3RpTTBLMERyWTNaN0p2bGN0cw?oc=5",
-   "date": "2026-12-12T11:23:16.000Z"
-  },
   {
    "topic": "5G",
    "title": "Optus, Ericsson, MediaTek cut 5G handover breaks by over 20%",
@@ -31,17 +24,24 @@
   },
   {
    "topic": "5G",
-   "title": "Ericsson AI RAN Reaches 60,000 Sites Globally, Boosting 5G Download Speeds by Up to 25%",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkh0S1lsNFp4SVV1MWxhYllqRGI5VFlmR3U3NTloQV95RVpOU1NXTGdNVFhlY3lLcXhtY28xeDAwZjFEN2N3RGluel9MOHlWZVd5bGRZUXlLZHJtcDMwbG5PU0FnRW4zZmdHLVJaZG9HenltQlBtVy1SNUlLQlpKQUdFVjVmMDUya19MTzhOdnlHUUQwbzBqRHlOQXpQUnpRQ2xqMGNwUlUyR1JfcGlNOEJTbU8xTDhVSmU1OWVMQjVpTklCNG5kN2ZXcVVWZ9IB1gFBVV95cUxPb0xiVzBFQTFadk53czBpU2dNcHZjRnZqamJpdmw5VDZPZnhXcjNDQnJtMmU2S3NuVmVxM2cxbEpSRmllMkVYZkNSRVJqME9vTTF6MGNSVVByV3BwVC05NVhCdXhaQ2xmMjU2SFoxd0lQZU85VzJoU1JWRVlDZDlEeXFQVG9Za0d5VVZGQnVnd2VwV0hSY0gtQXhGV0s4VXgya2Z1OEZ3Qm4wUHdaMU90U2Z2YXIyWl9ZZ1JaZFFPakhMMUpLWFJoekpwd0NnbjJ3OVk2aFdB?oc=5",
-   "date": "2026-12-11T07:19:59.000Z"
+   "title": "Serve Robotics and T-Mobile form multi-year 5G connectivity partnership",
+   "source": "StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzJfU3hMRkRDclpjWjFMRndtamVabkdPdGRGWWMxanA1NllRRk9NZGF1ZmZIR2VNU1JhdmRWLXc0ejJULV96cGdUcUQ3OGxPZlcxbFppWnlMN0MtQ2QtazZKa2Q3OE9YWUcycU9QX09IR0ljb2ZxNHJIMWVLTWpGYk9BQUQ3T3MxT2RsMEFhS3pWZUF4dDRwSkxpUlBRWDYxc3BkWkUxLUpLUHdES2c0cFdSTjRiTDdxcDJvWXVHVVB0SEpqOTJYbHRB?oc=5",
+   "date": "2026-12-11T13:02:19.000Z"
   },
   {
    "topic": "5G",
-   "title": "Optus, Ericsson and MediaTek demonstrate faster 5G Advanced handovers on live network",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2pTVU1OalZaakhpcWVZbjFsVU1hLVpubndEbG5tSXJYOGNkaGxxUHFTNVhTN1hnMkd0VXAtU2gxaEZWU2pORmVRNjFDd1BJTVlldmRHQVV1OVFDN2xWUFlzaDV2ZXNzOGVqSnFiSkVaN0dlUTJGVm50OWd2Q0NkR1UxRW1NQVF4UDFCbWMtQzYyX2NYdzFCcXJzSEQ5TUZudElUQ3RLNjJkRGtPWTE2S2dNSFN5Q0FCWUhibEFaSTNaYnRmRlE?oc=5",
-   "date": "2026-12-11T05:31:15.000Z"
+   "title": "FRMCS: GSM-R Obsolete From 2035, 13 in 5G Rail",
+   "source": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakY2OWRXWldMeGJCeWx0d0YtcXlXbzNURmdHLWhtYm5uVmx4eG90VEllcjlVOHQ3M2RhT2pSczhfY0tEYXR4SXJWVTdGT1VlWkNxbFdwX3lQcW5zSTlVb2xTOGlZOVFmMFAtRl84eEs3Q2tTS0FUaFZKWnNZNWVpb3g3ZjQ?oc=5",
+   "date": "2026-12-11T08:00:42.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Optus demo cuts 5G handover breaks by 20% in Sydney",
+   "source": "TelcoNews Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmt4R1QybzVONWg1THJPWmNGSEdSUFB1aTNMSzdNSHMzRUQ5ZnFOblhPWEQ0OTN2U0NCLW5OaHZ5WjRNRTVsQUVLNGV1emZ4SjlXQ2YtYVFySFRybDVETnUtN3NCajNhLVEyNHNyRTItSmFaOWZSaTdsV0RoMzc2UnRjcGx4OFVP?oc=5",
+   "date": "2026-12-11T00:00:00.000Z"
   },
   {
    "topic": "4G",
@@ -66,13 +66,6 @@
   },
   {
    "topic": "4G",
-   "title": "How to Confirm 5G Support on Your Mobile Phone",
-   "source": "TechJuice",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zLUYzTHQxXzNXWnhhY3h0NmRNMkRTNXVPUGFxbWtubTdIcmt6bXRZdWwtUTByVVhjVndtbHpFZ1Y0VDh2bGIyT2dPblFqZkM5WEtJYTRiWGVESXVBMC1QRzQ0bHk0RU5xREVnM2M0eUZBa3BwdWFBU0w1NkY?oc=5",
-   "date": "2026-12-10T14:30:59.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "7 Best Mobile Proxies for TikTok Marketing Teams",
    "source": "Tech Critter",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3dhbDFCM0g0WnJRLTN4QTlxTU44MnJoUnpNU0d3M1d5OVd6MDhrQTlIdndDUkdfbXZXcUdKTEtjNXcwdm9YcmRPV0s5eWU4bWNSemFlZ292c3FiNFR2dkFlTGE4aW5zMWRtdXYxcnlIN0ZvWnJRRDlZRmhEWlVIVVlGc1E?oc=5",
@@ -84,6 +77,27 @@
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWxpVlpHdW5hV0lWOThibXpSTjktTlpPSHdsWmtLSmtxN1pscW1nMG52dGNySlp0VDBuWjhjUzM5YjRnRXR0WDZlc1FCM0w5S21UV1gtNDZXRTdqbWVMU1ZFZ3BWYTNJMHJpZGM2RVF6b2REMk5qRDlBdUJzaFJnSjdxVFVYQVBCREZ5b2h2dVNEcWJRRTVGWVFERHJ6VkVpdzlYTGc0WklvSmZQTm5mSDFDbFVIMmFPLVhwV2hQVXVkUjdNVnJ5ei1wVGhPTGh6dnpiS3haNV9JdnlEU0HSAeYBQVVfeXFMUHpseElBa19RaHBBTjRmSm44MzRRYlZtazNLWVRuYWk5enJfMU9RbS1lNUxuMHZtbkJrQVdwOFRqM1BobnFGQ1Ztb2hMQlBZNWxVNUxtUExBSm9xSTZVVjJFTFNWU05nYVNTZmswbjJKS3JyeGh0UG93ZV9jZEs0TzRtdWFSWWdoUDk5aHVtMWllcVpKdzlKTmswdmVIWVR2T0prMHB2bmRiVVR6QlhfTEhubzBLTUgyXzNzOURuUUItUTV4T3kxZ1FxUFU0U1NDbS1VaGRoaDF6OWFRcEpfWFFEZjJXdHc?oc=5",
    "date": "2026-12-10T13:24:14.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Bell and Telus to Shut Down 3G Mobile Networks on March 1, 2027",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVZUQ0NrMnFZa2xZb3FaczVCcGhLcUQ4T1BPcGJsZnJ3ZlBSUEdocE5zOUZQSTFfenJpLVE3bW1Qd2l0emtRRGhvZ2tEMGtrVjE3NV9xd04tZjB3S2FZNFhGRnB5TVB3eFFzc196TDMzZk10M0hRVFAydGh5U011WA?oc=5",
+   "date": "2026-12-10T12:43:00.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Optical Transport Network Market Advancement: Powering High-Speed, Reliable Data Connectivity Worldwide",
+   "source": "openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0JheENpd04tTC1VN2RMcXctX1d2aTV2alNRc2k4dGNKV3A3UG9rMENpQ2pDUS02bTFwX2FFblpxYjBra2cwUE1TODNobG4tTWVVNDJZeGxNcWpVdEFkclhKRXBKSWxtSlhOQS1vMWlWUmZ2YnpUNG1SVGs2dkxHUi01ODF1UFVTazJyaXpkazlsU3M?oc=5",
+   "date": "2026-12-13T16:30:19.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Non-Zero Dispersion Fibers Market To 2035: DWDM and Coherent Optics Demand Drive Growth - News and Statistics",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWElTNnlGNEpQV0diSk1GZjZ0VVk5WUdXeEtqSDRNcnQ3cUw1dTkzM3Y1QlZ5SVRGV2d0U01VX0hPZjFhcXlfb2xORFNjeld0SnBIN0J5Y0FpbE1faDVLX3djSjdyM1B1THVQN2RIR3M5Q0w4amo1WkJlbC11SE1ua3FPaXlUZXNrczhLTG9fMml1UlctekNMUWZnalNSSXZqUjhOeHVXbFowbklkTndtWE4xUFAtcnpEck5ibjYxVUZwQ0pfSUMyd283MzNFWGdxSktwenJ6UUFSWTA?oc=5",
+   "date": "2026-12-13T14:36:07.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -114,18 +128,11 @@
    "date": "2026-12-11T09:30:00.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Octotel launches new B2B fibre broadband service",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVHppSmFsR29RdUJ0YUlNa0d2N1FKdGtDa29SNEpTZURWYVItWlRjLTRmUEJHMFU2SjkzZHhkVG5xaDNjRWFHekxEMm1sTGFKSllaaVpVQldBMHcwUWdabFMwb0d4VEpPU0tjZVBUMXp6bkFPTDRZNDhPZTEyNGVKT1dfeXVZVWs1S3NnZUMtMmE1WElkQlE?oc=5",
-   "date": "2026-12-11T08:34:39.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Navy network maintenance contract brings RailTel ₹525 crore",
-   "source": "Urban Acres",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcGJrSTNBU0Q1eWlDVEUzUFREYWFnTWQtQTdSMlFuMU5hQXdMeHJjNnZzbGtjcURZWlFxR2MyNXMwTGxqbVZWR2JaUEZTZksxa00yU1V3TjZsdmIxOGJlSG5UMVVka2hKN3d2MU5tbnZxSlhiUGlrQmtTYl9aakRqRkRmTDk?oc=5",
-   "date": "2026-12-11T08:21:47.000Z"
+   "topic": "DWDM",
+   "title": "Non-Zero Dispersion Fibers Market To 2035: DWDM and Coherent Optics Demand Drive Growth - News and Statistics",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWElTNnlGNEpQV0diSk1GZjZ0VVk5WUdXeEtqSDRNcnQ3cUw1dTkzM3Y1QlZ5SVRGV2d0U01VX0hPZjFhcXlfb2xORFNjeld0SnBIN0J5Y0FpbE1faDVLX3djSjdyM1B1THVQN2RIR3M5Q0w4amo1WkJlbC11SE1ua3FPaXlUZXNrczhLTG9fMml1UlctekNMUWZnalNSSXZqUjhOeHVXbFowbklkTndtWE4xUFAtcnpEck5ibjYxVUZwQ0pfSUMyd283MzNFWGdxSktwenJ6UUFSWTA?oc=5",
+   "date": "2026-12-13T14:36:07.000Z"
   },
   {
    "topic": "DWDM",
@@ -178,6 +185,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "US lays the groundwork for 6G networks",
+   "source": "mediasat.info",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWNmT0dVQjltaE16eUNBMER1a1NBa0J5cEhwR3JHVWFQS0RZT0ppUHFKRmc3Ymd0ZHdyLVFQNEJUZENTVjRsUkU1VWxObXYzY0swQmFpRXcyZldxNi0ybExZUmppWG51TTFXWjNzZUkyWThsdlAwaFBkRTc2SElaRA?oc=5",
+   "date": "2026-12-11T06:00:00.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "FCC Proposes 275 MHz Spectrum Auction in 7 GHz Band to Accelerate US 6G Network Development",
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlVmZnUwU19CcjU5TGtmc0cwYUpPOXBqOWE3bm9xQ2R1Y29DZUNPaDZjZlk5dXhJUmg2a3Z6eXJDUlA0LUJfYXpJOE9mRjhtSlVqalhOQmdLTXBiNFFMUUFVdjhxUFZNT1RMY0t2TEFNSHh5RjNHT2RCNjVGNFQ0VHdEMngyVVA2b3EzTERBQzQ5UDJQX3hBcHhHSHdmN0JCd1JXT0ZENDVpWnExcV93b3NFdnVzV0I0Nmp5TGlndVI3VVXSAcsBQVVfeXFMTzhySUJKVkdOZDFYNUdSWmt2NHVQeURuSHFYcU53cFRJMmJObXVqZV9WQVFHT0JwQTlsZnRnX3pZRlA0OF9nVXBJQkhpQ3BHZ0phSmtUR0RkcTMyVTBWY3hxOGNqUThpekNnb2RycUhPQ28xanhSb183S1FMWDNPTkt6aTFvaXFscmNRcjNPbWUtdGxyalZvclpFSUpYd3lSSndibVNrX29Vc19DQ1ZsZWpVd25SUzBpRmVtUjMwenN0SnhkX091QXJEbmM?oc=5",
@@ -203,13 +217,6 @@
    "source": "Blueprint Newspapers",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1VJMEpObkFGTTljSnNhWGdUR2hUekdaY3RpU2ZpLXd4RXUxU1RnMDlEX2p3dzJPX2lSaEdZUThIeS1ZVEVqSFM2X20yRm9tN2xJVzM4SXc3c3VUQ1Awc1l1OTNpbE8wMkoxejBIeVRxbVlkbXFvVTdNdnAxdHVOag?oc=5",
    "date": "2026-12-10T21:58:30.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FCC Launches 6G NOW Series to Meet With Wireless Innovators",
-   "source": "ExecutiveGov",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN0lsYVlwamlucVdpTllSZF9RUmxKUzJrM2tLQjdzQkdCNmtyRGZkYVVZVTQ4ZUJOajhSd19IRGN3Y1MyYXFZVVVHWVVPbkpQVU5DdkRpUFN0bHRTdXhienVXZVMxZVlfdkZabUgzcjBYQmpBN3hzYjRCcGh3SXg4QnU1aE9NV25PdTdBdlV5MA?oc=5",
-   "date": "2026-12-10T21:09:37.000Z"
   }
  ]
 }
