@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-13T18:37:24.045Z",
+ "updated": "2026-12-14T08:21:44.074Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Huawei was banned from 5G but its cars are about to land here",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPYlVoTlN2OWRmT29rNXl6SEpCVDc1a0NfUkQ2UHl3c2l4YW9qdEhCOXZHeWhvNVJiSkhDazBGZWhfTldWWThPOWpQMHdGTVV6MGNWQnloWVZmZHhkM1FwMDdISS1lTnN6YlhUMXdtc2s4UDZqaFR6bzNjaGFEOEZJWE8yWGNlZFFORGRKZXMzdHl5YmJyUHJZZmszdDk4amxBR0RwR3MyMlVOUElRVHo0SEMxRFhyc1BjNEgxUllPRlRKeEc3TVREYXdQQ0ZRbnZzcFdFUDhPcVBOX0x4RURZNUxfZS1lT3A2d0gwdDlCMWNqRUVEUjRLOTZYTFF0RjZqRnkxYkI5Q3lUOGlkZzdDSjRFSXUxclQ0Nnc?oc=5",
+   "date": "2026-12-14T05:33:39.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Optus, Ericsson And MediaTek Cut 5G Handover Interruptions In Australian First",
+   "source": "SMBtech",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmdmTE5TSF9BbDB2aDhsU1FVcVBBQW5jYy02MEl4OFFhWm95cnhKVnBWVFlKRGZjSkcxUFAzVWNfZ1BHMDV1WEQ4YWV2VGNQSDdfNGVyWWtxdjlXU2VEWUJ3amoxdk1qOWxPeXhRdmo4bmhTZkVYbUtZYXAtazNLaldIMkI5ZkhnLWx6SWtZV3RIS3RpTTBLMERyWTNaN0p2bGN0cw?oc=5",
+   "date": "2026-12-12T11:23:16.000Z"
+  },
   {
    "topic": "5G",
    "title": "Optus, Ericsson, MediaTek cut 5G handover breaks by over 20%",
@@ -24,24 +38,24 @@
   },
   {
    "topic": "5G",
-   "title": "Serve Robotics and T-Mobile form multi-year 5G connectivity partnership",
-   "source": "StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzJfU3hMRkRDclpjWjFMRndtamVabkdPdGRGWWMxanA1NllRRk9NZGF1ZmZIR2VNU1JhdmRWLXc0ejJULV96cGdUcUQ3OGxPZlcxbFppWnlMN0MtQ2QtazZKa2Q3OE9YWUcycU9QX09IR0ljb2ZxNHJIMWVLTWpGYk9BQUQ3T3MxT2RsMEFhS3pWZUF4dDRwSkxpUlBRWDYxc3BkWkUxLUpLUHdES2c0cFdSTjRiTDdxcDJvWXVHVVB0SEpqOTJYbHRB?oc=5",
-   "date": "2026-12-11T13:02:19.000Z"
-  },
-  {
-   "topic": "5G",
    "title": "FRMCS: GSM-R Obsolete From 2035, 13 in 5G Rail",
    "source": "shattered.io",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakY2OWRXWldMeGJCeWx0d0YtcXlXbzNURmdHLWhtYm5uVmx4eG90VEllcjlVOHQ3M2RhT2pSczhfY0tEYXR4SXJWVTdGT1VlWkNxbFdwX3lQcW5zSTlVb2xTOGlZOVFmMFAtRl84eEs3Q2tTS0FUaFZKWnNZNWVpb3g3ZjQ?oc=5",
    "date": "2026-12-11T08:00:42.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Optus demo cuts 5G handover breaks by 20% in Sydney",
-   "source": "TelcoNews Australia",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmt4R1QybzVONWg1THJPWmNGSEdSUFB1aTNMSzdNSHMzRUQ5ZnFOblhPWEQ0OTN2U0NCLW5OaHZ5WjRNRTVsQUVLNGV1emZ4SjlXQ2YtYVFySFRybDVETnUtN3NCajNhLVEyNHNyRTItSmFaOWZSaTdsV0RoMzc2UnRjcGx4OFVP?oc=5",
-   "date": "2026-12-11T00:00:00.000Z"
+   "topic": "4G",
+   "title": "Tait and Zetron complete deployment for New Zealand public safety network",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnBGamJwN1gzX2tfS1JnYS1HRzE3eHZ3TzhBNDVkVll0di1QNm5lWVBkQ3E2aFNMOW5Yam80bHI0VUJOVkxMNURXT2duSjJvY3ItQV9Sa3A2Y1VVSkFmWFVhWDAxQXh3MlBGb1Mtc3RjN3hrQlJ2Q0VzcmFvbkh2dWFKTGhDUWhWanQzN01zM2F1QTU2S3M1SXhPdkVhVFE2THJ2NU9uR0d0MkM5eFZSTnFpaGduek0?oc=5",
+   "date": "2026-12-14T06:32:25.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Jio 4G LTE, VoLTE Now Available for Softbank Customers",
+   "source": "TelecomTalk",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjA4Z2NEYW1qYXRGb1FpdE5vUWM1dVhoZ05hOG1jLUtnMUluOGVMZ1pnVXk0dmJKOFAybjFYLU50N3VaRVYzR2RJb29FRVdGUnBSZHNNei1lYUg3aTYzbmxJWWZOVlFSMVFqa3U4TXJBSVVvMGUxWGZCX3VqS2lYRlJJbWZnaGdjWVFqLUxTUko?oc=5",
+   "date": "2026-12-14T04:27:38.000Z"
   },
   {
    "topic": "4G",
@@ -66,24 +80,38 @@
   },
   {
    "topic": "4G",
-   "title": "7 Best Mobile Proxies for TikTok Marketing Teams",
-   "source": "Tech Critter",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3dhbDFCM0g0WnJRLTN4QTlxTU44MnJoUnpNU0d3M1d5OVd6MDhrQTlIdndDUkdfbXZXcUdKTEtjNXcwdm9YcmRPV0s5eWU4bWNSemFlZ292c3FiNFR2dkFlTGE4aW5zMWRtdXYxcnlIN0ZvWnJRRDlZRmhEWlVIVVlGc1E?oc=5",
-   "date": "2026-12-10T13:32:54.000Z"
+   "title": "Switch Direct Link: Switch 2 4G Adapter, ¥16,980",
+   "source": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3ZCS0J6QjQtdmNNSmVmUV9UNm5Ea2xJVEgzaUU1TUVYQW9lQjhScWFPRlQtTW5aWE9ObTVKQnpjMFVLOFE3aER4T1dvTlJSR3FpWHE3WFBLZi0yWFRtb2c4VlZEeW5rZUVpYnF5Smx3bkpnSWtDSDQzNHdkaV9YbzhaZHRXUENEQTVNb1dldG8tMFQ1dlhoWA?oc=5",
+   "date": "2026-12-11T07:59:52.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Ericsson Expands Swisscom 5G Deal to Italy, Challenging Existing Network Vendors Nokia and Huawei",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYWxpVlpHdW5hV0lWOThibXpSTjktTlpPSHdsWmtLSmtxN1pscW1nMG52dGNySlp0VDBuWjhjUzM5YjRnRXR0WDZlc1FCM0w5S21UV1gtNDZXRTdqbWVMU1ZFZ3BWYTNJMHJpZGM2RVF6b2REMk5qRDlBdUJzaFJnSjdxVFVYQVBCREZ5b2h2dVNEcWJRRTVGWVFERHJ6VkVpdzlYTGc0WklvSmZQTm5mSDFDbFVIMmFPLVhwV2hQVXVkUjdNVnJ5ei1wVGhPTGh6dnpiS3haNV9JdnlEU0HSAeYBQVVfeXFMUHpseElBa19RaHBBTjRmSm44MzRRYlZtazNLWVRuYWk5enJfMU9RbS1lNUxuMHZtbkJrQVdwOFRqM1BobnFGQ1Ztb2hMQlBZNWxVNUxtUExBSm9xSTZVVjJFTFNWU05nYVNTZmswbjJKS3JyeGh0UG93ZV9jZEs0TzRtdWFSWWdoUDk5aHVtMWllcVpKdzlKTmswdmVIWVR2T0prMHB2bmRiVVR6QlhfTEhubzBLTUgyXzNzOURuUUItUTV4T3kxZ1FxUFU0U1NDbS1VaGRoaDF6OWFRcEpfWFFEZjJXdHc?oc=5",
-   "date": "2026-12-10T13:24:14.000Z"
+   "topic": "Optical fibre",
+   "title": "As IIT Kharagpur completes 75 years, BSNL is helping transform its campus into a private 5G technology laboratory where students can experiment beyond classrooms",
+   "source": "Education Times",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxONkhxYmJVN004VlZrZTgxM1hvU3VhZy0wLUg4bWR0V214S3dxYVdsNF8xMHFhZWlmcG0xWXV6YzFMbVZlcGItLVEtSUtGcHpoTjFaMXhjSGJSVjh2MGdLY3RidEFBekdmU2ZneWZOaTlIV2daeWZBR2tuQmN0UWoxWHd4VVA0RVRIQVNRb3VGUFl1b2tfVkVoN0pPUkhXMnFuejY4Q2ZOdFJjRW8tRXFfNGpIdjYzZHp4RFRYMHFpVVBmeXU5T25QSHlSYTF0Wnp3VjhDd3VkdGRuV3JTMFotTUZ2c2pxdjc2Um5ublNjQ1l4YTRwbGlma3dyUDZqV2RJTl9JQ0phUjB4WTZNU2lRME1iNVRZYmxtOG91OGk1dkx2YU84cmtlTUNJQl9BMXdNY3lVdEp4QmdwQk1feWtCNXhBN29LV09fQnc?oc=5",
+   "date": "2026-12-14T06:46:00.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Bell and Telus to Shut Down 3G Mobile Networks on March 1, 2027",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVZUQ0NrMnFZa2xZb3FaczVCcGhLcUQ4T1BPcGJsZnJ3ZlBSUEdocE5zOUZQSTFfenJpLVE3bW1Qd2l0emtRRGhvZ2tEMGtrVjE3NV9xd04tZjB3S2FZNFhGRnB5TVB3eFFzc196TDMzZk10M0hRVFAydGh5U011WA?oc=5",
-   "date": "2026-12-10T12:43:00.000Z"
+   "topic": "Optical fibre",
+   "title": "Telecom Fiji extends national CCTV network to Lautoka and Nadi",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMG03Rzl4MENBU0d0d2tWNklmaWl4dXJQLW9naWpMS0Vlb19QdWRQYWdkWEJ3V2VwZDc4ZVB0dGc2NW9pZVpMXzNkQkRzS3pHc1N0Q0VPbU9SX0hjYkhZVUhTTUJxczJFNDJ0Y2JlQmIwX09fc05YOGdWRGsxYnZQQlYtVFc5dmN5RVpfZzdzd3FEcDVDMEN0QkdLaER0NmZrNC1FME1vTjI?oc=5",
+   "date": "2026-12-14T06:12:57.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Businesses, subscribers suffer as fibre cuts affect telecom network",
+   "source": "Daily Trust",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZjVYVnlrWlJRdjY3cnNQWk1nWkxmOGN6R2Q3cWdtQ1Q4V0xrdFFuMmN0b3VKZ25CcUN4WkN6T1pBVXNYd3RYNHNUM3FLYU1xQnRVRkZ2MXdLOUhJUmlDSWRveE1VMGF3WDFTS0l3V0oxYTJuTkE0ejJRakk2OHZ3WWszS05tVklKQTdnMGJSNy1DUWpH?oc=5",
+   "date": "2026-12-14T05:55:19.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Bauchi: FG’s 90,000-km Fibre Optic Network Targets 170 Telecom Towers",
+   "source": "THISDAYLIVE",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzF0Yjc1NmxRRWU4WlJyZEMyMG1RblQya0p1ZkhVeTNueFpIREFuUW1hSk5oUFptUjJiN256bmNqOTZyZ093Z1R4N05PSG9DR3d3QzEtTTFEenN0bW8weGtxSFBOb0JSeHRBTmYtaDc0TnZVek5CSEVYb2w0emMxS0Z5UnRpUTB3VHVpY054cDJ6TVltYzVoVGM2ZElwRFo2b05NMF95MWF2QQ?oc=5",
+   "date": "2026-12-14T02:32:02.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -100,34 +128,6 @@
    "date": "2026-12-13T14:36:07.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Fiber-optic Delay Line Synchronizes Photons For Quantum Networks",
-   "source": "Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRlZxWlljZ0h0S3pVY3pRSEZLTTdsS1Zocl9iU05FdGNjbEdCbDhtaEVRbk56clFHRFl6UGRtUjNzNnlmd2lVLTVjSkQydFBtY2dsOExiZXJnQk81a1lrM0dPTVdxaDFlWHJKa2hmbkV3QQ?oc=5",
-   "date": "2026-12-11T13:42:39.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "FG begins 90,000km fibre-optic network in Bauchi, targets 170 telecom towers",
-   "source": "Vanguard News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTByX2x3djNZajVHQ1F4TUN1d0lFZVZidE1oakZ2b2xoOWt1UjNLdWJkQnRoRFE0eGVtb2Q4Q3Z6ZEZsT3hVQjR3RWhaci0zNUdUVjR6THVLaGtsZ3hMMVA0Sm9WN0VJeGdKMnA0Z0hqZWN1cnUtblBJb2ZWNHUycFJjTFRjRk1TME9acEtPLWgwSkRBaXdXWVFqcXZ0NXBwZ29MNUd2dl9LSkJoN2kxT9IBtgFBVV95cUxPaTMxQnNXQmxDYWpQSDRDSF9mYmItc2paSHZwcWx6ZU9MU2RoeUlxTkpEZzFPMWppeWlxZ0FlYVJTSndEMk1VMGYxYlVKeE5IXy1jVEZEOG5lUzFrSlJZa09BYUc4MWV2YklwZm44OHJSaEJaMEcyb1JQR3gxOG8zMWpyb2hkYnczWEZUd3JDLTlyVWJJaDZmOVVIYnFxU0tOTjROSzdVVGZiLUE0XzJlVEwtNmNqZw?oc=5",
-   "date": "2026-12-11T12:50:02.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "RailTel Bags Rs 525 Crore Navy Contract To Maintain Naval Communication Network For Three Years",
-   "source": "Swarajya",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNU4yRkg3dmEyc1pIS19ZbTJDQ2RsZGxtZVZvMDMyYnZXMEVkV2NTMUtjTE5IUUw3RTNHX0otcGNaYlliX0FLS0Q2d1JlUG5XRVRCQXM2SXRoc192ZG5JNkVXQlBER1RLTXczdUhtWnc0RjZ6NnhEM3phT1pyQWFVTUxocGxOOEpsWndnQkFnYklSR3NFR2VzY3VuOXE0WEh5MXh3OXdNbXczRGZZVWs1cjFqU2Y2SnZsSm5vODBHYUstR29ybHVCTnVR0gHaAUFVX3lxTE1reTI2SG8tOHpfUDBQUEljT1luZ0pZb0N2dVhISVZsdnItM3hTUWJrMmczVk8tZV9jTkIxUzE1aG5SSE9zR054Ymt0UU1KTENBY2JqekY3Ti0ycEtwNGtZS2JXalNqUTdROHVEc0pQTGh0S3lXMmZmbEc4Zll1S3NSM3g3YzVXNy1TR2d3NXd2NnhuVGVVWlZqRVJISHRGTHhZU0Vpd0NhaUpYdlRkU3Fib2o5aXFxT19vSlpUZHVNRE12bHdaS3lNZXgtSlZ0YkUxSUZzeFFSeGh3?oc=5",
-   "date": "2026-12-11T11:20:37.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "IIT Kharagpur partners with BSNL to set up private 5G network, upgrade campus infrastructure",
-   "source": "EdexLive",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRG1wS1hRU3ZRMTBtX2wwdXV6SUh0RjVwUElnRTdjMFNJTWduZk1lTDlVY0ViY25HVldvU2pzMnNoaWFSTl9FTVpscVN0UUI4M3V5aUlVX1d1TmsxamhrTFJBT3hvM2tJdmZFSEhsMVNubXNRbXJLMkVVUXc2VEVJZDNLVDFOeWVBaDBUTUxNcjFmVGdaZ183MXcxUXlVZnhyUmpvbDg3WVlwY0N3eWIzYUxpR0RZWHY0Qkx3NFJ30gHLAUFVX3lxTE44TGRRTUMyajdHclN6S01EYl9mV2EzT0x1ZEo0QUdsdXh0ZXRranAwaWpucDZQT2liWlRlMjl5bTQwRy1NR0wwM0p4UjhxRE9xX3l0eE9CQllJdmhQUFVTdnE0MURrYW54Z2NXbzJtaS1DMkdLOU1IMGNaM0VGN3RZcGFCSjRTdlFZRTJTeU9UVTRkd0NGTDhPVUlXZ2VOazJyUHdrMTFicjNqMmdvX05PT0UyRUR3MmdsRHBGT0gxR3l4ZUx0MzhjYi1J?oc=5",
-   "date": "2026-12-11T09:30:00.000Z"
-  },
-  {
    "topic": "DWDM",
    "title": "Non-Zero Dispersion Fibers Market To 2035: DWDM and Coherent Optics Demand Drive Growth - News and Statistics",
    "source": "IndexBox",
@@ -142,11 +142,18 @@
    "date": "2026-12-12T11:31:06.000Z"
   },
   {
-   "topic": "DWDM",
-   "title": "Ciena Q4 FY2026 Earnings Preview: Can AI Networking Sustain Growth?",
-   "source": "MEXC",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTWZyXzNST3NNdFBVSHJiY29uWjBpMWwwZHRRbzFMVHZfQW53OEdYaXlrcEpPZElZMVJsdENYWVg1MzM2LUNocFJTZ1FlN2tXNGFaUVhqMkt0T3hra3FWRi1hRUxfS1pKWWFVV2FMT3dFYW4ycVFiZF9pR0doak9RX0dNZlVJLTVR?oc=5",
-   "date": "2026-12-07T10:48:46.000Z"
+   "topic": "Innovation",
+   "title": "AT&T, Verizon, Ericsson & Nokia Join ATIS Coalition to Shape North America's 6G Technology Leadership",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPanZVSFcwU2p0YmlObFpCVndwQ05iTlhfT0lzb2IyWXRMbHp4emcyTWJRdjlrR3duYXhub0RqdC1wNTZhZzl6TjVLQlVsbVdzeUg5T3AzNE9Ob05GU2FVdHlfV0I4cncxR3ZNMGV4eDM4cnFSWDlYNTVZY2tURnlQc2htYzJqXzdJWmFvcHVLNGhNbjRNYlRtZHoxWV9xT1VNbUxyTDBrbTE4X01VQXVfMldGZkFPQXlUUW1HTGoxdloyeXVWd0xzSlJuOGMtbVpqaW93aTI5YjVrcmU3Sm0xQ0I1WFFDZw?oc=5",
+   "date": "2026-12-14T01:56:08.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-12-13T21:14:40.000Z"
   },
   {
    "topic": "Innovation",
@@ -161,6 +168,13 @@
    "source": "CEPS",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeVdGT1dHOWZJdElCWER1MGJyWFROQS1Pd0JWVXNaTmttSmdOeGlXOS1ReE9LamVDNFMxenlRZnpPYmpUWjBZVlhsM1ZWR29LNThNbWZ3UGhLS21ESG9yNjZZWVdQTzR5R3JDd05mZno0WXNxOXZ4Z2tpMS1QNlZsNUl4Sjl1ZHZEYWZ1emxPckw?oc=5",
    "date": "2026-12-12T07:52:46.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "FCC will take 6G NOW Innovation Series on the road to see emerging technologies in development",
+   "source": "Hogan Lovells Cadwalader",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTThQWkEtVzlKU2hMR3YzRnBnazVhTW1fSkFyODBQcV85azBFcWIwbTBBVVRPVFNSR1NSQnRESEhIZjBDamNxcXlKVWg5a1ZuaU9JVV9wV2N4ZVFXbU9yUE8zOUEzc3JveFJVRzJ4YkVYOWtnMFRGeGI5OWtzcVJKUVNna0kyTUR3UjFEcVlQbHZCQzFlZFVlQzh4bjVQSGdYcmxHOHI2bGNTUE1OYTMzVWE1dnlUUEVTNU42dUVPNkhWLWFpZ2NOZGNR?oc=5",
+   "date": "2026-12-12T04:51:09.000Z"
   },
   {
    "topic": "Innovation",
@@ -196,27 +210,6 @@
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUlVmZnUwU19CcjU5TGtmc0cwYUpPOXBqOWE3bm9xQ2R1Y29DZUNPaDZjZlk5dXhJUmg2a3Z6eXJDUlA0LUJfYXpJOE9mRjhtSlVqalhOQmdLTXBiNFFMUUFVdjhxUFZNT1RMY0t2TEFNSHh5RjNHT2RCNjVGNFQ0VHdEMngyVVA2b3EzTERBQzQ5UDJQX3hBcHhHSHdmN0JCd1JXT0ZENDVpWnExcV93b3NFdnVzV0I0Nmp5TGlndVI3VVXSAcsBQVVfeXFMTzhySUJKVkdOZDFYNUdSWmt2NHVQeURuSHFYcU53cFRJMmJObXVqZV9WQVFHT0JwQTlsZnRnX3pZRlA0OF9nVXBJQkhpQ3BHZ0phSmtUR0RkcTMyVTBWY3hxOGNqUThpekNnb2RycUhPQ28xanhSb183S1FMWDNPTkt6aTFvaXFscmNRcjNPbWUtdGxyalZvclpFSUpYd3lSSndibVNrX29Vc19DQ1ZsZWpVd25SUzBpRmVtUjMwenN0SnhkX091QXJEbmM?oc=5",
    "date": "2026-12-11T00:47:12.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Comtech Telecommunications Corp (CMTL) (Q1 2027) Earnings Call Highlights: Margin Expansion and Record Bookings Signal Turnaround Momentum",
-   "source": "GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMW9UYzVwX05nZHJnbjFsTnpIS0lTSVBFWGljZUhLNjBkY1EwWG05Yk5CcHU2YXl3Rmdxd1gtb19BZTE2bU5vTS1halluSG5CcDA0M1RwRm1XYzdydkFiWXFkdmsyVHJaZFNXSnp4Z0JhVGtMLWN0elo4NGc5QVFkOE1Vemo1NV8tU3N5LThlMHhCUnpuQ1llaC1saUJPWFV0empXbDJSZDROd1AtaUJIUVU4ZU9WWFMtZXVXQ25VTlpoMnpoaFcxUFdNdV94RzNNUjkxekEtUHdEVmZ5MTlic1VocDVvTjFsSm83VXJIbnN1QkV2YUpCd2pKLU9UM2RMRXc?oc=5",
-   "date": "2026-12-10T23:44:23.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Korean telecoms shift 6G strategy from 'world first' to profitable services",
-   "source": "디지털투데이",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTlpXdU5LaEtGQlVMZy0yZkkySnBnOW5HUFBJaU9kZGJQNGs3cFFQcWtXU2dnblhzYmViZTcybzNCVENUcU5SWmY2eFFtNHJNLTdTVjVPSUM3RHNnWWRqVmZaR2N5Z2NaRi1lWE0zRmhzWUZhV3JORTVoRFpmR1JPUFo2djdYLVd6TFJxem1qWFBoZzJkbVFCallCYjJqODZnTHNZUTZxd2FKeWxQQjk1bjhB?oc=5",
-   "date": "2026-12-10T22:30:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FG to install 170 telecommunications towers in Bauchi",
-   "source": "Blueprint Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS1VJMEpObkFGTTljSnNhWGdUR2hUekdaY3RpU2ZpLXd4RXUxU1RnMDlEX2p3dzJPX2lSaEdZUThIeS1ZVEVqSFM2X20yRm9tN2xJVzM4SXc3c3VUQ1Awc1l1OTNpbE8wMkoxejBIeVRxbVlkbXFvVTdNdnAxdHVOag?oc=5",
-   "date": "2026-12-10T21:58:30.000Z"
   }
  ]
 }
