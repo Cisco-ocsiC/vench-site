@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:57:56.360Z",
+ "updated": "2026-12-16T21:29:45.721Z",
  "items": [
   {
    "topic": "5G",
@@ -14,13 +14,6 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlRYT1FSSkdueXNDSWx5XzRmVmdvdHZNRDVaMkJHeGFMT0R0aUxtQXpZWkFBb2IxQ0QwRVR3b3Rrd0NjMDRkRmg5VFN3ckt2U1NvbDUteGk2RHNEUWc3NzViaFBfZkxfQ0IzMTVUMVAxdmlGa3Z1MFRjSmNuMUxGbWRlYU85bUlCU3UwQ1JDQ2lBYnJ3dk4telNaaFdLWXlOMERUWllUeWxfN2VjLTljc3VxUFhkTHh1QU05NlJrRQ?oc=5",
    "date": "2026-12-16T05:56:58.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "From Cloud Native to AI Native: Redefining the Next-Generation Core Network",
-   "source": "aapnews.aap.com.au",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkUXhrWTJoOFZnaWUtQ0NpQ1B3WnVyeVNSQ2hVMThybktLcGJPLWtMX05ibHF6ZTY3ZG1qSGZ5N19BaFFPYU0waXJ5WUR0QnUzNmNrZEVQNlJGTEFGVWZLcHNPTHdiaVJiZzFJbg?oc=5",
-   "date": "2026-12-16T01:41:44.000Z"
   },
   {
    "topic": "5G",
@@ -44,18 +37,18 @@
    "date": "2026-12-14T14:58:00.000Z"
   },
   {
-   "topic": "4G",
-   "title": "NCC Says Nigeria Has Run Out of 4G Spectrum, Urges Faster 5G Adoption",
-   "source": "Techeconomy",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkJDak9EZl9wek1CbHBlRk1veUZOQlBvMU96aWNrc2QyODZCT2JNY3BxdnhJbWZMeUNPN3RpclRXR0hBZ2dVTDBwR0tJOFI2Y0tfb2NBN09hT01sRzhndkM0QWVuTXM5TEdFbEo3ekRLTWw0QXpsMlBDc3R0dTlHZ1c3NA?oc=5",
-   "date": "2026-12-16T09:58:42.000Z"
+   "topic": "5G",
+   "title": "5G Networks (ASX:5GN) Combines Australian Data Centres with Managed Technology Services",
+   "source": "Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVW5TVVIxby10QnlGNjB0eEpWcUNOcHduOWRaTk40SFlHT3pRc1JUcXl2VkRUNXZjOVRZY20wU3pSM2hQVVVmTmxkb29VZ1JWbXdBSnAtSmEtRFg2RlFiTmlBcEFfV29LWmI2b1B3a2VsOGJ0Nkk1SDR1QWxzX0doVVJJVUdMdF9uMnhtS1VOSEZ1Z0VuR1hMcWpaTElXcFc5MkNJM1dKbDV0NmJadEdoR1BzM3BpNmJqbkhwV0l3Sy1VUQ?oc=5",
+   "date": "2026-12-14T08:05:00.000Z"
   },
   {
    "topic": "4G",
-   "title": "Salesforce switches to Telstra for mobile services in Australia",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzZMX1Q3dHY0YUM3RVA0NjhOdER0RlpycjRhdHdSTFRfMUZRcmRXYmlZR3UtS1R0SllHUDE1ZWpwWkNPVjJ2TkJQQWJCRFM0LU9RWDJDcVZTbzZpbGpHVV9TaUN1WmVFb0lCQTlnck5YZW5kZDk3SmozdjFhenBwbjgxWGUyMjJPbm5QdGs4X25jQ3huQ1JERnhuTTFzVllUeWduTGhyZGNYZw?oc=5",
-   "date": "2026-12-16T06:04:47.000Z"
+   "title": "How 5G Technology Is Changing the Smartphone Experience",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0wzWlp2VldfMDFKNUxFcDgtRjJDUk9EYVNJb1pZWUNuTE9LSVhZOXhaS0tMNnd1d2F6VTE4TWdLb0owcFcyTXIweF9UQWxQRmtsRzdYaFlQOXNyWlY5SUQzMS1TZ3RLSFNpUGlGU0J5TnZhSWNuMTlGUThsOHIydGlaekdoUlQzYTBB?oc=5",
+   "date": "2026-12-16T17:05:36.000Z"
   },
   {
    "topic": "4G",
@@ -86,11 +79,32 @@
    "date": "2026-12-15T14:06:31.000Z"
   },
   {
+   "topic": "4G",
+   "title": "Powertel activates Plumtree–Vic Falls link ahead of 2027 LTE relaunch",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGgzanFpek1YVnlvRHlucFhPQTFhY2hyRm55dHlEWFFxbTNJM1ZhN0lwY0pUa2hMMnZ4WW9BSFNodGVDdTlxdFZiRUNaVE8wdlNGWC13bG8tZzhEWFpjZGxXMzNqOVZubEhxNFVaQkhfMUc2NUZEYWdPQUw3RE5xM0x3azAzY3czWnhxaFA5SHFBN3I3bHZNaFlaYUs5NnF6NW9xUXdPeUtaREF2RkFlMVVB?oc=5",
+   "date": "2026-12-15T08:25:01.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Fiber Optic Networks: Connecting Mexico's Industrial Corridors",
+   "source": "Mexico Business News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2lCOXN2aDhNTnJIcHA2YXFPMDhDNlA1cXVxR2hDN0t0WnlQdU4xRUVwXzFGTHBSaHZxLWJaNDVyemZ3cXVJT2ROcjhtaUM5UmZnd3hxZ0FlX0t0d25ULWQ0ZERwQS0zT1k4VFpVM01Zdy1PdFQ4V1hLUXM5N1A4dkNueUtaT1QxZjFfZm8zTWx2ZV9hZnliaFlfSHZGVmNQZ3dhWE9rUkxrSTlI?oc=5",
+   "date": "2026-12-16T14:46:34.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Orange and SUEZ Extend Copper Recycling Partnership as Fibre Rollout Accelerates",
+   "source": "ChemAnalyst",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFRVR3hpSm05QTRtNU10a3FkWUI2Vm5Odk8yWU5RR3h4Q3FfbDluaDZXR001Q3FFYktTTElYS2tIdWZITXU5b0MxY1NRb0ZxSHMxdjNoRkxCM0VqM2dkQ25FX3ZiQS1uYmZCTUtBM05jSmJFQW5MV0xnTmVOcU5kUU5CZm90UFpjSWFVOEZ0bnBzT3RQY05KRVBVS1dQdVVpTHhkSG1Ham5Sd1MzZmxV?oc=5",
+   "date": "2026-12-16T13:37:23.000Z"
+  },
+  {
    "topic": "Optical fibre",
    "title": "Benin telecom regulator engages ISPs to tackle network expansion hurdles",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTI4aldza01UeDlCaWxuSnVNdzFMX1FDWHdhRWNVZnFaRVI4a0lMVzBUTEJtZlFENHBZb1BQZTQ3RVNETEJsbUgyeWNRY0U2aTk3MWg4WjJCZXd3ampob1R4NUdlSUF1RXdxRG5xWHhoU0w2d0djaWRZM0t1MWd1ZUtNenJBOXJDbU5OeXYxMWpYdzFzd0EzMXNDeTJNOHBCSWVyWGRyb2c0Q0Jxc242SmtUWkE2UQ?oc=5",
-   "date": "2026-12-16T10:23:56.000Z"
+   "date": "2026-12-16T10:25:55.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -101,10 +115,10 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "Algeria invites more 6 African nations to join Trans-Saharan fibre-optic project",
+   "title": "Algeria invites 6 more African nations to join Trans-Saharan fibre-optic project",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVlY0X3lxWDNwaDFkU1FjcF85UUdqN01JNzVqWFdrUWgwc3g4di1XZGxKNGM4Mk1LT1l4eFBxR0ZSTVhOVUY0VThzNy02eWVHckFVTlFGdlVLT0Fkb1ZfSGNLU2drQldhWUlSd2loRjB0cld6cnFUYW9YNkhSNHBWak9ybmlKM09mMGVBNUFaNHc5TTJZVVJEQnl5c3BFR0JWWEtGRUlDbFJzWHJsN1hJaDdJYUlnTWppMGZzbUYyaFI?oc=5",
-   "date": "2026-12-16T09:05:22.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjlxUENXRkpsTGVDWXBUdkQyS21wSlRETmQxajNQWWdTY0NCYXVhRGFHZVBXNWVGRi1RMGZhOU85V0RRVWk1M1ZsZW56Z3IyOG9TaXhCVjN5NVZnY2EyZ2dKTkFkcUVWWEpyMlVGaTFMT0dJTkVTRk5JblNpZFc2bW5zSnpMQmxJMzNWS21LSlp4RGJoVzBZRU4zaUw2dmdnX1U0V0RhN0djWXFZS3ZXaXZFWHJEalVKYk16MzJRSnA?oc=5",
+   "date": "2026-12-16T09:27:22.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -114,18 +128,11 @@
    "date": "2026-12-16T00:19:07.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Germany approves EUR 1.8 bln for fibre network projects in 2026",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcHlVUDhnaEZEUzVHdzBETGNqamRoTlFCcGt5cTcyRmhIdWVHUFdPT09iTWQ5ejRoZkUzLXJBX0lxNUFiODB3ZHVMRVpOeXhKUXVxS0o4UVpTcDZDOF94LTV3RldGejZvaDNCOVo2RURsOHVJZ09ZOEVyYUZnVWZ1alM3YUFUX3JULVd0SXpKcVd1VWxZQXhpWGlVWEV5bm9nR3FIYlk2ODFQQnFFT05Nam9mUHRWM0RCSVZ2RjNmZk5FMFVKQnZ6VEwzNA?oc=5",
-   "date": "2026-12-15T13:57:29.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Prolonged power outages disrupt telecom services in Nawabshah-INP",
-   "source": "Independent News Pakistan",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUhEM2p5anE5YmZicEI3elFHcDZYVExaUGhRY2haTXNNekhVTnFHQlhzZW5Qeklqc2FJOXhEc1UxZkpPTDhGVlBQaWZQQjhQTnR3V1ZJMHNpajFGaWF2LXNWN2k4dWpDdU9wYy13cXNzQS1zQ3dkNVQxaXh4MHhNVVFzN2xfWFRPNjNBT2h1cjdLVjJqazVRay1ncGExb3NNWmlWU2Y5ZTN6OE9SRG03Ujd3?oc=5",
-   "date": "2026-12-15T11:57:14.000Z"
+   "topic": "DWDM",
+   "title": "Fiber Optic Networks: Connecting Mexico's Industrial Corridors",
+   "source": "Mexico Business News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV2lCOXN2aDhNTnJIcHA2YXFPMDhDNlA1cXVxR2hDN0t0WnlQdU4xRUVwXzFGTHBSaHZxLWJaNDVyemZ3cXVJT2ROcjhtaUM5UmZnd3hxZ0FlX0t0d25ULWQ0ZERwQS0zT1k4VFpVM01Zdy1PdFQ4V1hLUXM5N1A4dkNueUtaT1QxZjFfZm8zTWx2ZV9hZnliaFlfSHZGVmNQZ3dhWE9rUkxrSTlI?oc=5",
+   "date": "2026-12-16T14:46:34.000Z"
   },
   {
    "topic": "DWDM",
@@ -161,6 +168,27 @@
    "source": "Sebastian Barros Newsletter",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
    "date": "2026-12-05T17:57:04.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "EU backs 6G development with €225m funding",
+   "source": "Computer Weekly",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkNvejRnYmxGYlBhUTA1RXV2UURpZ2FUQXE0VThLaHhKSTFiZ0FST1JsRy1WM3ZuNFRwSUVzdzRQaWJ3TVlSMlc5WUdNek9NWmUybFE2WjJnd3JCbFVvWFN5RkJUMzlHSmRmYUpCYTVMXzBNYzg5LXhCUE5ibnBnSFc4YUtIZTgtaktGSUFtbDA?oc=5",
+   "date": "2026-12-16T14:16:04.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Europe Launches €225 Million 6G Funding Program to Accelerate AI-Native Networks and Commercial Deployment",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25MZVA4TzR3U1Z5RFNicmNkSFZpZm1BRjc4UEFhZDRHMWhRWGlXVHVMVDlJY1JINzVsZndSMEltNHpnVVFqeFNfcm9VYmFOcGh3d0dYVGZMWFBJaWpnblg3Z0ZOdHZZN0pMMVVsa09ZU2NFZzFfYnNtakRRWkkzcGtqVktGbWNBNFBF0gGTAUFVX3lxTFBDaUU4c0ZvcktLMGs4cERCM2FPRUs1TlM4Q0RhakhrS0JMU3FJVGVqS3JuTGI3dkItWTEtRm1SOGN4clhpS1htdGsyRWVQLTU4OWpsajI5M0VSZTBFQkZLazdGeXkwQ3E1ZjlELThBUTZHQmRNTjBNMnpEMlVHcXJpaDYzNEUtbFhHYk1CVU9XZW0zZw?oc=5",
+   "date": "2026-12-16T12:38:12.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "EU to start EUR 225 million call for 6G research projects in January",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJZTDdKaGE3UDRoQW5WMHIwUXVCYkxZTTI4OHF5U0p1WEs3cjhUcklmMVc3d1RSVktVelpTTnpQOW1xTW1QanRGcW5sZ2ItMjZrWi1UY1hreUJoM055eUFkbXd5MUlBbW9JVEpzRGVVVjItT214eXA2VXFKZVREU19wNV9pRTd1YUZzcmRpQlhKSTdnU3JCeUY3VlFLbmpIZy1EOVd0VGNWUkt3bU9aZA?oc=5",
+   "date": "2026-12-16T11:59:09.000Z"
   },
   {
    "topic": "Innovation",
@@ -206,31 +234,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Yulchon TMT Report: South Korea's Telecom Industry Needs a National Strategy Again",
-   "source": "매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UbXJBa0JLSDFmcVlDdmxIZWM3a1N4NHp6ZU5uLXBENXhnMlhJWFF2bHgyZ2xYUy1QY1FlWFFSN3gtNF9sUkw0RTJ5QU16ZURJX1E?oc=5",
-   "date": "2026-12-14T22:00:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Enhancing the reliability of telecommunications infrastructure, Hanoi Power Information Technology Company reaches the Finals of the \"Innovation and Digital Transformation Solutions Group in the Industry and Trade Sector\" Competition.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOERrcFREazNEdXNHNGNabU5mVTZJbEpHanlEQkRXYURGaFR1WF9BRGxBYkJra0xjalZFRmZVbjg2VUtaeU91djk1M05Na0NMcUJqOXBZNHRqSkdJUFlKSFpZcWlYUXBfSmJJdGM4UXJSNnFKcTFaRExzNE5QckNHR01PMkVtY2M2bWJEb19iSkJnOF9BQTR6U3QtVktqWnB5eTFWR1hIWnJBQjIwMlozZU4wdm84S0d2cG45ZVl2bm1hR3lkS1NTQnRMWXV4Z0RQTERJNU03MUl0M0pSX3ZUcHd2V0hJeGhkTXRjbUhnLVRKaW1NX1ZhZng5RnluTTFPVGY5UkRCWEd4MGdqQ292cThOMU9DdDd3RFlkRHY0RkM?oc=5",
-   "date": "2026-12-14T15:54:16.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Another 6G forum launches with AT&T, Verizon, Apple, and more",
-   "source": "SDxCentral",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLTRENkM5dWtvU0YxRnNzbW9oUURNbjZUN25PREJuVWdKUEFlOHlIUWF0ZGZwanhkTVhOR2tZNVQzaHJQQ0tseEJWN0JmUHBsVVVTWW5MeV9qYTJRa0w3UXdPaDNzX0pyZU1MTm5QX3ZtN2VpWFNySkx2QmRvdTNiSDJrcy1abXhkSXdjWjBmejRtNk5X?oc=5",
-   "date": "2026-12-14T14:25:26.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Budget Mobile Market Heats Up with Price Wars, Record Number Portability",
-   "source": "Aju Press",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wdjJsSjd5ZTQ4U3l2TkdEbzFseTRJNG5aYUJWRVlWelVDX3lqVm5qeWdGUHh2bUdjN0t1bnR2UWJqbDBBeTR2N1htUFZsRVh4VFdWTHJpY04tUFU?oc=5",
-   "date": "2026-12-14T14:00:00.000Z"
+   "title": "FCC Ramps Up Push for 6G as Critics Warn of Mass Surveillance, Health Risks",
+   "source": "Science, Public Health Policy and the Law",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTIzMEZFdjExdTJVQjBOdkJZNTdfQ2o5ZG13RFlSYzdIUzQwVUhwRzdQOFNZcEtLaFNzcXpFQmt5eThSUGh3WEFPeUdhTzF1RlEtS3ZaTXRJT3lxdWtPRUFtYWgtQktQcDNLOGhnMzFlMzVpRzZWejRQTFdzRVpYRmNEYWxGZXhWbms1QWlTd0d0eG5vQ1gwWktVV2JCWUthUGJTTktfRlhNakxEZUJtazZRaw?oc=5",
+   "date": "2026-12-15T22:28:05.000Z"
   }
  ]
 }
