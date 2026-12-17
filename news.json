@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-16T21:29:45.721Z",
+ "updated": "2026-12-17T01:58:03.531Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Ericsson, Telstra Enhance 5G Advanced Automated Energy Saver to Support Multiple Customer Throughput Targets",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLTRrRUdhdTBvcjdxb2tZNDZpOFlpR0d2TWhtenlkVG5Xd1VtZmpjNmduOUNjN05uelc0NUQtekxRVWJjaGtWSGJYU2hkMGFBNDRST2V0S0xUOHY3QmM2eTdqdEVpejJIcDlCdmN4ZWxHb0JZck50Vi1WVGRCb25ROXJHMTlHaURyYWllY3Eza2czTS1WRURDYndtSy12N2FOUXZ1Y2NjWUx2eFgxeC1kaWtVNkRFUmFGeVJyVWxSZl9vNUM3QXZEc1AwYUhILURSY1IzRmx5ZEE5VnNBQWNxU3FocGExeEM5b1hGckJFZUJwNjRG?oc=5",
+   "date": "2026-12-16T23:33:08.000Z"
+  },
   {
    "topic": "5G",
    "title": "Salesforce switches to Telstra for mobile services in Australia",
@@ -35,13 +42,6 @@
    "source": "TradingView",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXZ0VktuSWhUdVJ5dlhiZ0g0XzdleXVIbzRwOW9wazdWU2lkUWJsTlA3a0RpS0xrLVdPRUFYREhXRHJhbUd3SUh4VFo1R1RQZkRKa1pGMkZrNE15UF9DWjhRd2RYNzliUVNHcDBPN0drUXFLakRDa1ZXZVQza2cyMlgwWFFpbHlYdzBnZlBxeFhFN1RsZEttU2RoZFZxWU5OUktWTWdrbTdkSGhkdFhjVWFKY3NrYldYOHRKOG54RzQ?oc=5",
    "date": "2026-12-14T14:58:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "5G Networks (ASX:5GN) Combines Australian Data Centres with Managed Technology Services",
-   "source": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVW5TVVIxby10QnlGNjB0eEpWcUNOcHduOWRaTk40SFlHT3pRc1JUcXl2VkRUNXZjOVRZY20wU3pSM2hQVVVmTmxkb29VZ1JWbXdBSnAtSmEtRFg2RlFiTmlBcEFfV29LWmI2b1B3a2VsOGJ0Nkk1SDR1QWxzX0doVVJJVUdMdF9uMnhtS1VOSEZ1Z0VuR1hMcWpaTElXcFc5MkNJM1dKbDV0NmJadEdoR1BzM3BpNmJqbkhwV0l3Sy1VUQ?oc=5",
-   "date": "2026-12-14T08:05:00.000Z"
   },
   {
    "topic": "4G",
@@ -157,17 +157,17 @@
   },
   {
    "topic": "DWDM",
+   "title": "SC Upholds Classification of Optical Network Cards as Parts Under CTI 85177090",
+   "source": "TaxGuru",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWFrVDZTellSQWR3SUQzZnF2M3JIMXl6Um1yTlRzaVkwUS1jLWNoY253aDlsNHZPR1NoeHhrSVRzb3B2VlJFOVVNdEJncnJhM3J6ZzRmdG5yX0NlRWE2SFMyck1vb0tMbGVzQmlSM2tyMEs3Vm9Fem9heE9SREMxUnNnSFlVcFNIcWZOZkotY2xwTFBQMTVkajBEUnIyTlpNQmNraA?oc=5",
+   "date": "2026-12-13T04:32:07.000Z"
+  },
+  {
+   "topic": "DWDM",
    "title": "Praveen Kumar Pal’s AI research points toward a new era of intelligent terabit optical networks",
    "source": "India.com",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUpWTXZBRjhNdmRxbUlnYXlYV2RXbkVPWGNKdXQ4cG9vY2JwSExVX2VpaC02Znp4dWFmbEZzYUJ0cDdYRGxRZmNHNUl1b2ZGbFVYLW9WT2tQbURTYkxuX2M2Qmw5RVo0eUFNZWZnQW50NUsyWlQ3S3BRX3VUMDhCbU8zM3cxZjVDN2xRQzFNZmlhWElucjZNWUVRRk9LWF9EX2JUTGYwTE50a0RFR1ZlUnd1WThuRFJsR181dUdlSDNfS0NDZ01GdW0tNNIB0AFBVV95cUxOTVZBNVBXVUktVDlZQTY2NUt1Q1M4RzJUeDZ5eEhPQ19LNXlkRE4yTFlfUm9PcmxFWk1QSFRmY2pWRXR6VFpUd0Q0elBpT2FmaUt4dUxzOVdHZkRxNXJwUk5JQ29EWTg3MGI5b1AzcVJuTmY1WUxkZHM0QVZxT3h1eDU3TVdCdEptQUV6MEJMUm9YZEdseHBQQW1mWWF3QldvamlZNTJsU21WWlhEYzlQXzB4N2hQZjJ6MjQxSFJQeFZ5M09kMHREYjFtblk4a0k0?oc=5",
    "date": "2026-12-09T07:58:00.000Z"
-  },
-  {
-   "topic": "DWDM",
-   "title": "Laser Wars: Who Will Backhaul Space?",
-   "source": "Sebastian Barros Newsletter",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
-   "date": "2026-12-05T17:57:04.000Z"
   },
   {
    "topic": "Innovation",
@@ -185,10 +185,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "EU to start EUR 225 million call for 6G research projects in January",
+   "title": "EU allocates EUR 225 million to 6G research programme in 2027",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJZTDdKaGE3UDRoQW5WMHIwUXVCYkxZTTI4OHF5U0p1WEs3cjhUcklmMVc3d1RSVktVelpTTnpQOW1xTW1QanRGcW5sZ2ItMjZrWi1UY1hreUJoM055eUFkbXd5MUlBbW9JVEpzRGVVVjItT214eXA2VXFKZVREU19wNV9pRTd1YUZzcmRpQlhKSTdnU3JCeUY3VlFLbmpIZy1EOVd0VGNWUkt3bU9aZA?oc=5",
-   "date": "2026-12-16T11:59:09.000Z"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
+   "date": "2026-12-16T11:58:40.000Z"
   },
   {
    "topic": "Innovation",
