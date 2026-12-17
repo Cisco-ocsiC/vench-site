@@ -1,12 +1,26 @@
 {
- "updated": "2026-12-17T01:58:03.531Z",
+ "updated": "2026-12-17T08:00:22.219Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREx2Znc3eWVtOXdKYjR4bnNiLVRITzV6MER5WkJhc2xVMHVreUJ1TUduaG0zVUhFZldXWGQ3UXEyNkdJeE9sYUR5MFotRkVfOGhLRXk1eUVqeEg0RWJiWVh5UXlzWVFybVFDcEZ3UFZ2a0k4RGhmUVRUbEkwM2k5LTJxdlljTzdPaTRRRVhycWpXRk04SnltNHRacnhKVkhMT0E?oc=5",
+   "date": "2026-12-17T07:31:51.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "T-Mobile Down Now? Thousands Report SOS Mode, No Signal As Outage Hits D.C., Maryland And Virginia",
+   "source": "International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2ttMkdpelZTcHFNX2FYdjFocnFoU0JtQ0N2QnFQWHJldUpUMUVlYUpFWGtSbllkbFVFRC1EbWFRaGRUalc4UnU3em5kSV9UTmVXMldHc1ZpWXF1OVlvczlfdHpBeE9lbUtsdlBuTGFOa29EcVR4QjQwSWxqR1Q3UlNhZEtNdnZoUVE?oc=5",
+   "date": "2026-12-17T07:07:53.000Z"
+  },
   {
    "topic": "5G",
    "title": "Ericsson, Telstra Enhance 5G Advanced Automated Energy Saver to Support Multiple Customer Throughput Targets",
    "source": "The Fast Mode",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLTRrRUdhdTBvcjdxb2tZNDZpOFlpR0d2TWhtenlkVG5Xd1VtZmpjNmduOUNjN05uelc0NUQtekxRVWJjaGtWSGJYU2hkMGFBNDRST2V0S0xUOHY3QmM2eTdqdEVpejJIcDlCdmN4ZWxHb0JZck50Vi1WVGRCb25ROXJHMTlHaURyYWllY3Eza2czTS1WRURDYndtSy12N2FOUXZ1Y2NjWUx2eFgxeC1kaWtVNkRFUmFGeVJyVWxSZl9vNUM3QXZEc1AwYUhILURSY1IzRmx5ZEE5VnNBQWNxU3FocGExeEM5b1hGckJFZUJwNjRG?oc=5",
-   "date": "2026-12-16T23:33:08.000Z"
+   "date": "2026-12-17T01:42:38.000Z"
   },
   {
    "topic": "5G",
@@ -30,18 +44,11 @@
    "date": "2026-12-16T01:40:00.000Z"
   },
   {
-   "topic": "5G",
-   "title": "T-Mobile US clinches Serve Robotics deal to supply 5G-A, edge compute capability",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDJfUkluQWprTnFXWW44dlNveFVfWFM4OHhwQkxLWHVzS3RQMktKTG8wRkJTeklRby1XeXVVX0xIYV9lbHhZTFYyS2wyTHhDWjVhYlpaUjRKeGxUVE1YSUFxa3dWX25sSnFqMVI0QXNjakRDZ1RhMmU0RXBfVFRuN2VvV1FKZWREUGFDRVJ6ejlWYUFIZFRSOFEwemxJX2hrVTlFOGlKcVZXRjEyU2tNcjlUcTlyekdTWXdsNURKRQ?oc=5",
-   "date": "2026-12-15T10:32:44.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Will Serve Robotics' T-Mobile 5G Deal Fuel Its 1,700-Robot Expansion?",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXZ0VktuSWhUdVJ5dlhiZ0g0XzdleXVIbzRwOW9wazdWU2lkUWJsTlA3a0RpS0xrLVdPRUFYREhXRHJhbUd3SUh4VFo1R1RQZkRKa1pGMkZrNE15UF9DWjhRd2RYNzliUVNHcDBPN0drUXFLakRDa1ZXZVQza2cyMlgwWFFpbHlYdzBnZlBxeFhFN1RsZEttU2RoZFZxWU5OUktWTWdrbTdkSGhkdFhjVWFKY3NrYldYOHRKOG54RzQ?oc=5",
-   "date": "2026-12-14T14:58:00.000Z"
+   "topic": "4G",
+   "title": "EIOTCLUB Highlights No-Contract 4G LTE Hotspots for U.S. Travel and Home",
+   "source": "The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ0dhS3dFMURNanBaYU1MQ3NLNURQMnFNanpEX0VwTGVQNzFHRGw3c1o4bUItWG80Y2dKZ2NHdXlGcXJWLTZBTU12SGZOLUFYZzVSYTcwU255UVFWZ1QzbWNCN1RQOHBQOEJnYTYzX0lXZUNlbFJrcWF3U2pQSmxtUmMtN25McGJ2M0twT2o2LVo0ZGdBcU55ejIyeVFoU1BtTGRSSXJuc3JsT29HOGp5N0dGRWJ2aE1uTDN5UjdWUzhpMmIwSFUyTDQ3RFhBVTNzcjBORlplb3FQU20x0gHiAUFVX3lxTFBTcUhCZW9RUW9IWllONGplVF9jV2ozWE1qVF8zaWRwMEg1RW1zdzlXcFdueDRtdlFKd2h3aFdKSU5BMlAxY3UxY29oeEtLZmNCckxvUmxDcHFsU2tWYnFfMVdZcWFvdGtvZy1VYTdHTG9PR2pVdFJfMVQyZGpGRTVHb3NESzZXOHpTVlB4STI5QzZTcHliQ2hsUTNNaTI0VFNBVjdmdWoxLXFkU1Bva0prb0lqR1A1eFVrUWhudFk3Q0ZVMF9nYzZ1S0t6bmpDSUUyeHZhem92dnJRTXZBNFBVVkE?oc=5",
+   "date": "2026-12-17T02:59:46.000Z"
   },
   {
    "topic": "4G",
@@ -79,11 +86,32 @@
    "date": "2026-12-15T14:06:31.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Powertel activates Plumtree–Vic Falls link ahead of 2027 LTE relaunch",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZGgzanFpek1YVnlvRHlucFhPQTFhY2hyRm55dHlEWFFxbTNJM1ZhN0lwY0pUa2hMMnZ4WW9BSFNodGVDdTlxdFZiRUNaVE8wdlNGWC13bG8tZzhEWFpjZGxXMzNqOVZubEhxNFVaQkhfMUc2NUZEYWdPQUw3RE5xM0x3azAzY3czWnhxaFA5SHFBN3I3bHZNaFlaYUs5NnF6NW9xUXdPeUtaREF2RkFlMVVB?oc=5",
-   "date": "2026-12-15T08:25:01.000Z"
+   "topic": "Optical fibre",
+   "title": "IMC 2026: HFCL's Jitendra Chaudhary on AI, data centres & 5G as growth drivers",
+   "source": "ET Telecom",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSUNvY1JIRVg1aEt3U3lkX1BqOHV2N01qTi01SDFPOVAybm9sWXRWWUN3OVlzNkxnWGdGU04yV1BWZjBORDY0VHljeGtFYWpFNVJzQnZxcUZ2WVBiQy12UV9yMHZoUElLbDBqVFYwLUxUbFJPYXducDl6eUFyVmh5b0ZOak04Y0NTU2FYT2ZFemtWZ3Z0eGg2RjRaOHM4dDc1eTVOMHJmYmJQcUtfcjVsQ0RtcEpiOVd6SHBha0FxeVA4Nk1YdkNid3pGT0FFcWt30gHWAUFVX3lxTFBYTjExcDROREdhdExiVTFEYzlkT1A2cjNFRWNVS3dCcVFITlJzemtoZVB0QmVIR1dNTzBKMUhBbTRaZ1JtUUJ2Mmh6ajdKU0Q1bG1nVnNMZkw1dUZuLTFEVVVqTGtwOTFBZnFERnpWSy01bGhQOFNwSWZEdGo2ODZuZVpfS3pmUGhLN3Zpd09jNUJxb0xRTS1OQXExdnhPTDVGUTNISGN4YUdjRUtDd2tVYTN4d2oxX2xGaVcxTUl0N190bVFrLXZhVWsxeThSZGVPNW9MbXc?oc=5",
+   "date": "2026-12-17T06:45:13.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Telcos Hit By 50,071 Fibre- Optic Cable Cuts In 10 Months",
+   "source": "Independent Newspaper Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWstRWxmQWgxSXJqQWhaV1FMc1UtVm5lR0tqTW1NZ2xCbXJSb2ZIOWxaUm5mRlREOG1uY0JRSGp6ejNLN0VLR3phOVFwaHNaTTVRQVFGQ1ZaS0xqUjdoNnJ1eVdLYlhtc1B1YTNwTmZoU0JiU3NRSWhwSEVqdGhvNGw0Qk9ZZw?oc=5",
+   "date": "2026-12-17T05:36:05.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "FG plans 24-hour deadline for telecoms fibre repairs",
+   "source": "Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MQzZaNGItaHppeTJoMDJmcHRfZ1ZJRTNQYWljTGRsMjlYQ3Jud2RRdG1lRTBGRjVadHpqOHV5SndJa1NNcFJrcHZfcGxGYmJoSjBtWko2c2FrT29rX19GalZzODlReG1UMWVhM3NsT2l6VkNTcW9MSFh6M0FNZw?oc=5",
+   "date": "2026-12-16T23:09:18.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "RO 2.84 million deal to supply fibre optic ducts",
+   "source": "Oman Observer",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkt1c1RPTmtFbzF6NWZSR0NOcjF0YlM0M2JJeWc5LWkyUTgxY1pLamxKYmtEUzlWa3BucVRXbHlUTFA1SHkxeGY1ejdIQzlISzlJTkZwbjVGWjBKNi0xWXg4S0V0dDhqZ19vSUl0SXd4US1WcWZPN1pwTC00ODYwU0lVZWlvVFhNNms2UkNIZEtlUFpRQzRXRWl1RmFYM3BUNUHSAVpBVV95cUxNTmJPQU96SHAwSUxxRXdxeVo3bFJ2aUJGWTBoaGlkSTZLTXZIZVBaci10cFZibVlST1otTFYtQW1UY3E5Yk51RDFvb0dDQ04xN1pGMnV6WjNjWHc?oc=5",
+   "date": "2026-12-16T15:17:27.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -98,34 +126,6 @@
    "source": "ChemAnalyst",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTFRVR3hpSm05QTRtNU10a3FkWUI2Vm5Odk8yWU5RR3h4Q3FfbDluaDZXR001Q3FFYktTTElYS2tIdWZITXU5b0MxY1NRb0ZxSHMxdjNoRkxCM0VqM2dkQ25FX3ZiQS1uYmZCTUtBM05jSmJFQW5MV0xnTmVOcU5kUU5CZm90UFpjSWFVOEZ0bnBzT3RQY05KRVBVS1dQdVVpTHhkSG1Ham5Sd1MzZmxV?oc=5",
    "date": "2026-12-16T13:37:23.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Benin telecom regulator engages ISPs to tackle network expansion hurdles",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTI4aldza01UeDlCaWxuSnVNdzFMX1FDWHdhRWNVZnFaRVI4a0lMVzBUTEJtZlFENHBZb1BQZTQ3RVNETEJsbUgyeWNRY0U2aTk3MWg4WjJCZXd3ampob1R4NUdlSUF1RXdxRG5xWHhoU0w2d0djaWRZM0t1MWd1ZUtNenJBOXJDbU5OeXYxMWpYdzFzd0EzMXNDeTJNOHBCSWVyWGRyb2c0Q0Jxc242SmtUWkE2UQ?oc=5",
-   "date": "2026-12-16T10:25:55.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "1&1 agrees access to Entega fibre network in Hesse",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa09hN3VNd3Z6aXJ2UHhmN19GaEx6RmNVcVJBeUx3ZlhMZElyYlJWYk9QMF9rQzlwUFlnS241cW1hajg1cVhMV2lmTDQ2M1hWM0EyNEhEWUxXMkdQbzhIZzhycjhDd0FCb0dLYzdXbTV3UHFfVVhlTDI5Tzd4X2lHMXJjWHZudS1KMU9FQndpd0tVX3RUTzNV?oc=5",
-   "date": "2026-12-16T09:27:22.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Algeria invites 6 more African nations to join Trans-Saharan fibre-optic project",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjlxUENXRkpsTGVDWXBUdkQyS21wSlRETmQxajNQWWdTY0NCYXVhRGFHZVBXNWVGRi1RMGZhOU85V0RRVWk1M1ZsZW56Z3IyOG9TaXhCVjN5NVZnY2EyZ2dKTkFkcUVWWEpyMlVGaTFMT0dJTkVTRk5JblNpZFc2bW5zSnpMQmxJMzNWS21LSlp4RGJoVzBZRU4zaUw2dmdnX1U0V0RhN0djWXFZS3ZXaXZFWHJEalVKYk16MzJRSnA?oc=5",
-   "date": "2026-12-16T09:27:22.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "HM Amit Shah to lay Gwalior telecom zone stone on Dec 24, attend BSF parades",
-   "source": "Social News XYZ",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnBGQlV6SlVrUWJpaGIwUkk5MDZmQmFCalJhempLRTI2WVF0aVVsUDBNRmRMTGNvVGZtRnhjZ2hESmVYd2RIUnRaMGJhRnJQcnp4TWNFaHowY3pGMFdqaF84TS1yQVY3UUo2NXBPMjN2d3Vvd0Juei1DbXlaUkw3cGJnb3Awb3NvVFExdDhHeElzay05Wmh4T0ZFeXc5VW5lZWplT0ozbEhNNmY2VEFtSkN4M1XSAbQBQVVfeXFMUGJwRkJVekpVa1FiaWhiMFJJOTA2ZkJhQmpSYXpqS0UyNllRdGlVbFAwTUZkTExjb1RmbUZ4Y2doREplWHdkSFJ0WjBiYUZyUHJ6eE1jRWh6MGN6RjBXamhfOE0tckFWN1FKNjVwTzIzdnd1b3dCbnotQ215WlJMN3BiZ29wMG9zb1RRMXQ4R3hJc2stOVpoeE9GRXl3OVVuZWVqZU9KM2xITTZmNlRBbUpDeDNV?oc=5",
-   "date": "2026-12-16T00:19:07.000Z"
   },
   {
    "topic": "DWDM",
@@ -143,13 +143,6 @@
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks Q2FY27 Results: Loss narrows 32% YoY to ₹208 crore",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVMSG8zcXBZdXB6MjRkYnBSSVBDZEZsWHJFOVpleFQ0VmZrMFJVRngteFhzblhBVDV5dlZHSGM0VXhaY09SOVRiQlNGQXVUcmd4Nzk4WmVyR2ZaQWFwc2Z3dk1IWVQ2eXl2QUZjaEktbHVfSDhvQ0FCLUtVZ3dGOHp1ZFV1bHRUeXBkTllwRXZudUNLNHV4Sm85N0FyT0hqaG5SWWJfLXVZcFU0WXQ4WE9uZE8?oc=5",
-   "date": "2026-12-15T04:17:14.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "Non-Zero Dispersion Fibers Market To 2035: DWDM and Coherent Optics Demand Drive Growth - News and Statistics",
    "source": "IndexBox",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWElTNnlGNEpQV0diSk1GZjZ0VVk5WUdXeEtqSDRNcnQ3cUw1dTkzM3Y1QlZ5SVRGV2d0U01VX0hPZjFhcXlfb2xORFNjeld0SnBIN0J5Y0FpbE1faDVLX3djSjdyM1B1THVQN2RIR3M5Q0w4amo1WkJlbC11SE1ua3FPaXlUZXNrczhLTG9fMml1UlctekNMUWZnalNSSXZqUjhOeHVXbFowbklkTndtWE4xUFAtcnpEck5ibjYxVUZwQ0pfSUMyd283MzNFWGdxSktwenJ6UUFSWTA?oc=5",
@@ -157,17 +150,24 @@
   },
   {
    "topic": "DWDM",
-   "title": "SC Upholds Classification of Optical Network Cards as Parts Under CTI 85177090",
-   "source": "TaxGuru",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWFrVDZTellSQWR3SUQzZnF2M3JIMXl6Um1yTlRzaVkwUS1jLWNoY253aDlsNHZPR1NoeHhrSVRzb3B2VlJFOVVNdEJncnJhM3J6ZzRmdG5yX0NlRWE2SFMyck1vb0tMbGVzQmlSM2tyMEs3Vm9Fem9heE9SREMxUnNnSFlVcFNIcWZOZkotY2xwTFBQMTVkajBEUnIyTlpNQmNraA?oc=5",
-   "date": "2026-12-13T04:32:07.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "Praveen Kumar Pal’s AI research points toward a new era of intelligent terabit optical networks",
    "source": "India.com",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUpWTXZBRjhNdmRxbUlnYXlYV2RXbkVPWGNKdXQ4cG9vY2JwSExVX2VpaC02Znp4dWFmbEZzYUJ0cDdYRGxRZmNHNUl1b2ZGbFVYLW9WT2tQbURTYkxuX2M2Qmw5RVo0eUFNZWZnQW50NUsyWlQ3S3BRX3VUMDhCbU8zM3cxZjVDN2xRQzFNZmlhWElucjZNWUVRRk9LWF9EX2JUTGYwTE50a0RFR1ZlUnd1WThuRFJsR181dUdlSDNfS0NDZ01GdW0tNNIB0AFBVV95cUxOTVZBNVBXVUktVDlZQTY2NUt1Q1M4RzJUeDZ5eEhPQ19LNXlkRE4yTFlfUm9PcmxFWk1QSFRmY2pWRXR6VFpUd0Q0elBpT2FmaUt4dUxzOVdHZkRxNXJwUk5JQ29EWTg3MGI5b1AzcVJuTmY1WUxkZHM0QVZxT3h1eDU3TVdCdEptQUV6MEJMUm9YZEdseHBQQW1mWWF3QldvamlZNTJsU21WWlhEYzlQXzB4N2hQZjJ6MjQxSFJQeFZ5M09kMHREYjFtblk4a0k0?oc=5",
    "date": "2026-12-09T07:58:00.000Z"
+  },
+  {
+   "topic": "DWDM",
+   "title": "Laser Wars: Who Will Backhaul Space?",
+   "source": "Sebastian Barros Newsletter",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
+   "date": "2026-12-05T17:57:04.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Xiaomi develops 6G smartphone amplifier with record 57% power-added efficiency",
+   "source": "TechNode",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEFzeUsxWHRISEtoSUQzWHZSb0V6MWlXWUJvdDd3RHJEdHdPamF3enpXbnFINEFCUWRCQ2Fud0ktWk1WYUFXRkRyRjlJN1JvdmR0LVlmb0Z3U0txbnBZTmhPNVB3aHJDTkU4d1dtdDAtZV8teTdVR0hrdjBwTnJEVE9JWEU5RjNVZEJzMzhub2VMWkZra0h1Qi1KUVkzVnhDZTM1U19wNmN3TExpVVB3?oc=5",
+   "date": "2026-12-17T06:27:37.000Z"
   },
   {
    "topic": "Innovation",
@@ -185,17 +185,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "EU allocates EUR 225 million to 6G research programme in 2027",
+   "title": "EU to start EUR 225 million call for 6G research projects in January",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
-   "date": "2026-12-16T11:58:40.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India joins 24 countries in global initiative on 6G technology",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
-   "date": "2026-12-16T11:34:21.000Z"
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJZTDdKaGE3UDRoQW5WMHIwUXVCYkxZTTI4OHF5U0p1WEs3cjhUcklmMVc3d1RSVktVelpTTnpQOW1xTW1QanRGcW5sZ2ItMjZrWi1UY1hreUJoM055eUFkbXd5MUlBbW9JVEpzRGVVVjItT214eXA2VXFKZVREU19wNV9pRTd1YUZzcmRpQlhKSTdnU3JCeUY3VlFLbmpIZy1EOVd0VGNWUkt3bU9aZA?oc=5",
+   "date": "2026-12-16T11:59:09.000Z"
   },
   {
    "topic": "Innovation",
