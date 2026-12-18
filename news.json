@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-18T04:17:02.743Z",
+ "updated": "2026-12-18T10:52:15.580Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Optus, Ericsson & MediaTek Demo 5G Advanced Low-Latency Mobility on Live Australian Network",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2piS05vYV9uRVlkd0YzdUxlS3lPcTJKWnNNVlljSF9jTmlMYkFhcFlWN1J4ZUlTaUFTbUM1aUNKSGdVQnRYVUg5R3ZnS0poYU1aR2p0UnBVbWdFQXV2T00xYXFSSUlTQ1piSnBpZDFCVVE5TDBrY3JzWHNDclpQdmUzTlZTdjNEemZhaHpFdE1mYUZ3VzJ4bXo4d1habXRrYjhVazY3RTIzVkVkSU9wdDJtNTdTcnhMUDJMSTkzVGJ6dzEyQWYwTWxpZHVBWC04clR5b19WeklJRU0?oc=5",
+   "date": "2026-12-18T04:47:21.000Z"
+  },
   {
    "topic": "5G",
    "title": "Optus Cuts 5G Handover Interruptions By 20 Per Cent In Live Network Trial",
    "source": "SMBtech",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFET3EtbU9lTERvNHdndXgwSkJvRzgxUHBOWFQ4NmE2M2JaZGtjaXRybF9zWGNyT0ZaOURmMEVBLXRRRjlpQTMyc3B2TmNUODZEVy1CT3VPRU9ZYjhucWQ4ejl2azFRc1JuX1pxOWhab19zVTIyRTRHWlQta3VYbzkwZi1xT3RsXzM4U3o0WWFueXhQa1ZOODdlTFJZNzg?oc=5",
    "date": "2026-12-18T02:40:38.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Optus, Ericsson & MediaTek Demo 5G Advanced Low-Latency Mobility on Live Australian Network",
-   "source": "The Fast Mode",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2piS05vYV9uRVlkd0YzdUxlS3lPcTJKWnNNVlljSF9jTmlMYkFhcFlWN1J4ZUlTaUFTbUM1aUNKSGdVQnRYVUg5R3ZnS0poYU1aR2p0UnBVbWdFQXV2T00xYXFSSUlTQ1piSnBpZDFCVVE5TDBrY3JzWHNDclpQdmUzTlZTdjNEemZhaHpFdE1mYUZ3VzJ4bXo4d1habXRrYjhVazY3RTIzVkVkSU9wdDJtNTdTcnhMUDJMSTkzVGJ6dzEyQWYwTWxpZHVBWC04clR5b19WeklJRU0?oc=5",
-   "date": "2026-12-18T01:25:46.000Z"
   },
   {
    "topic": "5G",
@@ -45,6 +45,27 @@
   },
   {
    "topic": "4G",
+   "title": "Deutsche Telekom, Vodafone Germany announce record data traffic in 2026",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVFRWURPM0JVU0R5TTZvZDdnZUt5NVhyMWlneEh1Q3JQclhtbElBcDhQUUNYQlVzb2tEZm4tbVZRMzA0Tkl5djJQREd2VWtScS1wSXBWVW1IcDNUWURpVUdLeVlqUEp1WlVZWWExMUpjX3pJVEN5aG8wbUlJS3hwOVRNRURiT1dHejdRR01sVlVfQTRnMFFXS2RTRDk3RWtNMU96TEc1S1o3UEthaFdIdWRvMA?oc=5",
+   "date": "2026-12-18T09:26:45.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "From 1G to 6G: The history of mobile networks",
+   "source": "Government Technology Agency of Singapore",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlJLRXpWbENSUWtuWDlfeTNjU2tJT1ZDZFhDVFg5ZUp0V0xfb25uYW5NLUhBUURHa1l0Z0VkWEFrV1gxR1V6aDQ5bDZNUU5TQkQ4SHppUExNem50UDJwcnJRbXJKYXVsUUFYbTJXZWc5VTNjczlzdkZ6akFwZGpTaW85cnFGQQ?oc=5",
+   "date": "2026-12-18T07:54:30.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "LG Validates SDA-Powered Automotive Smart Telematics on T-Mobile's 5G SA Network",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0FQdGx5VGpnWlRGTzFpLVo2X0JQNWlnLThoaVhfMWhrMWFDbXRYNEpXX1Q5TU1VdGpNVlVIcS1TQmpvWmZWbU9SMnNidnloSGxZS1BlLXZrelY5d0NSMEZpRFNkRVBfbW5iczhPWkNFU2tWcW1TWUlfOHBOUTlnZXNxOS0tSjVBQ1RDeWVkeDl0N01nQUhFQ1NFUEptRlgydUM5bGFFQTBRTGRJbUdGNEJSYW1JZVhJbTkwbGg3cHZ2REhLbzh1Z2FyeHktTG8?oc=5",
+   "date": "2026-12-18T02:10:36.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Brazil's Brisanet takes Banco do Nordeste 5G funding to US$140mn",
    "source": "BNamericas",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGZTcVJpb3R3N2VaS2FsVElmTXgxQTdiZVNTcl9TaWZFd25VSVhGYlJhakRfdTVRSFUtOFFyOUVqMTlnbFhqakVRdDBOVW1GaHpEQi1KdU5kYWZEZ01qZmRCYmJKc3E1YmtPeW1qcVB2Q2s1bWZod0ItV2RvUm9wQ05ybnlUNFVhMkRMSEhMMXluUkNOUW94RDg4RFNWZw?oc=5",
@@ -60,30 +81,16 @@
   {
    "topic": "4G",
    "title": "NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%",
-   "source": "FinancialContent",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPdXloN2Fjd3dnQS1YRmJXVTlWRmJGTmUwaDRCRGJsdk54ZmFCTHR5QTI1a2JKcmdSMWlhVElHT2M1WmRaNW5La1c1dmxOOWlDNHFUczhwQ2RBMjZOSF9GYlY4czkwV2RhemdsVmhhalo5dS1rTTBBMUZ2NlpjRFRscDNYZktYSWdfeEdFR1lmc3FmSktiZkRNWndSdFVVR3A1ZW0xMkUwX2dldHVFRGFQSXJka0kzU0d1aUI2QUpqOTAxWlFVRzVwYmdQX3JYLVlrcmdlaUZ4SlFyQlhTN3lfYWdLRUhIbHhjdkRha2R2ZUowUzZSY1hKUHhJX3dVOElfcHUzSE1kZU5kVmhrNVUzUlI3cG1Zc3JJQ243Q1k5TE96c1NMNHRyX2xUb0UzeFk?oc=5",
+   "source": "Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVhRNWpQNGhwZ3d1YS1URnROckZwWG5Wbm82M2oyNzFTMmh4N0g4UW1rek1KS08yR0NtSlROTFJ4ZUYyblJ5U2pxOFpja1F6M29INmhmZ2NoT0pMN2ZDb0pUVmpwSjFJVXlrNmlyM25TX1JXNW53OFJ4MDdwdlR5bS1BXzVfSFJQOGtyS0UxTE80aTByeE0taDRzS3JlX0Z5ajk4YmUzbDIwVFBiS2JkSWNRVXRSRW9ZRUFkd2xhaVA5Q3dFaTBGek83OFVmVkYxMFhZOVRJWFFrR0taZjZFQWZkRTQ?oc=5",
    "date": "2026-12-17T13:30:00.000Z"
   },
   {
-   "topic": "4G",
-   "title": "KDDI deploys agentic AI to automate mobile network optimisation",
+   "topic": "Optical fibre",
+   "title": "M:tel BH hits 100,000 fibre internet customers",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3VUMzlWNC1HT2FLM0pVQWtMRXR4UUFHWnZfQV9vOVNfc09YR0hrZm5QM21ReFVGLVNnN2dUQnZDd09BMER2M3RQTzh5cVVZSzNoRnJZYzI4eGtvdzE1ZWhjZDRuLVBraVN3X0IwX3RuSm1hSzFjSzlsUGRrNTJZbDEyWUFaR2p2dlBfZTFaUnp6VzhNQmx3RHdvaklDMjdIZm5EMGZhTTFGZw?oc=5",
-   "date": "2026-12-17T05:10:35.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Verizon to upgrade Navy Federal Credit Union's indoor mobile networks",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbi0zX2paQWI1X2FiM3FMdzN5SzhTM3BrOG1ETWhacHhWeHRVdWQtQkRUM1g3R3FMc1R5SkthZzBEdWk2c0UxNllUWG5zMkVSaUtxX0FTU2pfTjFFNmgxZ0JEV1FJOUNVVmZaXy05TXZyUnNMXzhUQzV2RWtsWEZ4ZEhnZnhxOFY2UU1mY3BEMzhDSjVGVi1XVHNuTS01Nkxkd1dSQnBEYXFwNTlwVFFpYw?oc=5",
-   "date": "2026-12-17T05:01:11.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "EIOTCLUB Highlights No-Contract 4G LTE Hotspots for U.S. Travel and Home",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGFuVWppYkVCVGFvZUVHOHBBaUN6VFNkVWlMZmppN0s1NEVsY3hlVUtJNW51QnNNWkhLNC1JNEtZSUh0aFQ0LU5lbmxma2YzTVlWYmFvQ2RXNG10VFMwQko5STRwWFZqUi1fam1YMHJ2VUVmTEdVMTZrNHRyaTRGc1E3UFRwclp5eGxad2poWlV5V1dBX3RuRENZUQ?oc=5",
-   "date": "2026-12-17T02:52:00.000Z"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzNYSE1KY081X2tQY2xtRmVIdVlTZ0tGXzBjaUlTX2ltaDRrWG1ydjlQTjE0c192eWJxeEk5MXZIS2QzNF9iSHdDeHc2bS1QQTBKYXFrM1gwTGdxQjRRWjJvQVBpaW93Z0dmNlBJcHlrWHp3RUxnd3pTNmhRQ0d4UFpxZDJ1VkowVDJNclBlVFU?oc=5",
+   "date": "2026-12-18T10:05:34.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -108,17 +115,10 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "German parliament approves reform of Telecommunications Act",
+   "title": "Algeria invites 6 more African nations to join Trans-Saharan fibre-optic project",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGtZVXdsSlY4WjgzZVRtMGtnd1IzLXQyeHE5aHE4Uk1qdlVqY2E2S2pKQWJZcEN6S2N4anRxd1c3dXlubV8tdUVKUjllWUZHNWNqSmpfWkdDbWtsanYxWnN2QzMxYUR1VGlCWDFOeGxlU01Lb1cyRVlGUW5QMzB2R1FaZVdIRFlfVFh3RWJ0eHBwYllWcGt3WVA3WDZhX01kWllXYg?oc=5",
-   "date": "2026-12-17T14:38:10.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Multimode Fiber Pigtails Market Forecast Points Higher by 2035 on Data Center and 5G Demand - News and Statistics",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU82UFhUSlphYk5hVUxIMHFLUDU3cWNtSGFJb01PWjlOV2VnX3ZOME9Wcmt0X1RORlhaMFZuLUo0LXJoZTJsTnVLMDM1Y0RJTGpyYWZ4Z2NCaUVlVE5tdVN0NHRvZThRSTlQMFlReFV5SHFaUlhYclBLVXBNV2haaTB3QWs3TmlKLU5YQW5WV215OENNRjFhWVhMaC1NeW4zc21uUUNnanVfSE5PSWgxTVJvRUQ4aFRSd0lsd25LdDRXSmhuUTdlUm5HTnNJOUt4Q0R1Y2tpeE0?oc=5",
-   "date": "2026-12-17T13:01:12.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjlxUENXRkpsTGVDWXBUdkQyS21wSlRETmQxajNQWWdTY0NCYXVhRGFHZVBXNWVGRi1RMGZhOU85V0RRVWk1M1ZsZW56Z3IyOG9TaXhCVjN5NVZnY2EyZ2dKTkFkcUVWWEpyMlVGaTFMT0dJTkVTRk5JblNpZFc2bW5zSnpMQmxJMzNWS21LSlp4RGJoVzBZRU4zaUw2dmdnX1U0V0RhN0djWXFZS3ZXaXZFWHJEalVKYk16MzJRSnA?oc=5",
+   "date": "2026-12-17T13:45:49.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -199,13 +199,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "EU to start EUR 225 million call for 6G research projects in January",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTnJZTDdKaGE3UDRoQW5WMHIwUXVCYkxZTTI4OHF5U0p1WEs3cjhUcklmMVc3d1RSVktVelpTTnpQOW1xTW1QanRGcW5sZ2ItMjZrWi1UY1hreUJoM055eUFkbXd5MUlBbW9JVEpzRGVVVjItT214eXA2VXFKZVREU19wNV9pRTd1YUZzcmRpQlhKSTdnU3JCeUY3VlFLbmpIZy1EOVd0VGNWUkt3bU9aZA?oc=5",
-   "date": "2026-12-16T18:30:57.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "EU backs 6G development with €225m funding",
    "source": "Computer Weekly",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkNvejRnYmxGYlBhUTA1RXV2UURpZ2FUQXE0VThLaHhKSTFiZ0FST1JsRy1WM3ZuNFRwSUVzdzRQaWJ3TVlSMlc5WUdNek9NWmUybFE2WjJnd3JCbFVvWFN5RkJUMzlHSmRmYUpCYTVMXzBNYzg5LXhCUE5ibnBnSFc4YUtIZTgtaktGSUFtbDA?oc=5",
@@ -217,6 +210,13 @@
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25MZVA4TzR3U1Z5RFNicmNkSFZpZm1BRjc4UEFhZDRHMWhRWGlXVHVMVDlJY1JINzVsZndSMEltNHpnVVFqeFNfcm9VYmFOcGh3d0dYVGZMWFBJaWpnblg3Z0ZOdHZZN0pMMVVsa09ZU2NFZzFfYnNtakRRWkkzcGtqVktGbWNBNFBF0gGTAUFVX3lxTFBDaUU4c0ZvcktLMGs4cERCM2FPRUs1TlM4Q0RhakhrS0JMU3FJVGVqS3JuTGI3dkItWTEtRm1SOGN4clhpS1htdGsyRWVQLTU4OWpsajI5M0VSZTBFQkZLazdGeXkwQ3E1ZjlELThBUTZHQmRNTjBNMnpEMlVHcXJpaDYzNEUtbFhHYk1CVU9XZW0zZw?oc=5",
    "date": "2026-12-16T12:38:12.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "EU allocates EUR 225 million to 6G research programme in 2027",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
+   "date": "2026-12-16T11:58:40.000Z"
   },
   {
    "topic": "Innovation",
