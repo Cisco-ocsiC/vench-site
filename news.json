@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T10:52:15.580Z",
+ "updated": "2026-12-18T16:32:42.125Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Full speed ahead: Penang Port’s 5G upgrade sets stage for AI-powered future",
+   "source": "Malay Mail",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnZxc0diWUZ3OVZlalZ6bWE1TnVVdk42bGlKdUM5dlRUY3BZYi1WcU91RjlfYXRRaXpUUDhwQ1Z6SXdBNjJId29LWXlEM3BIWkYxT0ZoTXdUOWd5S1ZfbUdZamxINDJ6blhzcGtQdHdaMWhBZVR1NW9HTERpVWhRMDBwOU12QXNZRndfczlyVnpiVTBWeGFMYVZEcjFpenRSek9Ha0VUTnVtaUhKdktZb0VXUFlvekdwQlR0QmRtbnhhZHppRzBz0gHMAUFVX3lxTE9tVUw2RnQwT3NRT2RuR3VxZEY5OE5Ya0NMbXh3Wkw5bHBiVWlCZzFyd2Y1T3dTY1p6ZnM2V0VtUjFwZ0EybExvUXRSdEkwMzA3ZmtibmswbDdZbmNrZjhJNzZ5VXgzZ3BaZDlyX2g5NDJpN21xczBqVUtmLXgxWFJ0MFFfNm9vNHpjcHhKeGVmV3BtTGZELVA2b0NaNHhQRWU3SnhrY1VnY2h4M3JfeDVQcjAtUjFLZmtXZnVqckdiODZKWTlnTXpqZFpfNA?oc=5",
+   "date": "2026-12-18T07:02:41.000Z"
+  },
   {
    "topic": "5G",
    "title": "Optus, Ericsson & MediaTek Demo 5G Advanced Low-Latency Mobility on Live Australian Network",
@@ -37,11 +44,11 @@
    "date": "2026-12-17T07:07:53.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Ericsson, Telstra Enhance 5G Advanced Automated Energy Saver to Support Multiple Customer Throughput Targets",
-   "source": "The Fast Mode",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPLTRrRUdhdTBvcjdxb2tZNDZpOFlpR0d2TWhtenlkVG5Xd1VtZmpjNmduOUNjN05uelc0NUQtekxRVWJjaGtWSGJYU2hkMGFBNDRST2V0S0xUOHY3QmM2eTdqdEVpejJIcDlCdmN4ZWxHb0JZck50Vi1WVGRCb25ROXJHMTlHaURyYWllY3Eza2czTS1WRURDYndtSy12N2FOUXZ1Y2NjWUx2eFgxeC1kaWtVNkRFUmFGeVJyVWxSZl9vNUM3QXZEc1AwYUhILURSY1IzRmx5ZEE5VnNBQWNxU3FocGExeEM5b1hGckJFZUJwNjRG?oc=5",
-   "date": "2026-12-17T01:42:38.000Z"
+   "topic": "4G",
+   "title": "NoModem runs full 4G LTE stack on $5 ESP32-S3 with no modem or SIM",
+   "source": "MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalRzSTR3RzlxSkZRdkM1N3AxVDF6SjZsQ1QzVHdCdlA4MGVhU2R1VHowMlUzRmtFSGtZY0FIOWxvRVBCeTFnaFBXc2swaVZMWXd1VWNJa05CLVpESXhYaW1wSEREMWVlQ1V6dkxmRjBZZTNqbzVsVkVMSFgyMFZwRzVSRVRUTnZYdWgxaUtZUQ?oc=5",
+   "date": "2026-12-18T10:00:35.000Z"
   },
   {
    "topic": "4G",
@@ -79,11 +86,11 @@
    "date": "2026-12-17T15:37:45.000Z"
   },
   {
-   "topic": "4G",
-   "title": "NuRAN Wireless Adds Eight New 2G/4G Towers in Ivory Coast; Monthly Revenue Across Three 4G-Upgraded Towers in Cameroon Up by More Than 60%",
-   "source": "Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWVhRNWpQNGhwZ3d1YS1URnROckZwWG5Wbm82M2oyNzFTMmh4N0g4UW1rek1KS08yR0NtSlROTFJ4ZUYyblJ5U2pxOFpja1F6M29INmhmZ2NoT0pMN2ZDb0pUVmpwSjFJVXlrNmlyM25TX1JXNW53OFJ4MDdwdlR5bS1BXzVfSFJQOGtyS0UxTE80aTByeE0taDRzS3JlX0Z5ajk4YmUzbDIwVFBiS2JkSWNRVXRSRW9ZRUFkd2xhaVA5Q3dFaTBGek83OFVmVkYxMFhZOVRJWFFrR0taZjZFQWZkRTQ?oc=5",
-   "date": "2026-12-17T13:30:00.000Z"
+   "topic": "Optical fibre",
+   "title": "Zuma Resources to Acquire Part of WorldCall Fibre Business in 20-Year Deal",
+   "source": "UrduPoint",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb3gyX0V0UlYzQnR1ekVBVkFLWTV2bGFRSnVkb2VVVkJYZXNCcm5ELUE0OXNNU0xEaWVacTZnM0otSXhhTjdyVVV6VDFzY2hLTGtfeEhOOGNDanRlX3FjWDVORjdKNzVWWTI4VVk4cDlRMnhwQS15T3ZZNHc1ZUdvb1RwWTFoRU5IOEJIY1FZcnYxVFpRYUdfakNpX09CdFpOd2g2ZGN3YzVqVXRUSFdBOG5hX25HMDNuR28yNFVtbUJTcmFob3F2aWluZ2R3WGkzanoxbDlqcUdqa0lPY1E?oc=5",
+   "date": "2026-12-18T12:20:02.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -119,13 +126,6 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQjlxUENXRkpsTGVDWXBUdkQyS21wSlRETmQxajNQWWdTY0NCYXVhRGFHZVBXNWVGRi1RMGZhOU85V0RRVWk1M1ZsZW56Z3IyOG9TaXhCVjN5NVZnY2EyZ2dKTkFkcUVWWEpyMlVGaTFMT0dJTkVTRk5JblNpZFc2bW5zSnpMQmxJMzNWS21LSlp4RGJoVzBZRU4zaUw2dmdnX1U0V0RhN0djWXFZS3ZXaXZFWHJEalVKYk16MzJRSnA?oc=5",
    "date": "2026-12-17T13:45:49.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Gujarat: Western Railway plans Rs 205-crore optical fibre network to boost train safety",
-   "source": "The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdWkwaU1NT1lqSjF3NnN0M1lTbll0X0FHbS0teGN2eUxYTFZfLTFUSjBWX21Rb1VFZGM1dENKNzdGMlpFYUdpY18zZ2FxM1N0aTdpQjhXNWlUUlJ2SFFlZGxTYmJteUJpRGx3WF9hcF9kX0RtRmxEQnc3UFpyREV6Rlk1NUV0TlNmQkt0SmZnZFcwdjVrTDNNSTU3LURIcVpJNXh4b05YVkplX25FLUxOQXM3ZmxYV3ZaY0pmRktfZmVqamtEZ203N24tWDJVUk1NR2pteXFPM3Q0T2tLcG5V0gHmAUFVX3lxTE1hNlFLUGQ1NHFfMlMyVFQ0UHJKaWJqQ2tRa1hFOFFUclEycTFoNTN5SE40M2J5QXVneXdESkIyaFMtd1NEbG1wV0w1ZzYzYXZvbzFNYXZobXl5MjVCc2JaV0JQRU1sMngzcG5IY0Fkc0FlYVZVeU1ad2V6b2FTZmltNUh4d1hDb3J1SnQtdXFOVG81a3JSRHV6OFNBSUx2c1E4LUJMclk1T0s3Wk9wRGQ4SC02SjFRUEpwSlJua3E1VjFVeTIxbXV5dHk5dlpqVGx6ZGljOFp1Q043UGZmcWtEcmtQMGhR?oc=5",
-   "date": "2026-12-17T12:35:56.000Z"
   },
   {
    "topic": "DWDM",
@@ -164,10 +164,17 @@
   },
   {
    "topic": "Innovation",
+   "title": "Etisalat UAE and Ericsson extend MoU to prepare for 6G network evolution",
+   "source": "SatellitePro ME",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
+   "date": "2026-12-18T07:14:31.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "6G: what it is, when it will arrive and how electrification will make it possible",
    "source": "Iberdrola",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVl1Y3VibDkwb2RmeVFRTWtXTHhRM25jWGV1cG53OWJtNzdpdFowSFZoYTBZSGtiY1I1TDZMc0Z5RFpla3A2OFZ1LVJoa3pHbV9XLTV5UGFieVVDZlNqNTNLcDZlN0dDbmFENWE4RkVPRmNEMFNnNXBmQmRudzFSRmJiUQ?oc=5",
-   "date": "2026-12-17T21:29:26.000Z"
+   "date": "2026-12-18T02:37:32.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,13 +231,6 @@
    "source": "IOT Insider",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDVnQ083Q3NRU245RDZwWUlNck54dDJTdDBQQzJTMmh4aTlVQ2hxR09tZF9hQXhaaHppcVdyVmxEdTBFblU5OV9iVmx5czFqWXlqVU1vLWFVNjdaVVNHVmxWNEh5azg4RExNZzhRVTBXUWYwWWtaT0tXWVZveDlrX1lXS3lpalMySE0zYjhrZDBBanc5WEppN2lkVkdaSXc5cmZBdFVKdW1tMVlIVlAzWTZLRG5wdw?oc=5",
    "date": "2026-12-16T11:15:34.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "New 6G Wireless Record Shatters 400 Gbps Barrier",
-   "source": "UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFBmOFJSTmFsM2pRTFY1NXlZSHdkdl9vTXZSVnQzZUlSNHFYV0VQd0haVk15Mzd3bXVGREM5VHFBaXVGUHBSTnc5MWU4VHhQN2dIeVVQS0RyZHozT0VOeW9sMFk1WjkzM3ltLU5WVW1WcUgxNE9ZOURrcHlndEdzVlFqaUhuZmk3?oc=5",
-   "date": "2026-12-16T08:00:55.000Z"
   }
  ]
 }
