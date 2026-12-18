@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T20:53:01.234Z",
+ "updated": "2026-12-18T23:59:10.934Z",
  "items": [
   {
    "topic": "5G",
    "title": "Telstra taps Ericsson to advance autonomous 5G management",
    "source": "Computer Weekly",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjNaUWlWcmk0aTRPODBfMHpfRmt4N19TMU9MUmZZc2kzWjRKVzVrbjNLdHNrNnVEMmRZNHZqaFNrU2FJaHI5OFducV9lU3RHWmx5bUNvZU5yWUZOaEU5SnpYUlBTdDlIRHR6TXVBSjZ3aTZKQUI4UmdKelUxa0QyS0hyMlVjUGlPVHFrUEtEYjJteUtCZzVDMmo4UjBrT1dhWjZtX3Z3?oc=5",
-   "date": "2026-12-18T16:32:34.000Z"
+   "date": "2026-12-18T16:51:06.000Z"
   },
   {
    "topic": "5G",
@@ -52,13 +52,6 @@
   },
   {
    "topic": "4G",
-   "title": "Deutsche Telekom, Vodafone Germany announce record data traffic in 2026",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVFRWURPM0JVU0R5TTZvZDdnZUt5NVhyMWlneEh1Q3JQclhtbElBcDhQUUNYQlVzb2tEZm4tbVZRMzA0Tkl5djJQREd2VWtScS1wSXBWVW1IcDNUWURpVUdLeVlqUEp1WlVZWWExMUpjX3pJVEN5aG8wbUlJS3hwOVRNRURiT1dHejdRR01sVlVfQTRnMFFXS2RTRDk3RWtNMU96TEc1S1o3UEthaFdIdWRvMA?oc=5",
-   "date": "2026-12-18T09:26:45.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "From 1G to 6G: The history of mobile networks",
    "source": "Government Technology Agency of Singapore",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlJLRXpWbENSUWtuWDlfeTNjU2tJT1ZDZFhDVFg5ZUp0V0xfb25uYW5NLUhBUURHa1l0Z0VkWEFrV1gxR1V6aDQ5bDZNUU5TQkQ4SHppUExNem50UDJwcnJRbXJKYXVsUUFYbTJXZWc5VTNjczlzdkZ6akFwZGpTaW85cnFGQQ?oc=5",
@@ -70,6 +63,13 @@
    "source": "The Fast Mode",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0FQdGx5VGpnWlRGTzFpLVo2X0JQNWlnLThoaVhfMWhrMWFDbXRYNEpXX1Q5TU1VdGpNVlVIcS1TQmpvWmZWbU9SMnNidnloSGxZS1BlLXZrelY5d0NSMEZpRFNkRVBfbW5iczhPWkNFU2tWcW1TWUlfOHBOUTlnZXNxOS0tSjVBQ1RDeWVkeDl0N01nQUhFQ1NFUEptRlgydUM5bGFFQTBRTGRJbUdGNEJSYW1JZVhJbTkwbGg3cHZ2REhLbzh1Z2FyeHktTG8?oc=5",
    "date": "2026-12-18T02:10:36.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "FreeCast signs PaaS deal with Mingle Mobile for nationwide streaming",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGJNNU9YRldwOTVSbmJTeWhqaHpjMUpETmo4My1Pam14aWd1U24wYzdGY1VOZWZGQjhzdWo2bXZ2R3dqQzhMMVRCbmJWU2NvMllVUnRWTU1YTC1ON2Y3NS1XZkI5Vm5RNGJZV1RMY0M3UE9rMEw2VVQyZTBIMkpURXh1UEh2VXFPR1hjWkYzbTUtUk51Q1dzRGNNZnpUVUFIc2J0YlVIbW9KRWlldWcwRHRpQzRBMEd5NDdfZzN3?oc=5",
+   "date": "2026-12-18T01:50:29.000Z"
   },
   {
    "topic": "4G",
@@ -136,20 +136,6 @@
   },
   {
    "topic": "DWDM",
-   "title": "Telecom Printed Circuit Boards Classifiable as Parts: Supreme Court Dismisses Appeals",
-   "source": "TaxGuru",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFJBZ2YzVkFKMW5LWUVya0UyZ1Rqa1JQS0M1ZDNVeE9DYVZoRWJXVWVTOV94ektPdzhybGJDaE9fYlNMZ0JJU2JDZ3pYc245U01Pd0U0NHpaQjZxUDlEal9xTFp1Q0RtNDZfR2tIcFgyVHJRWDhWNnVxc2RrV0xQWU5GVGtQbmx2R2kwMmw4NmJuY2Y1VDFyUXVWSHFwUVVSRGxYTmlBRGxHWm1JMzZlY3IzaV9qT1d3?oc=5",
-   "date": "2026-12-16T11:37:53.000Z"
-  },
-  {
-   "topic": "DWDM",
-   "title": "Praveen Kumar Pal’s AI research points toward a new era of intelligent terabit optical networks",
-   "source": "India.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUpWTXZBRjhNdmRxbUlnYXlYV2RXbkVPWGNKdXQ4cG9vY2JwSExVX2VpaC02Znp4dWFmbEZzYUJ0cDdYRGxRZmNHNUl1b2ZGbFVYLW9WT2tQbURTYkxuX2M2Qmw5RVo0eUFNZWZnQW50NUsyWlQ3S3BRX3VUMDhCbU8zM3cxZjVDN2xRQzFNZmlhWElucjZNWUVRRk9LWF9EX2JUTGYwTE50a0RFR1ZlUnd1WThuRFJsR181dUdlSDNfS0NDZ01GdW0tNNIB0AFBVV95cUxOTVZBNVBXVUktVDlZQTY2NUt1Q1M4RzJUeDZ5eEhPQ19LNXlkRE4yTFlfUm9PcmxFWk1QSFRmY2pWRXR6VFpUd0Q0elBpT2FmaUt4dUxzOVdHZkRxNXJwUk5JQ29EWTg3MGI5b1AzcVJuTmY1WUxkZHM0QVZxT3h1eDU3TVdCdEptQUV6MEJMUm9YZEdseHBQQW1mWWF3QldvamlZNTJsU21WWlhEYzlQXzB4N2hQZjJ6MjQxSFJQeFZ5M09kMHREYjFtblk4a0k0?oc=5",
-   "date": "2026-12-09T07:58:00.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "Laser Wars: Who Will Backhaul Space?",
    "source": "Sebastian Barros Newsletter",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
@@ -168,13 +154,6 @@
    "source": "internationalfinance.com",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1BnUWtDeV9LdjB5Nm5Cc2xBcF9FUDYteFVsZnpiYTJkallrc1BGbEdyNEVNd0FnN2liTjlWZXpPaC10VFcwU3lHRWdlWDB2aUFDX1ZwbDhPUU1FTlNibG00WHh1OWVVeGM3ZjVKX3hBbXhkaGVxeHhBWGdmb3VOSEZ4U0c3UjFBeW5MWUF5MG9qX2hBVDBESDg3eUpFNUJBcTYxQ1EzSjBzcWRrSm95V0pkcFAwalE0VHpHZVFPbHhwdWc?oc=5",
    "date": "2026-12-18T14:51:26.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Etisalat UAE and Ericsson extend MoU to prepare for 6G network evolution",
-   "source": "SatellitePro ME",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
-   "date": "2026-12-18T07:14:31.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,6 +203,13 @@
    "source": "Computer Weekly",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkNvejRnYmxGYlBhUTA1RXV2UURpZ2FUQXE0VThLaHhKSTFiZ0FST1JsRy1WM3ZuNFRwSUVzdzRQaWJ3TVlSMlc5WUdNek9NWmUybFE2WjJnd3JCbFVvWFN5RkJUMzlHSmRmYUpCYTVMXzBNYzg5LXhCUE5ibnBnSFc4YUtIZTgtaktGSUFtbDA?oc=5",
    "date": "2026-12-16T14:16:04.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Europe Launches €225 Million 6G Funding Program to Accelerate AI-Native Networks and Commercial Deployment",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25MZVA4TzR3U1Z5RFNicmNkSFZpZm1BRjc4UEFhZDRHMWhRWGlXVHVMVDlJY1JINzVsZndSMEltNHpnVVFqeFNfcm9VYmFOcGh3d0dYVGZMWFBJaWpnblg3Z0ZOdHZZN0pMMVVsa09ZU2NFZzFfYnNtakRRWkkzcGtqVktGbWNBNFBF0gGTAUFVX3lxTFBDaUU4c0ZvcktLMGs4cERCM2FPRUs1TlM4Q0RhakhrS0JMU3FJVGVqS3JuTGI3dkItWTEtRm1SOGN4clhpS1htdGsyRWVQLTU4OWpsajI5M0VSZTBFQkZLazdGeXkwQ3E1ZjlELThBUTZHQmRNTjBNMnpEMlVHcXJpaDYzNEUtbFhHYk1CVU9XZW0zZw?oc=5",
+   "date": "2026-12-16T12:38:12.000Z"
   }
  ]
 }
