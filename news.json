@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-17T23:59:33.508Z",
+ "updated": "2026-12-18T04:17:02.743Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Optus Cuts 5G Handover Interruptions By 20 Per Cent In Live Network Trial",
+   "source": "SMBtech",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNTFET3EtbU9lTERvNHdndXgwSkJvRzgxUHBOWFQ4NmE2M2JaZGtjaXRybF9zWGNyT0ZaOURmMEVBLXRRRjlpQTMyc3B2TmNUODZEVy1CT3VPRU9ZYjhucWQ4ejl2azFRc1JuX1pxOWhab19zVTIyRTRHWlQta3VYbzkwZi1xT3RsXzM4U3o0WWFueXhQa1ZOODdlTFJZNzg?oc=5",
+   "date": "2026-12-18T02:40:38.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Optus, Ericsson & MediaTek Demo 5G Advanced Low-Latency Mobility on Live Australian Network",
+   "source": "The Fast Mode",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2piS05vYV9uRVlkd0YzdUxlS3lPcTJKWnNNVlljSF9jTmlMYkFhcFlWN1J4ZUlTaUFTbUM1aUNKSGdVQnRYVUg5R3ZnS0poYU1aR2p0UnBVbWdFQXV2T00xYXFSSUlTQ1piSnBpZDFCVVE5TDBrY3JzWHNDclpQdmUzTlZTdjNEemZhaHpFdE1mYUZ3VzJ4bXo4d1habXRrYjhVazY3RTIzVkVkSU9wdDJtNTdTcnhMUDJMSTkzVGJ6dzEyQWYwTWxpZHVBWC04clR5b19WeklJRU0?oc=5",
+   "date": "2026-12-18T01:25:46.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "ACMA Proposes 6GHz Spectrum Re-allocation for 5G and 6G",
+   "source": "Content + Technology",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0lmV1BBbGhZU3duRWNraTVxM3VTaGhGTE1qVHBtVWxCcm1hUDJxX1F3S3luZlN4R2preEFvTVlwQmVVRWt0TG56SnA5UGJVb2g4SUgtanZfVjBIYzk1WG5VN1o3djloNEh1RUFpU1Nxd3N1WTZRSGpHR2l5OXZLQkdUMEN3WE9fcDViNEx0N0VuQU9nX2p2Q3NveXYxWlZNMWZiTGpVMnI?oc=5",
+   "date": "2026-12-18T00:19:02.000Z"
+  },
   {
    "topic": "5G",
    "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
@@ -23,25 +44,11 @@
    "date": "2026-12-17T01:42:38.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Salesforce switches to Telstra for mobile services in Australia",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzZMX1Q3dHY0YUM3RVA0NjhOdER0RlpycjRhdHdSTFRfMUZRcmRXYmlZR3UtS1R0SllHUDE1ZWpwWkNPVjJ2TkJQQWJCRFM0LU9RWDJDcVZTbzZpbGpHVV9TaUN1WmVFb0lCQTlnck5YZW5kZDk3SmozdjFhenBwbjgxWGUyMjJPbm5QdGs4X25jQ3huQ1JERnhuTTFzVllUeWduTGhyZGNYZw?oc=5",
-   "date": "2026-12-16T06:03:14.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Telstra and Ericsson enhance 5G automation to improve network energy efficiency",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlRYT1FSSkdueXNDSWx5XzRmVmdvdHZNRDVaMkJHeGFMT0R0aUxtQXpZWkFBb2IxQ0QwRVR3b3Rrd0NjMDRkRmg5VFN3ckt2U1NvbDUteGk2RHNEUWc3NzViaFBfZkxfQ0IzMTVUMVAxdmlGa3Z1MFRjSmNuMUxGbWRlYU85bUlCU3UwQ1JDQ2lBYnJ3dk4telNaaFdLWXlOMERUWllUeWxfN2VjLTljc3VxUFhkTHh1QU05NlJrRQ?oc=5",
-   "date": "2026-12-16T05:54:37.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "T-Mobile US clinches Serve Robotics deal to supply 5G-A, edge compute capability",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaDJfUkluQWprTnFXWW44dlNveFVfWFM4OHhwQkxLWHVzS3RQMktKTG8wRkJTeklRby1XeXVVX0xIYV9lbHhZTFYyS2wyTHhDWjVhYlpaUjRKeGxUVE1YSUFxa3dWX25sSnFqMVI0QXNjakRDZ1RhMmU0RXBfVFRuN2VvV1FKZWREUGFDRVJ6ejlWYUFIZFRSOFEwemxJX2hrVTlFOGlKcVZXRjEyU2tNcjlUcTlyekdTWXdsNURKRQ?oc=5",
-   "date": "2026-12-15T10:32:44.000Z"
+   "topic": "4G",
+   "title": "Brazil's Brisanet takes Banco do Nordeste 5G funding to US$140mn",
+   "source": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGZTcVJpb3R3N2VaS2FsVElmTXgxQTdiZVNTcl9TaWZFd25VSVhGYlJhakRfdTVRSFUtOFFyOUVqMTlnbFhqakVRdDBOVW1GaHpEQi1KdU5kYWZEZ01qZmRCYmJKc3E1YmtPeW1qcVB2Q2s1bWZod0ItV2RvUm9wQ05ybnlUNFVhMkRMSEhMMXluUkNOUW94RDg4RFNWZw?oc=5",
+   "date": "2026-12-17T16:44:59.000Z"
   },
   {
    "topic": "4G",
@@ -74,16 +81,9 @@
   {
    "topic": "4G",
    "title": "EIOTCLUB Highlights No-Contract 4G LTE Hotspots for U.S. Travel and Home",
-   "source": "The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ0dhS3dFMURNanBaYU1MQ3NLNURQMnFNanpEX0VwTGVQNzFHRGw3c1o4bUItWG80Y2dKZ2NHdXlGcXJWLTZBTU12SGZOLUFYZzVSYTcwU255UVFWZ1QzbWNCN1RQOHBQOEJnYTYzX0lXZUNlbFJrcWF3U2pQSmxtUmMtN25McGJ2M0twT2o2LVo0ZGdBcU55ejIyeVFoU1BtTGRSSXJuc3JsT29HOGp5N0dGRWJ2aE1uTDN5UjdWUzhpMmIwSFUyTDQ3RFhBVTNzcjBORlplb3FQU20x0gHiAUFVX3lxTFBTcUhCZW9RUW9IWllONGplVF9jV2ozWE1qVF8zaWRwMEg1RW1zdzlXcFdueDRtdlFKd2h3aFdKSU5BMlAxY3UxY29oeEtLZmNCckxvUmxDcHFsU2tWYnFfMVdZcWFvdGtvZy1VYTdHTG9PR2pVdFJfMVQyZGpGRTVHb3NESzZXOHpTVlB4STI5QzZTcHliQ2hsUTNNaTI0VFNBVjdmdWoxLXFkU1Bva0prb0lqR1A1eFVrUWhudFk3Q0ZVMF9nYzZ1S0t6bmpDSUUyeHZhem92dnJRTXZBNFBVVkE?oc=5",
-   "date": "2026-12-17T02:59:46.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "One NZ upgrades 133 mobile sites ahead of summer holiday demand",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3Zsb0QtcWt0SS1ybHBIc1g1WGFCSXFsMDZ1dmtBRjNzNWRrU3RYUHF6MklHaVBHenk4TW8yVy0xSHNqNU1mSVAxTmdQN0xfTUQyVEpENVc5ZU1HMklXLW9QRjRPNm91ekdHNHZLdFJ4WGlIcEZsTlZjZjFYMUM0VklIYmRSRHU3U29uYXcyMF8xZFNSMFVRNGp1b1Vtdm9hR0JIekZQd2pCUQ?oc=5",
-   "date": "2026-12-16T05:37:33.000Z"
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGFuVWppYkVCVGFvZUVHOHBBaUN6VFNkVWlMZmppN0s1NEVsY3hlVUtJNW51QnNNWkhLNC1JNEtZSUh0aFQ0LU5lbmxma2YzTVlWYmFvQ2RXNG10VFMwQko5STRwWFZqUi1fam1YMHJ2VUVmTEdVMTZrNHRyaTRGc1E3UFRwclp5eGxad2poWlV5V1dBX3RuRENZUQ?oc=5",
+   "date": "2026-12-17T02:52:00.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -108,6 +108,13 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "German parliament approves reform of Telecommunications Act",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGtZVXdsSlY4WjgzZVRtMGtnd1IzLXQyeHE5aHE4Uk1qdlVqY2E2S2pKQWJZcEN6S2N4anRxd1c3dXlubV8tdUVKUjllWUZHNWNqSmpfWkdDbWtsanYxWnN2QzMxYUR1VGlCWDFOeGxlU01Lb1cyRVlGUW5QMzB2R1FaZVdIRFlfVFh3RWJ0eHBwYllWcGt3WVA3WDZhX01kWllXYg?oc=5",
+   "date": "2026-12-17T14:38:10.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "Multimode Fiber Pigtails Market Forecast Points Higher by 2035 on Data Center and 5G Demand - News and Statistics",
    "source": "IndexBox",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbU82UFhUSlphYk5hVUxIMHFLUDU3cWNtSGFJb01PWjlOV2VnX3ZOME9Wcmt0X1RORlhaMFZuLUo0LXJoZTJsTnVLMDM1Y0RJTGpyYWZ4Z2NCaUVlVE5tdVN0NHRvZThRSTlQMFlReFV5SHFaUlhYclBLVXBNV2haaTB3QWs3TmlKLU5YQW5WV215OENNRjFhWVhMaC1NeW4zc21uUUNnanVfSE5PSWgxTVJvRUQ4aFRSd0lsd25LdDRXSmhuUTdlUm5HTnNJOUt4Q0R1Y2tpeE0?oc=5",
@@ -119,13 +126,6 @@
    "source": "The Financial Express",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdWkwaU1NT1lqSjF3NnN0M1lTbll0X0FHbS0teGN2eUxYTFZfLTFUSjBWX21Rb1VFZGM1dENKNzdGMlpFYUdpY18zZ2FxM1N0aTdpQjhXNWlUUlJ2SFFlZGxTYmJteUJpRGx3WF9hcF9kX0RtRmxEQnc3UFpyREV6Rlk1NUV0TlNmQkt0SmZnZFcwdjVrTDNNSTU3LURIcVpJNXh4b05YVkplX25FLUxOQXM3ZmxYV3ZaY0pmRktfZmVqamtEZ203N24tWDJVUk1NR2pteXFPM3Q0T2tLcG5V0gHmAUFVX3lxTE1hNlFLUGQ1NHFfMlMyVFQ0UHJKaWJqQ2tRa1hFOFFUclEycTFoNTN5SE40M2J5QXVneXdESkIyaFMtd1NEbG1wV0w1ZzYzYXZvbzFNYXZobXl5MjVCc2JaV0JQRU1sMngzcG5IY0Fkc0FlYVZVeU1ad2V6b2FTZmltNUh4d1hDb3J1SnQtdXFOVG81a3JSRHV6OFNBSUx2c1E4LUJMclk1T0s3Wk9wRGQ4SC02SjFRUEpwSlJua3E1VjFVeTIxbXV5dHk5dlpqVGx6ZGljOFp1Q043UGZmcWtEcmtQMGhR?oc=5",
    "date": "2026-12-17T12:35:56.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Orange to Expand West African Fiber Network Capacity Sixfold",
-   "source": "Telecom Review Africa",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV3VPd1E3bmxpcGNQMTByYXJ1MV9UUFJqNVhMbnB5T0s5UVB3MHZZUmhPaXczTzRQN1VBdG5ORXRLdDhKVllJWGNHcDhjdWdMa3VWbkt2ODdpRHBWV2xJbGRGYXNnaTlvQWRGTXR1RHZSc2RaMXI1ZmZ3QmlqdmJHd0VSQkd3Z3p5SFkyR012dFlzNjk1X1I4ZkVhSVBqQjJra0JBTHlQbEZhOERXRGZBZVNVNEVwS2JrR1V3LUNxMWJUR2JBYVIzM0V3?oc=5",
-   "date": "2026-12-17T12:04:44.000Z"
   },
   {
    "topic": "DWDM",
