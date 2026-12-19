@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:38:19.346Z",
+ "updated": "2026-12-19T19:24:59.065Z",
  "items": [
   {
    "topic": "5G",
@@ -31,17 +31,17 @@
   },
   {
    "topic": "5G",
+   "title": "Best 5G SIM-only plans compared *Updated*",
+   "source": "HardwareZone Singapore",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGFKMkE1czlURGJsRXFVc2s2VENlZEltTVc4b2VnZ3JTaC1ybTdzM00yWE1EZmw5UlVHREFOY0VjZnJpQlE5SW9sZWpDckVoTTI4MGZGbG5XZjBiZHFjYkVuZDRuOHpSNjFwZDI3bTliRjhQMkpkUHQ4N29BRVQyb0RDT0E1Z0ZMYmlPWElLT0QwSVM3?oc=5",
+   "date": "2026-12-17T08:00:00.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
    "source": "Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREx2Znc3eWVtOXdKYjR4bnNiLVRITzV6MER5WkJhc2xVMHVreUJ1TUduaG0zVUhFZldXWGQ3UXEyNkdJeE9sYUR5MFotRkVfOGhLRXk1eUVqeEg0RWJiWVh5UXlzWVFybVFDcEZ3UFZ2a0k4RGhmUVRUbEkwM2k5LTJxdlljTzdPaTRRRVhycWpXRk04SnltNHRacnhKVkhMT0E?oc=5",
    "date": "2026-12-17T07:31:51.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Salesforce switches to Telstra for mobile services in Australia",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVzZMX1Q3dHY0YUM3RVA0NjhOdER0RlpycjRhdHdSTFRfMUZRcmRXYmlZR3UtS1R0SllHUDE1ZWpwWkNPVjJ2TkJQQWJCRFM0LU9RWDJDcVZTbzZpbGpHVV9TaUN1WmVFb0lCQTlnck5YZW5kZDk3SmozdjFhenBwbjgxWGUyMjJPbm5QdGs4X25jQ3huQ1JERnhuTTFzVllUeWduTGhyZGNYZw?oc=5",
-   "date": "2026-12-16T06:03:14.000Z"
   },
   {
    "topic": "4G",
@@ -87,13 +87,6 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "NCC plans to deepen Broadband access in underserved communities",
-   "source": "consumerconnectng.com",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VYXdPb2FLNExlcHpIZlVnSFBmb0VNRTdxMGN2aGRlU3BscU9idXg2SXh0b195Y1FoTG9feGY4OTgyb1k0X0s5bXpwMENxZw?oc=5",
-   "date": "2026-12-19T12:56:57.000Z"
-  },
-  {
-   "topic": "Optical fibre",
    "title": "Medusa: 8,700 km submarine cable network by 2027",
    "source": "KarloBag.eu",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT21OTmxreHFoOUFZMzRreHVYSXI2MWtzNGJLWVI5YUIzaE5JeUR2WTVnOURDMkJlNzVRdlpUcy1fTUFiMjlOMHN0VHhXZ0IxeHdFdGxHZjRHNVY2U2x4RXlLWVNfVDZVeXhvaUNfM1ZOc0YtQlpHdWdSVWVQMnE0TzFmYmdjeUVnel82T3JBcTljRm9lNGFTYmFGMXdDYWZnTTJNaFpnVEJTcVpZSGhTVGhIQ0J1dDNhaE5GcjhR?oc=5",
@@ -105,6 +98,13 @@
    "source": "Profit by Pakistan Today",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2trcmxWNFR4LVFPMHF0WGZySHN3akU5TGRCdVYydGFvbXUtdDVCTWVlbGxUWFB4b2RzbHBUdGx5MGNnN1lDVFhOd2huaWpnZG5yZDFmS3hqRlVablNrdU5rak1rZldkM2xaLTg1cHRJeVVRbTg3TWlUNlRPdjdsNXhnTWVkYmRMM3lNYnNqWnliNEZGZC15S2FzYWoxcTZtR0FEYTA4di1SZm9Fd212c1VLbW5pbjFSQUQzdExuTQ?oc=5",
    "date": "2026-12-18T18:07:01.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "International Finance Awards: Lao Telecom wins double honours for excellence in 2026",
+   "source": "https://internationalfinance.com/",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1BnUWtDeV9LdjB5Nm5Cc2xBcF9FUDYteFVsZnpiYTJkallrc1BGbEdyNEVNd0FnN2liTjlWZXpPaC10VFcwU3lHRWdlWDB2aUFDX1ZwbDhPUU1FTlNibG00WHh1OWVVeGM3ZjVKX3hBbXhkaGVxeHhBWGdmb3VOSEZ4U0c3UjFBeW5MWUF5MG9qX2hBVDBESDg3eUpFNUJBcTYxQ1EzSjBzcWRrSm95V0pkcFAwalE0VHpHZVFPbHhwdWc?oc=5",
+   "date": "2026-12-18T14:51:26.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -140,13 +140,6 @@
    "source": "TaxGuru",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFJBZ2YzVkFKMW5LWUVya0UyZ1Rqa1JQS0M1ZDNVeE9DYVZoRWJXVWVTOV94ektPdzhybGJDaE9fYlNMZ0JJU2JDZ3pYc245U01Pd0U0NHpaQjZxUDlEal9xTFp1Q0RtNDZfR2tIcFgyVHJRWDhWNnVxc2RrV0xQWU5GVGtQbmx2R2kwMmw4NmJuY2Y1VDFyUXVWSHFwUVVSRGxYTmlBRGxHWm1JMzZlY3IzaV9qT1d3?oc=5",
    "date": "2026-12-16T11:37:53.000Z"
-  },
-  {
-   "topic": "DWDM",
-   "title": "Laser Wars: Who Will Backhaul Space?",
-   "source": "Sebastian Barros Newsletter",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
-   "date": "2026-12-05T17:57:04.000Z"
   },
   {
    "topic": "Innovation",
