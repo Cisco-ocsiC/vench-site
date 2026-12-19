@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:59:10.934Z",
+ "updated": "2026-12-19T04:01:29.183Z",
  "items": [
   {
    "topic": "5G",
@@ -45,10 +45,24 @@
   },
   {
    "topic": "4G",
+   "title": "Why is 4G and 2G the Best Network Combination for Users in Nepal",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSkZ1TTJ3Qk1zNUdIVjREUjN2bnU5RnRPeWd6eHZ1SVNqZXdSQUhSSGNvWXNvV2J0aW10eHBLWG5KV1hfN0FvdG0tV04yM3J1VDlBZVNSVW95bDQzeW9XNV8tMm85T0M5N3BkTzJuUklKUE1OYWhfdTZ6bXc0dEhzOTFnSmdpeFkyTVBEcF9mdzh2Mkt6NUI1Y29YdDJXOEhiNW5Nd2hHYVRPb3c?oc=5",
+   "date": "2026-12-19T02:37:30.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "NoModem runs full 4G LTE stack on $5 ESP32-S3 with no modem or SIM",
    "source": "MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalRzSTR3RzlxSkZRdkM1N3AxVDF6SjZsQ1QzVHdCdlA4MGVhU2R1VHowMlUzRmtFSGtZY0FIOWxvRVBCeTFnaFBXc2swaVZMWXd1VWNJa05CLVpESXhYaW1wSEREMWVlQ1V6dkxmRjBZZTNqbzVsVkVMSFgyMFZwRzVSRVRUTnZYdWgxaUtZUQ?oc=5",
    "date": "2026-12-18T10:00:35.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Deutsche Telekom, Vodafone Germany announce record data traffic in 2026",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVFRWURPM0JVU0R5TTZvZDdnZUt5NVhyMWlneEh1Q3JQclhtbElBcDhQUUNYQlVzb2tEZm4tbVZRMzA0Tkl5djJQREd2VWtScS1wSXBWVW1IcDNUWURpVUdLeVlqUEp1WlVZWWExMUpjX3pJVEN5aG8wbUlJS3hwOVRNRURiT1dHejdRR01sVlVfQTRnMFFXS2RTRDk3RWtNMU96TEc1S1o3UEthaFdIdWRvMA?oc=5",
+   "date": "2026-12-18T09:26:45.000Z"
   },
   {
    "topic": "4G",
@@ -70,20 +84,6 @@
    "source": "scanx.trade",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaGJNNU9YRldwOTVSbmJTeWhqaHpjMUpETmo4My1Pam14aWd1U24wYzdGY1VOZWZGQjhzdWo2bXZ2R3dqQzhMMVRCbmJWU2NvMllVUnRWTU1YTC1ON2Y3NS1XZkI5Vm5RNGJZV1RMY0M3UE9rMEw2VVQyZTBIMkpURXh1UEh2VXFPR1hjWkYzbTUtUk51Q1dzRGNNZnpUVUFIc2J0YlVIbW9KRWlldWcwRHRpQzRBMEd5NDdfZzN3?oc=5",
    "date": "2026-12-18T01:50:29.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Brazil's Brisanet takes Banco do Nordeste 5G funding to US$140mn",
-   "source": "BNamericas",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGZTcVJpb3R3N2VaS2FsVElmTXgxQTdiZVNTcl9TaWZFd25VSVhGYlJhakRfdTVRSFUtOFFyOUVqMTlnbFhqakVRdDBOVW1GaHpEQi1KdU5kYWZEZ01qZmRCYmJKc3E1YmtPeW1qcVB2Q2s1bWZod0ItV2RvUm9wQ05ybnlUNFVhMkRMSEhMMXluUkNOUW94RDg4RFNWZw?oc=5",
-   "date": "2026-12-17T16:44:59.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "NuRAN Wireless Adds Eight Towers in Ivory Coast as Monthly Revenue Across Three Upgraded Cameroon Sites Rises More Than 60%",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnY0MFFxekFvV1NvR0k4c3lxN0JtWUw3MjRWUmhFMThzZ3poRlZxelBlaWxGZEg1NVBHbjZtaGVLdENmbzZib0FuZHdOdi1pWFhJVk9QWk5HT0FaTjBvY1JSTXdyUFZyMHJXNkpOOW96bnVKOFlxenFnMnl6OXVTMlN4MmZSTmY1enhvT3QwOUZZM3A2MTM3LQ?oc=5",
-   "date": "2026-12-17T15:37:45.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -136,10 +136,24 @@
   },
   {
    "topic": "DWDM",
+   "title": "Praveen Kumar Pal’s AI research points toward a new era of intelligent terabit optical networks",
+   "source": "India.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUpWTXZBRjhNdmRxbUlnYXlYV2RXbkVPWGNKdXQ4cG9vY2JwSExVX2VpaC02Znp4dWFmbEZzYUJ0cDdYRGxRZmNHNUl1b2ZGbFVYLW9WT2tQbURTYkxuX2M2Qmw5RVo0eUFNZWZnQW50NUsyWlQ3S3BRX3VUMDhCbU8zM3cxZjVDN2xRQzFNZmlhWElucjZNWUVRRk9LWF9EX2JUTGYwTE50a0RFR1ZlUnd1WThuRFJsR181dUdlSDNfS0NDZ01GdW0tNNIB0AFBVV95cUxOTVZBNVBXVUktVDlZQTY2NUt1Q1M4RzJUeDZ5eEhPQ19LNXlkRE4yTFlfUm9PcmxFWk1QSFRmY2pWRXR6VFpUd0Q0elBpT2FmaUt4dUxzOVdHZkRxNXJwUk5JQ29EWTg3MGI5b1AzcVJuTmY1WUxkZHM0QVZxT3h1eDU3TVdCdEptQUV6MEJMUm9YZEdseHBQQW1mWWF3QldvamlZNTJsU21WWlhEYzlQXzB4N2hQZjJ6MjQxSFJQeFZ5M09kMHREYjFtblk4a0k0?oc=5",
+   "date": "2026-12-09T07:58:00.000Z"
+  },
+  {
+   "topic": "DWDM",
    "title": "Laser Wars: Who Will Backhaul Space?",
    "source": "Sebastian Barros Newsletter",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JSUNjdVRfM3pjRXJ0bWNmdjc4dVdaYUh4MDMwTjFRZGJMWHRlMEdqbk5vajczTjBSOW9PaFB0NERzZXFwOVdlM3NCcGw3VXBud1N1V1NwR0I1NnNfajBYazhNS2VOTEJWOTFOUzJ3SFAzeUkyQmMycEtYX2g0QQ?oc=5",
    "date": "2026-12-05T17:57:04.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Gwalior telecom manufacturing zone to begin production by mid-2028, attract ₹6,000 crore investment: Scind..",
+   "source": "ET Telecom",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTWFaQnBRS0V4Zy1lcWxSWVNEOW9nWHZCejRHT2RkdnZKeWNCbUx3cnMwVzJLd1U2cGEzZVh0R2gyVmVQcWt4RkpjNWJsdUdKMkR0TVR1ZWJWdzFhdEFUNzNja2lIaGI1T0lNVWN3OW0zcmo4ZVhqZlVMclM5c2djRFRVNWt0cDZEcmpNWmlYS1hIZXRJYlYzZnpzOFozX2o3ZjItM29OV205d3dyUUIzTUJ1WVlfZVJ0NVBlcUtMSmhYeG9RVWxPY2FSNlNYUS03M2RzMTBlQThrNGRKaGFaSGhsUzFzQ3cxRk5xTUVDWEQ4dnJuT3JB0gGGAkFVX3lxTFBaNmR1djBOdEVJNnV6blJuR2t3SmdqNzZERjczRGJ3ckdZOGUxUDFRUVpHWTBkZTFlYkxEYkY1WGo5eGxBUzVLZE1kdmNWV3NRMnExbjd4dE1qWUNORjVZczhWMWFpaURhV2hjYjllVWRKUExXOWdKWGYtSWxQcjdIc1dSNjJqUDFUa29qTDlXdGtXZXhmY1Vua1FMc3dzQWdHZ3VnMmpGNHdtSmtySFN1X0xSVWJBa2ljMGg2VU1GcG55UUZOSThjNmFYNGQtRGtSOVA2Vkc2OS1hNnMwM3FLSk9xMjhfSkM2N25LTWo2OE1WWU4yQ2ZZVnloak45V2pwcFJmb1E?oc=5",
+   "date": "2026-12-19T02:12:00.000Z"
   },
   {
    "topic": "Innovation",
@@ -164,24 +178,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Kenya News Agency - KNA. . Principal Secretary for Broadcasting and Telecommunications Stephen Isaboke delivers his remarks as the Internet Governance Forum in Nairobi draws to a close.",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjlUQUxLRGpjLXBuZXFPQWhVWmdIR0M5Vmstb29PeWpJWXo3Y0ZwazMxbnk3cmVaVERmUWFpZ2VtV29obHQzVXA1emJSVXBfb1FMTVFfeE5KVlpBaFVRcUlzOHB6WURqX2NHci0yUEZmd1gxZFNJSEtXS2lteGlLTFMzRmFFMFlCNEJzNTdCTGt0YWpIbjZFWVQ2alJub0F1UGp6UW1ZTUpjeURCUzgwcnRWRzYzc2JXcmlDMG1HdjlDM2kxY0Ryb2lxcnpwcHNWWS0wenRTR1B0blU4dmdSNQ?oc=5",
-   "date": "2026-12-17T16:42:00.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "6G Market to Reach US$ 650.54 Billion by 2034 at 54.60%",
    "source": "GlobeNewswire",
    "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxON1JVbkJlM2d3WS1za3RRMWFUS1lJM0hCRzBhUDluNnozdGstVDRTTnEwTVQwWFRLaENabWc2THd1aWt6Mld5RkNqR1BlcnJRcjRCbEJJRFk5a0xtVkNKZlR5NVR1SDhqVDFUd25JNllrclR2NHVwczRKSW8tUGtzNnpHOG9fbHlaeUVrbmNnX2NxZGhBU3RMemp2Yk9VSzB0WVRvaWU2WHNya09rMy1ydjRzQ0dZWVRWdk5SYndnN0VfS3JmM0h0dE82cFNtTEFBdkJpd1pMTTQtUHZjOTFScVJtX1FQeTdHTU85elVtRkxzMDJwQng1T3BYNXJrVnRTSVYyWHJrZ3h5bWQ5dThCWXZJc1ZQQ2F5ajgzSXJBVUlvak4zR1JTUHo1d08wNm9zZWRGQkVReEVSbXNZRWU2YnMxRWpCYi1vUXloemVha2Y5b0wyNnlTX3czX2dLU051?oc=5",
    "date": "2026-12-17T15:18:12.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "EU puts €225M into 6G, including €53M for AI in networks",
-   "source": "mediasat.info",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGk3ZkliUUJVWjhMUzktMVliQ0Y2d3lHdWppYmY4d0V3TDJnNEhKc2xYWjhyajEyc3VRcXQ4Tk5uLTNYbmJWVjJyalJDandnMmFMV0M3aEpiSUFvLUVZb1NFN1FVdUI3RVRaMjRsZ0ExUmlyYVJmXzJ3Z1V0NUw1UFYwTE5tbWU1N0lkd0xMc1B3Qkp5SHFKM1g2dkxjS2c?oc=5",
-   "date": "2026-12-17T10:21:51.000Z"
   },
   {
    "topic": "Innovation",
@@ -210,6 +210,13 @@
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25MZVA4TzR3U1Z5RFNicmNkSFZpZm1BRjc4UEFhZDRHMWhRWGlXVHVMVDlJY1JINzVsZndSMEltNHpnVVFqeFNfcm9VYmFOcGh3d0dYVGZMWFBJaWpnblg3Z0ZOdHZZN0pMMVVsa09ZU2NFZzFfYnNtakRRWkkzcGtqVktGbWNBNFBF0gGTAUFVX3lxTFBDaUU4c0ZvcktLMGs4cERCM2FPRUs1TlM4Q0RhakhrS0JMU3FJVGVqS3JuTGI3dkItWTEtRm1SOGN4clhpS1htdGsyRWVQLTU4OWpsajI5M0VSZTBFQkZLazdGeXkwQ3E1ZjlELThBUTZHQmRNTjBNMnpEMlVHcXJpaDYzNEUtbFhHYk1CVU9XZW0zZw?oc=5",
    "date": "2026-12-16T12:38:12.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "EU allocates EUR 225 million to 6G research programme in 2027",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
+   "date": "2026-12-16T11:58:40.000Z"
   }
  ]
 }
