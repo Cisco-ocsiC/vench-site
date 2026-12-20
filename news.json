@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:38:38.322Z",
+ "updated": "2026-12-20T01:32:07.116Z",
  "items": [
   {
    "topic": "5G",
@@ -66,6 +66,13 @@
   },
   {
    "topic": "4G",
+   "title": "What data speeds did the International Telecommunication Union require for 4G technology?",
+   "source": "Britannica",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlpVU182OE1jbXFOS1l2c0dmOEFWdFVxVVdxX2NPZ29xSHpLdEd0bVZMVW1iN2w5LXo0QnQ0TUU5eXFyRUY0cHB1VGNiM2JmbHFiV2lHTU5PaWVCRk40Tm8wVG9OY2FXV2d1c0VjV21rVXItcFZ3N1MxRWJvYzhZT3BQaTlfNGExZThXN1l1cFJXNG9nTnJNTGNuWG80cWxyUHVyMlZQUkZJZ3JxdzVFN01YTnJfcFNaNW1teGpvWUtKMVFG?oc=5",
+   "date": "2026-12-18T11:54:52.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "NoModem runs full 4G LTE stack on $5 ESP32-S3 with no modem or SIM",
    "source": "MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalRzSTR3RzlxSkZRdkM1N3AxVDF6SjZsQ1QzVHdCdlA4MGVhU2R1VHowMlUzRmtFSGtZY0FIOWxvRVBCeTFnaFBXc2swaVZMWXd1VWNJa05CLVpESXhYaW1wSEREMWVlQ1V6dkxmRjBZZTNqbzVsVkVMSFgyMFZwRzVSRVRUTnZYdWgxaUtZUQ?oc=5",
@@ -77,13 +84,6 @@
    "source": "Government Technology Agency of Singapore",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlJLRXpWbENSUWtuWDlfeTNjU2tJT1ZDZFhDVFg5ZUp0V0xfb25uYW5NLUhBUURHa1l0Z0VkWEFrV1gxR1V6aDQ5bDZNUU5TQkQ4SHppUExNem50UDJwcnJRbXJKYXVsUUFYbTJXZWc5VTNjczlzdkZ6akFwZGpTaW85cnFGQQ?oc=5",
    "date": "2026-12-18T07:54:30.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "LG Validates SDA-Powered Automotive Smart Telematics on T-Mobile's 5G SA Network",
-   "source": "The Fast Mode",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0FQdGx5VGpnWlRGTzFpLVo2X0JQNWlnLThoaVhfMWhrMWFDbXRYNEpXX1Q5TU1VdGpNVlVIcS1TQmpvWmZWbU9SMnNidnloSGxZS1BlLXZrelY5d0NSMEZpRFNkRVBfbW5iczhPWkNFU2tWcW1TWUlfOHBOUTlnZXNxOS0tSjVBQ1RDeWVkeDl0N01nQUhFQ1NFUEptRlgydUM5bGFFQTBRTGRJbUdGNEJSYW1JZVhJbTkwbGg3cHZ2REhLbzh1Z2FyeHktTG8?oc=5",
-   "date": "2026-12-18T02:10:36.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -98,13 +98,6 @@
    "source": "Profit by Pakistan Today",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2trcmxWNFR4LVFPMHF0WGZySHN3akU5TGRCdVYydGFvbXUtdDVCTWVlbGxUWFB4b2RzbHBUdGx5MGNnN1lDVFhOd2huaWpnZG5yZDFmS3hqRlVablNrdU5rak1rZldkM2xaLTg1cHRJeVVRbTg3TWlUNlRPdjdsNXhnTWVkYmRMM3lNYnNqWnliNEZGZC15S2FzYWoxcTZtR0FEYTA4di1SZm9Fd212c1VLbW5pbjFSQUQzdExuTQ?oc=5",
    "date": "2026-12-18T18:07:01.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "International Finance Awards: Lao Telecom wins double honours for excellence in 2026",
-   "source": "https://internationalfinance.com/",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1BnUWtDeV9LdjB5Nm5Cc2xBcF9FUDYteFVsZnpiYTJkallrc1BGbEdyNEVNd0FnN2liTjlWZXpPaC10VFcwU3lHRWdlWDB2aUFDX1ZwbDhPUU1FTlNibG00WHh1OWVVeGM3ZjVKX3hBbXhkaGVxeHhBWGdmb3VOSEZ4U0c3UjFBeW5MWUF5MG9qX2hBVDBESDg3eUpFNUJBcTYxQ1EzSjBzcWRrSm95V0pkcFAwalE0VHpHZVFPbHhwdWc?oc=5",
-   "date": "2026-12-18T14:51:26.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -128,6 +121,13 @@
    "date": "2026-12-17T22:33:00.000Z"
   },
   {
+   "topic": "Optical fibre",
+   "title": "Fibre cuts: How telecom operators spent N2.2 billion on repairs in 6 months – NCC",
+   "source": "Blueprint Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVhnOTJ3elJuMFpvTER4djlYN0NmdllPMmtrTlJZSXJrdU9xQXMtZVNnY2dmUkpLVThlWDlHLXdydlJvRlNTT0NJVEJweXV3aHRyMWZOYXhFTzgycWUxTlp4RU1PdGRDWVNtQl9ZQzViUlNFQWNuMWFzRUM4dlBfNkdMeDdwQ3FKdi1VVDRnR3llY1pSM2JZZGZfT3N0dGRvc2c?oc=5",
+   "date": "2026-12-17T17:19:10.000Z"
+  },
+  {
    "topic": "DWDM",
    "title": "Fiber Optic Networks: Connecting Mexico's Industrial Corridors",
    "source": "Mexico Business News",
@@ -140,6 +140,20 @@
    "source": "TaxGuru",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWFJBZ2YzVkFKMW5LWUVya0UyZ1Rqa1JQS0M1ZDNVeE9DYVZoRWJXVWVTOV94ektPdzhybGJDaE9fYlNMZ0JJU2JDZ3pYc245U01Pd0U0NHpaQjZxUDlEal9xTFp1Q0RtNDZfR2tIcFgyVHJRWDhWNnVxc2RrV0xQWU5GVGtQbmx2R2kwMmw4NmJuY2Y1VDFyUXVWSHFwUVVSRGxYTmlBRGxHWm1JMzZlY3IzaV9qT1d3?oc=5",
    "date": "2026-12-16T11:37:53.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-12-19T23:07:36.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "China launches the world's first pre-6G test network, with 10 times the capacity of 5G",
+   "source": "TechPana",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSEtaZ1RGQUxXc1VlYjFhODhiYm9WTlRPNEdyTlNrSmQ2bkFSRWtwRlY1WWJ5amcwRWdaMTJmTXRvWmNCRVprRHhpMWZ4UlltWWphTWNXMjFyWGRlYTRaajlJYV9QR0JSTC0xTnRkNG9kSjd0ZjgxLS04NXp0eEpEaVVWOWJlSk43NXRLM0dKakg2eko0?oc=5",
+   "date": "2026-12-19T16:17:52.000Z"
   },
   {
    "topic": "Innovation",
@@ -178,13 +192,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "IMC 2026: Ericsson India's Nitin Bansal on AI, 5G monetisation & 6G readiness",
-   "source": "ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWNjT0x4M0RpMDUyVElic2w4MnBBUjhoYjhvTUhob0dFTG1lODhiMW1kNThTQ1F6eV9DRUNLOHgzUkZuTWd3Q2NxNGxHV0ZQN1ZNV2o5WXlkUGhpVHgxajZqT05PUWpieDdRQjc0TFoxdkhFUUI0aXFONkF3X0RtY2FkVWU3MUdUR2FmNWZUZ0hoLVRvWTlhQ0RRbjFHUEVpT1ZrVWhhU2JRY3lUOFZGTThUNE5NeGZUQ0toeXVDU002dlZkQm1PZE00Ny1KWnIyQjMyRdIB1AFBVV95cUxQYWNjT0x4M0RpMDUyVElic2w4MnBBUjhoYjhvTUhob0dFTG1lODhiMW1kNThTQ1F6eV9DRUNLOHgzUkZuTWd3Q2NxNGxHV0ZQN1ZNV2o5WXlkUGhpVHgxajZqT05PUWpieDdRQjc0TFoxdkhFUUI0aXFONkF3X0RtY2FkVWU3MUdUR2FmNWZUZ0hoLVRvWTlhQ0RRbjFHUEVpT1ZrVWhhU2JRY3lUOFZGTThUNE5NeGZUQ0toeXVDU002dlZkQm1PZE00Ny1KWnIyQjMyRQ?oc=5",
-   "date": "2026-12-17T07:44:31.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "Xiaomi develops 6G smartphone amplifier with record 57% power-added efficiency",
    "source": "TechNode",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEFzeUsxWHRISEtoSUQzWHZSb0V6MWlXWUJvdDd3RHJEdHdPamF3enpXbnFINEFCUWRCQ2Fud0ktWk1WYUFXRkRyRjlJN1JvdmR0LVlmb0Z3U0txbnBZTmhPNVB3aHJDTkU4d1dtdDAtZV8teTdVR0hrdjBwTnJEVE9JWEU5RjNVZEJzMzhub2VMWkZra0h1Qi1KUVkzVnhDZTM1U19wNmN3TExpVVB3?oc=5",
@@ -203,13 +210,6 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
    "date": "2026-12-16T11:58:40.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Europe commits €225m to 6G as focus shifts towards deployment",
-   "source": "IOT Insider",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDVnQ083Q3NRU245RDZwWUlNck54dDJTdDBQQzJTMmh4aTlVQ2hxR09tZF9hQXhaaHppcVdyVmxEdTBFblU5OV9iVmx5czFqWXlqVU1vLWFVNjdaVVNHVmxWNEh5azg4RExNZzhRVTBXUWYwWWtaT0tXWVZveDlrX1lXS3lpalMySE0zYjhrZDBBanc5WEppN2lkVkdaSXc5cmZBdFVKdW1tMVlIVlAzWTZLRG5wdw?oc=5",
-   "date": "2026-12-16T11:15:34.000Z"
   }
  ]
 }
