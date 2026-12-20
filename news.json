@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:20:00.040Z",
+ "updated": "2026-12-20T13:55:43.824Z",
  "items": [
   {
    "topic": "5G",
@@ -45,6 +45,13 @@
   },
   {
    "topic": "4G",
+   "title": "NoModem Runs 4G LTE on a $5 ESP32-S3 With No SIM",
+   "source": "TechnoSports Media Group",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMGVUekRnRDhFZkRBbG1YN0xYZ1k4eTZnQ19qbzBwYi14WW9IUHNBREtWMjVNYy14V1lKT2x4c2hLRGlyRU1zQzZvS29zX2lJdnNCdU43N2VvdGhz?oc=5",
+   "date": "2026-12-20T11:00:50.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "South Korea Retains No. 1 Spot in Mobile Networks, Download Speeds 4.1 Times Faster Than Japan's",
    "source": "뉴스1",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuaS1yX216NHUtOG9XY2RIb3p0SUR2TGE0NGl2djc1OUt2aFlaNEF4ZW1NeXJnUzQ2c19oWjU5UlhzT2NHR0JPRW1RNWJCSUpqMEFfVDh3?oc=5",
@@ -79,11 +86,11 @@
    "date": "2026-12-18T11:54:52.000Z"
   },
   {
-   "topic": "4G",
-   "title": "NoModem runs full 4G LTE stack on $5 ESP32-S3 with no modem or SIM",
-   "source": "MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalRzSTR3RzlxSkZRdkM1N3AxVDF6SjZsQ1QzVHdCdlA4MGVhU2R1VHowMlUzRmtFSGtZY0FIOWxvRVBCeTFnaFBXc2swaVZMWXd1VWNJa05CLVpESXhYaW1wSEREMWVlQ1V6dkxmRjBZZTNqbzVsVkVMSFgyMFZwRzVSRVRUTnZYdWgxaUtZUQ?oc=5",
-   "date": "2026-12-18T10:00:35.000Z"
+   "topic": "Optical fibre",
+   "title": "Orange Invests €236 Million To Expand Djoliba Fibre Network Capacity Sixfold",
+   "source": "Trendsnafrica",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTkxvX19aVFhsVGNVX2FpcE1NMEJlUV9mUTVHZG53U0YzSGdXTVhLcFFpbUIwNVRieUF0bUpTUW5WM1dIOE8wY3NpU3RHeW8yN09vN2hMOFhnbUQ0UTF6ZnlZakJkWFljTzdzbk5zamloQ2hpS3p1QVpBRXJtYmVxNnlCdVFuZWlCZjZoX0RhTlhKaExBMDB2NzJ0eWtjcEJxY3pQb25n0gGuAUFVX3lxTE5mczB5dndVeTFTNm1hZUFidHFCUEVYeDJtdG5TM0xrMlRPb0t2bjAydUdaUHhvV0xremJFVkRFdlZ5c19PMjczVHR6MUt5eWhRZEJvem9YR2x3VmpRLWFXdVNJVlI4RUE0SUZnZGNETElRS3ZoWXItQTVINXdlWUFqSXRrb3FHaEZab1JOTlRGa1U1Q0xNY29ob3lTNlROV3FwdzlQYlNDdkVxYnhadw?oc=5",
+   "date": "2026-12-20T02:29:08.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -121,20 +128,6 @@
    "date": "2026-12-18T10:05:34.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Tinubu Highlights 90,000km Fibre Network, 20,700 Telecoms Towers In Digital Expansion Drive",
-   "source": "TVC News",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGVhUGtRNE9kNmF4cHZleXBXUGdDVV9PdGhnZWZpcDd3a1hRRlBQZjBZbThLS2dQal9BTGpjWGhqbkhKN0o0N0RIby0tdHZTSW52Wi1xclBDTDJyaHpVUGRSMklZdWpuWm00b1c2WUtQVG1NTTBOSmtzYm51dmtQRFFEcHRmZW02aXZmX1hpam1RUWlpN1Y2bEhOMnFPVXo5TVEteVg0aFIyUmxxdzlnWmV3?oc=5",
-   "date": "2026-12-17T22:33:00.000Z"
-  },
-  {
-   "topic": "DWDM",
-   "title": "Tejas Networks Q2FY27 Results: Loss narrows 32% YoY to ₹208 crore",
-   "source": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVMSG8zcXBZdXB6MjRkYnBSSVBDZEZsWHJFOVpleFQ0VmZrMFJVRngteFhzblhBVDV5dlZHSGM0VXhaY09SOVRiQlNGQXVUcmd4Nzk4WmVyR2ZaQWFwc2Z3dk1IWVQ2eXl2QUZjaEktbHVfSDhvQ0FCLUtVZ3dGOHp1ZFV1bHRUeXBkTllwRXZudUNLNHV4Sm85N0FyT0hqaG5SWWJfLXVZcFU0WXQ4WE9uZE8?oc=5",
-   "date": "2026-12-19T03:38:03.000Z"
-  },
-  {
    "topic": "DWDM",
    "title": "Fiber Optic Networks: Connecting Mexico's Industrial Corridors",
    "source": "Mexico Business News",
@@ -150,17 +143,17 @@
   },
   {
    "topic": "Innovation",
+   "title": "Oppo interview exclusive; Ericsson CTO on 6G; Nokia inks auto deals; Canva IP Litigation Insider; China unveils SEP licensing guide; plus much more",
+   "source": "IAM Patent",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQemUyTzdxS2NYdVFZcU1MeUNsN0VsRG1sQkg4QlFZdkswNWpyWG04akxTSXBEWDFOS3RnZXRXZDVvbnJJblZOTjFNQi1VYUJxSTFJcHEzTlh4aWg4aWhFTG04eWE2LU5NUk55UE0wSkY0LTNVRFAzNi1mam5ZWWZaQWwwVG5KZlJRUTFuVnk0YVN3dFpjU21EOFU2RjVSaENFUFJtTlRyalg1SHhjNnRvODNtbDhGVE8tMURXdE1lU2ZlVm9sTkRDak0wVXZBQ1lwelpXeEtnN0I3V1ZmdUh1Sk10ZFliOTZ5d0p5ajg3aGlpeGU1YmFobGJKZ0Ryd1VlQjE4?oc=5",
+   "date": "2026-12-20T11:37:32.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "India joins 24 countries in global initiative on 6G technology",
    "source": "News On AIR",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
    "date": "2026-12-19T23:07:36.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "China launches the world's first pre-6G test network, with 10 times the capacity of 5G",
-   "source": "TechPana",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSEtaZ1RGQUxXc1VlYjFhODhiYm9WTlRPNEdyTlNrSmQ2bkFSRWtwRlY1WWJ5amcwRWdaMTJmTXRvWmNCRVprRHhpMWZ4UlltWWphTWNXMjFyWGRlYTRaajlJYV9QR0JSTC0xTnRkNG9kSjd0ZjgxLS04NXp0eEpEaVVWOWJlSk43NXRLM0dKakg2eko0?oc=5",
-   "date": "2026-12-19T16:17:52.000Z"
   },
   {
    "topic": "Innovation",
@@ -185,6 +178,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "EU launches €225m 6G funding programme",
+   "source": "Innovation News Network",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZElKYzFmeWNoWUxOMWVodkRQZGhnc3NpZHd3SUdGVFNJYXV2MHlyd1d2eWNoTlA1eVNReTdvQk0tRjcycHNqRUQ4SlFESUkxenlfZmdPa2I4QVdlMjhDZ3hBMm1HSUxnQWJRUy1vdDNobkkyUndHX0p1TEs5cTA4SXg1Wms1eTdLTU84?oc=5",
+   "date": "2026-12-17T14:10:04.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "EU puts €225M into 6G, including €53M for AI in networks",
    "source": "mediasat.info",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGk3ZkliUUJVWjhMUzktMVliQ0Y2d3lHdWppYmY4d0V3TDJnNEhKc2xYWjhyajEyc3VRcXQ4Tk5uLTNYbmJWVjJyalJDandnMmFMV0M3aEpiSUFvLUVZb1NFN1FVdUI3RVRaMjRsZ0ExUmlyYVJmXzJ3Z1V0NUw1UFYwTE5tbWU1N0lkd0xMc1B3Qkp5SHFKM1g2dkxjS2c?oc=5",
@@ -199,24 +199,17 @@
   },
   {
    "topic": "Innovation",
+   "title": "EU backs 6G development with €225m funding",
+   "source": "Computer Weekly",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZkNvejRnYmxGYlBhUTA1RXV2UURpZ2FUQXE0VThLaHhKSTFiZ0FST1JsRy1WM3ZuNFRwSUVzdzRQaWJ3TVlSMlc5WUdNek9NWmUybFE2WjJnd3JCbFVvWFN5RkJUMzlHSmRmYUpCYTVMXzBNYzg5LXhCUE5ibnBnSFc4YUtIZTgtaktGSUFtbDA?oc=5",
+   "date": "2026-12-16T14:16:04.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Europe Launches €225 Million 6G Funding Program to Accelerate AI-Native Networks and Commercial Deployment",
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV25MZVA4TzR3U1Z5RFNicmNkSFZpZm1BRjc4UEFhZDRHMWhRWGlXVHVMVDlJY1JINzVsZndSMEltNHpnVVFqeFNfcm9VYmFOcGh3d0dYVGZMWFBJaWpnblg3Z0ZOdHZZN0pMMVVsa09ZU2NFZzFfYnNtakRRWkkzcGtqVktGbWNBNFBF0gGTAUFVX3lxTFBDaUU4c0ZvcktLMGs4cERCM2FPRUs1TlM4Q0RhakhrS0JMU3FJVGVqS3JuTGI3dkItWTEtRm1SOGN4clhpS1htdGsyRWVQLTU4OWpsajI5M0VSZTBFQkZLazdGeXkwQ3E1ZjlELThBUTZHQmRNTjBNMnpEMlVHcXJpaDYzNEUtbFhHYk1CVU9XZW0zZw?oc=5",
    "date": "2026-12-16T12:38:12.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "EU allocates EUR 225 million to 6G research programme in 2027",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
-   "date": "2026-12-16T11:58:40.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Europe commits €225m to 6G as focus shifts towards deployment",
-   "source": "IOT Insider",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDVnQ083Q3NRU245RDZwWUlNck54dDJTdDBQQzJTMmh4aTlVQ2hxR09tZF9hQXhaaHppcVdyVmxEdTBFblU5OV9iVmx5czFqWXlqVU1vLWFVNjdaVVNHVmxWNEh5azg4RExNZzhRVTBXUWYwWWtaT0tXWVZveDlrX1lXS3lpalMySE0zYjhrZDBBanc5WEppN2lkVkdaSXc5cmZBdFVKdW1tMVlIVlAzWTZLRG5wdw?oc=5",
-   "date": "2026-12-16T11:15:34.000Z"
   }
  ]
 }
