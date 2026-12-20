@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:32:07.116Z",
+ "updated": "2026-12-20T07:20:00.040Z",
  "items": [
   {
    "topic": "5G",
@@ -45,6 +45,13 @@
   },
   {
    "topic": "4G",
+   "title": "South Korea Retains No. 1 Spot in Mobile Networks, Download Speeds 4.1 Times Faster Than Japan's",
+   "source": "뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuaS1yX216NHUtOG9XY2RIb3p0SUR2TGE0NGl2djc1OUt2aFlaNEF4ZW1NeXJnUzQ2c19oWjU5UlhzT2NHR0JPRW1RNWJCSUpqMEFfVDh3?oc=5",
+   "date": "2026-12-20T02:02:53.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Someone just built a 4G LTE modem using a $5 ESP32 with no SIM or extra hardware",
    "source": "MakeUseOf",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlocTJXM0I2ZU5MY2dhUU1XWmlIUFROSEpRNWx6bjVldHJ0RHRNSGRLU3JPaWxWbkZkMllhbWN3S21WV081SldCUjRGSGpaNlI3VXdPeGNJY3drNnF2U2Z6S1U3cTJUQmNNTDYtaU9zVG9RT1ZDdXZ2MEV3QUZSRUpQMA?oc=5",
@@ -79,13 +86,6 @@
    "date": "2026-12-18T10:00:35.000Z"
   },
   {
-   "topic": "4G",
-   "title": "From 1G to 6G: The history of mobile networks",
-   "source": "Government Technology Agency of Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlJLRXpWbENSUWtuWDlfeTNjU2tJT1ZDZFhDVFg5ZUp0V0xfb25uYW5NLUhBUURHa1l0Z0VkWEFrV1gxR1V6aDQ5bDZNUU5TQkQ4SHppUExNem50UDJwcnJRbXJKYXVsUUFYbTJXZWc5VTNjczlzdkZ6akFwZGpTaW85cnFGQQ?oc=5",
-   "date": "2026-12-18T07:54:30.000Z"
-  },
-  {
    "topic": "Optical fibre",
    "title": "Medusa: 8,700 km submarine cable network by 2027",
    "source": "KarloBag.eu",
@@ -98,6 +98,13 @@
    "source": "Profit by Pakistan Today",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2trcmxWNFR4LVFPMHF0WGZySHN3akU5TGRCdVYydGFvbXUtdDVCTWVlbGxUWFB4b2RzbHBUdGx5MGNnN1lDVFhOd2huaWpnZG5yZDFmS3hqRlVablNrdU5rak1rZldkM2xaLTg1cHRJeVVRbTg3TWlUNlRPdjdsNXhnTWVkYmRMM3lNYnNqWnliNEZGZC15S2FzYWoxcTZtR0FEYTA4di1SZm9Fd212c1VLbW5pbjFSQUQzdExuTQ?oc=5",
    "date": "2026-12-18T18:07:01.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "International Finance Awards: Lao Telecom wins double honours for excellence in 2026",
+   "source": "https://internationalfinance.com/",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1BnUWtDeV9LdjB5Nm5Cc2xBcF9FUDYteFVsZnpiYTJkallrc1BGbEdyNEVNd0FnN2liTjlWZXpPaC10VFcwU3lHRWdlWDB2aUFDX1ZwbDhPUU1FTlNibG00WHh1OWVVeGM3ZjVKX3hBbXhkaGVxeHhBWGdmb3VOSEZ4U0c3UjFBeW5MWUF5MG9qX2hBVDBESDg3eUpFNUJBcTYxQ1EzSjBzcWRrSm95V0pkcFAwalE0VHpHZVFPbHhwdWc?oc=5",
+   "date": "2026-12-18T14:51:26.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -121,11 +128,11 @@
    "date": "2026-12-17T22:33:00.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Fibre cuts: How telecom operators spent N2.2 billion on repairs in 6 months – NCC",
-   "source": "Blueprint Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVhnOTJ3elJuMFpvTER4djlYN0NmdllPMmtrTlJZSXJrdU9xQXMtZVNnY2dmUkpLVThlWDlHLXdydlJvRlNTT0NJVEJweXV3aHRyMWZOYXhFTzgycWUxTlp4RU1PdGRDWVNtQl9ZQzViUlNFQWNuMWFzRUM4dlBfNkdMeDdwQ3FKdi1VVDRnR3llY1pSM2JZZGZfT3N0dGRvc2c?oc=5",
-   "date": "2026-12-17T17:19:10.000Z"
+   "topic": "DWDM",
+   "title": "Tejas Networks Q2FY27 Results: Loss narrows 32% YoY to ₹208 crore",
+   "source": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGVMSG8zcXBZdXB6MjRkYnBSSVBDZEZsWHJFOVpleFQ0VmZrMFJVRngteFhzblhBVDV5dlZHSGM0VXhaY09SOVRiQlNGQXVUcmd4Nzk4WmVyR2ZaQWFwc2Z3dk1IWVQ2eXl2QUZjaEktbHVfSDhvQ0FCLUtVZ3dGOHp1ZFV1bHRUeXBkTllwRXZudUNLNHV4Sm85N0FyT0hqaG5SWWJfLXVZcFU0WXQ4WE9uZE8?oc=5",
+   "date": "2026-12-19T03:38:03.000Z"
   },
   {
    "topic": "DWDM",
@@ -178,13 +185,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "6G Market to Reach US$ 650.54 Billion by 2034 at 54.60%",
-   "source": "GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxON1JVbkJlM2d3WS1za3RRMWFUS1lJM0hCRzBhUDluNnozdGstVDRTTnEwTVQwWFRLaENabWc2THd1aWt6Mld5RkNqR1BlcnJRcjRCbEJJRFk5a0xtVkNKZlR5NVR1SDhqVDFUd25JNllrclR2NHVwczRKSW8tUGtzNnpHOG9fbHlaeUVrbmNnX2NxZGhBU3RMemp2Yk9VSzB0WVRvaWU2WHNya09rMy1ydjRzQ0dZWVRWdk5SYndnN0VfS3JmM0h0dE82cFNtTEFBdkJpd1pMTTQtUHZjOTFScVJtX1FQeTdHTU85elVtRkxzMDJwQng1T3BYNXJrVnRTSVYyWHJrZ3h5bWQ5dThCWXZJc1ZQQ2F5ajgzSXJBVUlvak4zR1JTUHo1d08wNm9zZWRGQkVReEVSbXNZRWU2YnMxRWpCYi1vUXloemVha2Y5b0wyNnlTX3czX2dLU051?oc=5",
-   "date": "2026-12-17T15:18:12.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "EU puts €225M into 6G, including €53M for AI in networks",
    "source": "mediasat.info",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGk3ZkliUUJVWjhMUzktMVliQ0Y2d3lHdWppYmY4d0V3TDJnNEhKc2xYWjhyajEyc3VRcXQ4Tk5uLTNYbmJWVjJyalJDandnMmFMV0M3aEpiSUFvLUVZb1NFN1FVdUI3RVRaMjRsZ0ExUmlyYVJmXzJ3Z1V0NUw1UFYwTE5tbWU1N0lkd0xMc1B3Qkp5SHFKM1g2dkxjS2c?oc=5",
@@ -210,6 +210,13 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0hDMkxLaW1qT3hhNGhRTUpNYThfR0NZd3NBS1NydmUwTURpdXRSOUVzejRtNzhsYXRNeG1QbnFiMmN1cGoxWVM1a0Nud3hWY28wS0kwMFZwUkdodHVoTkxvdlRySUx3aTA4VGxIaHZCbDZrbVFjVDlrUDdUcHVZNm5xeVJnYmlXeVhybklUVEw5WnFhTkZLOTVvczB2TFlfRTdua2pfMA?oc=5",
    "date": "2026-12-16T11:58:40.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Europe commits €225m to 6G as focus shifts towards deployment",
+   "source": "IOT Insider",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDVnQ083Q3NRU245RDZwWUlNck54dDJTdDBQQzJTMmh4aTlVQ2hxR09tZF9hQXhaaHppcVdyVmxEdTBFblU5OV9iVmx5czFqWXlqVU1vLWFVNjdaVVNHVmxWNEh5azg4RExNZzhRVTBXUWYwWWtaT0tXWVZveDlrX1lXS3lpalMySE0zYjhrZDBBanc5WEppN2lkVkdaSXc5cmZBdFVKdW1tMVlIVlAzWTZLRG5wdw?oc=5",
+   "date": "2026-12-16T11:15:34.000Z"
   }
  ]
 }
