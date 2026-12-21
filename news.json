@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:00:14.049Z",
+ "updated": "2026-12-21T00:57:50.234Z",
  "items": [
   {
    "topic": "5G",
@@ -24,6 +24,13 @@
   },
   {
    "topic": "5G",
+   "title": "T-Mobile outage today: Is Metro and Mint Mobile down? Latest network status",
+   "source": "Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PT2tYUTZJSWNOWjAwS2NBeEdZUk11MmF1WlJMTUs1ZEVBLVlFUmdKVGxubmtMQlR4VWNibjRaQnF1b09BVndPZTVBa1JoY3h1Z2pxYU02X1c4N285dTMzOTI5SnJwdE5jY0hPdUVGTEF4UQ?oc=5",
+   "date": "2026-12-17T12:01:59.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "Best 5G SIM-only plans compared *Updated*",
    "source": "HardwareZone Singapore",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGFKMkE1czlURGJsRXFVc2s2VENlZEltTVc4b2VnZ3JTaC1ybTdzM00yWE1EZmw5UlVHREFOY0VjZnJpQlE5SW9sZWpDckVoTTI4MGZGbG5XZjBiZHFjYkVuZDRuOHpSNjFwZDI3bTliRjhQMkpkUHQ4N29BRVQyb0RDT0E1Z0ZMYmlPWElLT0QwSVM3?oc=5",
@@ -37,18 +44,18 @@
    "date": "2026-12-17T07:31:51.000Z"
   },
   {
-   "topic": "5G",
-   "title": "How Telstra Satellite is helping Australian businesses connect beyond the reach of our mobile network",
-   "source": "Telstra.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUnlrNDRQcWs4YWdnbngtVFo1dExIYU1JLWFTMXJ3dUhxQkw0WDdlRTdlUDdOMUc4cU5yS2dBSFcwMVJoQnFneXVhR2Y0b21GMWVxcTk5TmNjZjlNLUdMYTQ5THdYcEt5cU50M2ZrRGotZTZwTmdiQXQzTUtMeGNFeVV1RWRMcE9QcHdxMEZmbGJjeVo4Nkt1V2lmS2R1ekpLYUtEZk40aUZqZEFvbEVXMjRXcXFLLVdvdDVsQkV4WEVJdw?oc=5",
-   "date": "2026-12-16T18:31:14.000Z"
-  },
-  {
    "topic": "4G",
    "title": "NoModem Runs 4G LTE on a $5 ESP32-S3 With No SIM",
    "source": "TechnoSports Media Group",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMGVUekRnRDhFZkRBbG1YN0xYZ1k4eTZnQ19qbzBwYi14WW9IUHNBREtWMjVNYy14V1lKT2x4c2hLRGlyRU1zQzZvS29zX2lJdnNCdU43N2VvdGhz?oc=5",
    "date": "2026-12-20T11:00:50.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "ESP32-S3, a $5 Wi-Fi Microcontroller, Connects to 4G LTE Without a Modem Chip or Physical SIM",
+   "source": "XenoSpectrum",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90UzhnOTZxZGtPQXI2MnN5b0pkQ3hYR0Fva3V6YTVYeGNwQkpjOUt1X2t0RmlZTWhOTGQ0Rm45R0lQaEQ4andlZVd2MnhFeU95TXM5YmkybkpYN2RYYUdfN0lSelQ?oc=5",
+   "date": "2026-12-20T04:57:01.000Z"
   },
   {
    "topic": "4G",
@@ -63,13 +70,6 @@
    "source": "MakeUseOf",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlocTJXM0I2ZU5MY2dhUU1XWmlIUFROSEpRNWx6bjVldHJ0RHRNSGRLU3JPaWxWbkZkMllhbWN3S21WV081SldCUjRGSGpaNlI3VXdPeGNJY3drNnF2U2Z6S1U3cTJUQmNNTDYtaU9zVG9RT1ZDdXZ2MEV3QUZSRUpQMA?oc=5",
    "date": "2026-12-19T13:23:23.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Cricket Wireless Coverage Map: 5G, Roaming and Mexico",
-   "source": "Digital Boom",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ3U0X1RJQ0VPa2xYY25mUGFQek9zMm1RcEF6T3NTbEhwUXNtYUdTeDBVTFhMUXQ2b2tqd2dxS1FXS0FpTmJleTJCeDJ6TkNVRTJCOEFoSkZBZms0bTVLYWFFaFhJWTJoN1lGbHZnaw?oc=5",
-   "date": "2026-12-19T11:45:02.000Z"
   },
   {
    "topic": "4G",
@@ -150,6 +150,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "MTN Nigeria’s ₦1.5 Trillion Telecom Investment Plan",
+   "source": "innovation-village.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1ZzVDNUWVBPOWZaRWF4T1dKNGdzWGJmVWN2N2o4cHk4UDdTSUpxOEZzTzkyY21kUjNGeGJ2ejJBS1lCR0lFUHJ6TVVGR2pjVFlqMkVjRGNnUjdjT3JPQkpJb2NNNUQ3eURFZFliMmU3UHVZaTZEa2J2U0d5T3M0elhYeXFzVVplVHVVNnlXSjR0eXFZ?oc=5",
+   "date": "2026-12-20T21:26:43.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "India joins 24 countries in global initiative on 6G technology",
    "source": "News On AIR",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
@@ -210,13 +217,6 @@
    "source": "mediasat.info",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGk3ZkliUUJVWjhMUzktMVliQ0Y2d3lHdWppYmY4d0V3TDJnNEhKc2xYWjhyajEyc3VRcXQ4Tk5uLTNYbmJWVjJyalJDandnMmFMV0M3aEpiSUFvLUVZb1NFN1FVdUI3RVRaMjRsZ0ExUmlyYVJmXzJ3Z1V0NUw1UFYwTE5tbWU1N0lkd0xMc1B3Qkp5SHFKM1g2dkxjS2c?oc=5",
    "date": "2026-12-17T10:21:51.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Xiaomi develops 6G smartphone amplifier with record 57% power-added efficiency",
-   "source": "TechNode",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEFzeUsxWHRISEtoSUQzWHZSb0V6MWlXWUJvdDd3RHJEdHdPamF3enpXbnFINEFCUWRCQ2Fud0ktWk1WYUFXRkRyRjlJN1JvdmR0LVlmb0Z3U0txbnBZTmhPNVB3aHJDTkU4d1dtdDAtZV8teTdVR0hrdjBwTnJEVE9JWEU5RjNVZEJzMzhub2VMWkZra0h1Qi1KUVkzVnhDZTM1U19wNmN3TExpVVB3?oc=5",
-   "date": "2026-12-17T06:27:37.000Z"
   }
  ]
 }
