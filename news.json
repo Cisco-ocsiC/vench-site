@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-21T00:57:50.234Z",
+ "updated": "2026-12-21T06:49:03.590Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Optus to end stadium naming rights partnership in 2027",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1hqemVYLTl0M0RKdllNeDNtUXVrOVRHTGRacGJHalJuQzljMnFYSUs4c1hzemxhMFRzcTJoeFlva2xnOURtOF95c05IY2xJcFMwUVlvYjVibWN6YW5ma2Nzak5KcjRZUWN0RnA0dWtXaW16a1plMjRvSnZSc3VyTWlraWxaRHItMFZScDJqVGpSWldKdnVtY0RqM1k0dw?oc=5",
+   "date": "2026-12-21T05:31:24.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "FCT, 5GN and ATV Target the Next Layer of Enterprise Network Services",
+   "source": "Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWg2V2NHLUlHR2hrT1hRM3lXaGV0YXYwQVZJQXNPMkstNWZ6X2ZYQVVfQ25jbGpnWUlDckhjMUJSX2MzbFBsMHE5Q3NLV0tmdWFFNXZaQXBSRTlFRTk3UGJITDRlQ0FMZGloUk1jU2ZlTm1UQUk2dmo4dVRHcEQ2MGxWTHRfRjJXMzJDQXg1SnFNajVzOUgyNEJFM1I3ajBrMkdOMDdzMG56NHM?oc=5",
+   "date": "2026-12-21T05:05:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "2026 in review: AI is redrawing subsea cable map",
+   "source": "Light Reading",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkNtd29MdVV4ck1MdGFGUXZoYl9uZzlNdmpiSmE5TjRjZDBjMHlaWEZGNnl5amJYRGZCVWFxRVYta1Utc3VhN01FcU1CRzV4SURRYXNTRnRteWpqWVMtMUpBM1otdGNkdVIwZXo3TTdqLThZUW8tdGdJY3NyeUh6NmRWem1hSlJIeTN3TzJNMmtHbV9HWFRQYw?oc=5",
+   "date": "2026-12-20T19:53:26.000Z"
+  },
   {
    "topic": "5G",
    "title": "Telstra taps Ericsson to advance autonomous 5G management",
@@ -23,27 +44,6 @@
    "date": "2026-12-18T00:19:02.000Z"
   },
   {
-   "topic": "5G",
-   "title": "T-Mobile outage today: Is Metro and Mint Mobile down? Latest network status",
-   "source": "Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PT2tYUTZJSWNOWjAwS2NBeEdZUk11MmF1WlJMTUs1ZEVBLVlFUmdKVGxubmtMQlR4VWNibjRaQnF1b09BVndPZTVBa1JoY3h1Z2pxYU02X1c4N285dTMzOTI5SnJwdE5jY0hPdUVGTEF4UQ?oc=5",
-   "date": "2026-12-17T12:01:59.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Best 5G SIM-only plans compared *Updated*",
-   "source": "HardwareZone Singapore",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGFKMkE1czlURGJsRXFVc2s2VENlZEltTVc4b2VnZ3JTaC1ybTdzM00yWE1EZmw5UlVHREFOY0VjZnJpQlE5SW9sZWpDckVoTTI4MGZGbG5XZjBiZHFjYkVuZDRuOHpSNjFwZDI3bTliRjhQMkpkUHQ4N29BRVQyb0RDT0E1Z0ZMYmlPWElLT0QwSVM3?oc=5",
-   "date": "2026-12-17T08:00:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "What caused the T-Mobile outage around D.C.? Was it a hack? T-Mobile hasn't said",
-   "source": "Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREx2Znc3eWVtOXdKYjR4bnNiLVRITzV6MER5WkJhc2xVMHVreUJ1TUduaG0zVUhFZldXWGQ3UXEyNkdJeE9sYUR5MFotRkVfOGhLRXk1eUVqeEg0RWJiWVh5UXlzWVFybVFDcEZ3UFZ2a0k4RGhmUVRUbEkwM2k5LTJxdlljTzdPaTRRRVhycWpXRk04SnltNHRacnhKVkhMT0E?oc=5",
-   "date": "2026-12-17T07:31:51.000Z"
-  },
-  {
    "topic": "4G",
    "title": "NoModem Runs 4G LTE on a $5 ESP32-S3 With No SIM",
    "source": "TechnoSports Media Group",
@@ -59,17 +59,17 @@
   },
   {
    "topic": "4G",
-   "title": "South Korea Retains No. 1 Spot in Mobile Networks, Download Speeds 4.1 Times Faster Than Japan's",
-   "source": "뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuaS1yX216NHUtOG9XY2RIb3p0SUR2TGE0NGl2djc1OUt2aFlaNEF4ZW1NeXJnUzQ2c19oWjU5UlhzT2NHR0JPRW1RNWJCSUpqMEFfVDh3?oc=5",
-   "date": "2026-12-20T02:02:53.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "Someone just built a 4G LTE modem using a $5 ESP32 with no SIM or extra hardware",
    "source": "MakeUseOf",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlocTJXM0I2ZU5MY2dhUU1XWmlIUFROSEpRNWx6bjVldHJ0RHRNSGRLU3JPaWxWbkZkMllhbWN3S21WV081SldCUjRGSGpaNlI3VXdPeGNJY3drNnF2U2Z6S1U3cTJUQmNNTDYtaU9zVG9RT1ZDdXZ2MEV3QUZSRUpQMA?oc=5",
    "date": "2026-12-19T13:23:23.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Cricket Wireless Coverage Map: 5G, Roaming and Mexico",
+   "source": "Digital Boom",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ3U0X1RJQ0VPa2xYY25mUGFQek9zMm1RcEF6T3NTbEhwUXNtYUdTeDBVTFhMUXQ2b2tqd2dxS1FXS0FpTmJleTJCeDJ6TkNVRTJCOEFoSkZBZms0bTVLYWFFaFhJWTJoN1lGbHZnaw?oc=5",
+   "date": "2026-12-19T11:45:02.000Z"
   },
   {
    "topic": "4G",
@@ -84,6 +84,27 @@
    "source": "Britannica",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWlpVU182OE1jbXFOS1l2c0dmOEFWdFVxVVdxX2NPZ29xSHpLdEd0bVZMVW1iN2w5LXo0QnQ0TUU5eXFyRUY0cHB1VGNiM2JmbHFiV2lHTU5PaWVCRk40Tm8wVG9OY2FXV2d1c0VjV21rVXItcFZ3N1MxRWJvYzhZT3BQaTlfNGExZThXN1l1cFJXNG9nTnJNTGNuWG80cWxyUHVyMlZQUkZJZ3JxdzVFN01YTnJfcFNaNW1teGpvWUtKMVFG?oc=5",
    "date": "2026-12-18T11:54:52.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "India-EU FTA to expand market access for homegrown telecom MSMEs, attract investments: TEPC",
+   "source": "ET Telecom",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYmlSeEp1VEYwSnA5RkExM3ZrS1VhUm82dDk3ZWxidDdDZ0tFYl9lcVJ6WVQ5QmRFVkR3QlpHdGhGU09EaGFfNXhfc2g4YnlkSG9nSjRxOFJJeFRkSlpIV1dndkJENS1IMUQ3MDBJckFQVWlUX2ZTUXRHUEVHcU11XzR6bnBuRGYybk9YMGc0NjZYcl85YUMtV1UtQmQ1Q0xqamY3OVpRb2dJNFVzZi1ZYmNQdGdWTS1mUEZpSTdWQlp1dFByZmRlRVExbjhXTDVnZE5Ra0ZLR21EdlVlU3pKNWE4NNIBgAJBVV95cUxQS2RFVVo1UWpIUnY5d1BwamF5aVFLbVEzV3lBR1BsS21Tang0Y0p0STRZeHNKVFp6eXlubENUa2M4UDc0aFc1SmlZZ2NXSERCbXFaSjk5Rlp3czVJOVNzSXEwdzREXzZvNGNjaGNibFk1RlZNdWUzMDUzZTI5TzE1QUdRcXpSaF9fbjhHWkJaZWpvOWtPa0gyR1d5WU9xRFJ6aUhURkI0QVM1SG9pRFc1OWQ4UURnZUFaT3l0cXRwM1pHdzdya3YtSGIzdEFtYVBVZUJUR3hlR3RHMEFnVGVaOTI3OUZEcGhHTnkwbjA2aXJWZlVRUHAxN1JJTDkyVEVw?oc=5",
+   "date": "2026-12-21T06:42:03.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "NTT demonstrates fivefold capacity increase over existing optical fibre",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzdIWUlrNWM5SDVHQk5CdFlycHZYU1gxNUwxZUcwVk9MRGsxTzJFcnJkZDd1UFVnUXZtUVlMeUlPVjQ4Z3Z6dzVZcHJfd0h0OGVGUlFRcGhFZUNUalJsMXFXbjc0bHNiSFV6bmlGdkhOU0ZBeEViclVXam1hbEh6eDJ4OEtnQ1MzTGVZRnRnblZYSDEzX0c0RzRnS3N5dkYySkRraldhYzJta0ZvcWZlNDBfZ3A?oc=5",
+   "date": "2026-12-21T05:47:29.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Satelital gains funding for Peruvian Amazon fibre",
+   "source": "Developing Telecoms",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0gyc05mOWdoWDU5ZUNIdS12TDhuZ09PeHpXZWRieVh1QnZ1TVA0WkFGTjlpZTdNU2dpTG9aT0VQMnpaamFTT2EwWUNaLTB5cUdwTEZ0S09SdjdyM0tHYktIdHRrejBDdVZXSWM3NDBWa1NMUW9Eam9ucjRCbGdSdWRmZURoQ3lKYmlHT3hLUUtuUE85V3N1bnAxWUUwN29pd2c0XzctQldiczA3VEJmTWs4YmJ5TG9sY1VXRWRHc0hsZjZ2TkpIR0FfSm55dw?oc=5",
+   "date": "2026-12-21T00:29:57.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -105,27 +126,6 @@
    "source": "Profit by Pakistan Today",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd2trcmxWNFR4LVFPMHF0WGZySHN3akU5TGRCdVYydGFvbXUtdDVCTWVlbGxUWFB4b2RzbHBUdGx5MGNnN1lDVFhOd2huaWpnZG5yZDFmS3hqRlVablNrdU5rak1rZldkM2xaLTg1cHRJeVVRbTg3TWlUNlRPdjdsNXhnTWVkYmRMM3lNYnNqWnliNEZGZC15S2FzYWoxcTZtR0FEYTA4di1SZm9Fd212c1VLbW5pbjFSQUQzdExuTQ?oc=5",
    "date": "2026-12-18T18:07:01.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "International Finance Awards: Lao Telecom wins double honours for excellence in 2026",
-   "source": "https://internationalfinance.com/",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1BnUWtDeV9LdjB5Nm5Cc2xBcF9FUDYteFVsZnpiYTJkallrc1BGbEdyNEVNd0FnN2liTjlWZXpPaC10VFcwU3lHRWdlWDB2aUFDX1ZwbDhPUU1FTlNibG00WHh1OWVVeGM3ZjVKX3hBbXhkaGVxeHhBWGdmb3VOSEZ4U0c3UjFBeW5MWUF5MG9qX2hBVDBESDg3eUpFNUJBcTYxQ1EzSjBzcWRrSm95V0pkcFAwalE0VHpHZVFPbHhwdWc?oc=5",
-   "date": "2026-12-18T14:51:26.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Zuma Resources to Acquire Part of WorldCall Fibre Business in 20-Year Deal",
-   "source": "UrduPoint",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb3gyX0V0UlYzQnR1ekVBVkFLWTV2bGFRSnVkb2VVVkJYZXNCcm5ELUE0OXNNU0xEaWVacTZnM0otSXhhTjdyVVV6VDFzY2hLTGtfeEhOOGNDanRlX3FjWDVORjdKNzVWWTI4VVk4cDlRMnhwQS15T3ZZNHc1ZUdvb1RwWTFoRU5IOEJIY1FZcnYxVFpRYUdfakNpX09CdFpOd2g2ZGN3YzVqVXRUSFdBOG5hX25HMDNuR28yNFVtbUJTcmFob3F2aWluZ2R3WGkzanoxbDlqcUdqa0lPY1E?oc=5",
-   "date": "2026-12-18T12:20:02.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "M:tel BH hits 100,000 fibre internet customers",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzNYSE1KY081X2tQY2xtRmVIdVlTZ0tGXzBjaUlTX2ltaDRrWG1ydjlQTjE0c192eWJxeEk5MXZIS2QzNF9iSHdDeHc2bS1QQTBKYXFrM1gwTGdxQjRRWjJvQVBpaW93Z0dmNlBJcHlrWHp3RUxnd3pTNmhRQ0d4UFpxZDJ1VkowVDJNclBlVFU?oc=5",
-   "date": "2026-12-18T10:05:34.000Z"
   },
   {
    "topic": "DWDM",
@@ -151,9 +151,16 @@
   {
    "topic": "Innovation",
    "title": "MTN Nigeria’s ₦1.5 Trillion Telecom Investment Plan",
-   "source": "innovation-village.com",
+   "source": "Innovation Village",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1ZzVDNUWVBPOWZaRWF4T1dKNGdzWGJmVWN2N2o4cHk4UDdTSUpxOEZzTzkyY21kUjNGeGJ2ejJBS1lCR0lFUHJ6TVVGR2pjVFlqMkVjRGNnUjdjT3JPQkpJb2NNNUQ3eURFZFliMmU3UHVZaTZEa2J2U0d5T3M0elhYeXFzVVplVHVVNnlXSjR0eXFZ?oc=5",
    "date": "2026-12-20T21:26:43.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Ghana Launches One-Month Live 5G Network Test Ahead of Early 2027 Nationwide Rollout",
+   "source": "Innovation Village",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDc0Wk03cHRwRmt5bEp5SVJvaHl0QVM5bGE1Q2RsNnhmSUlWR3Q4UlZLeDJkT3h5N2w4YzNzQ051aFNzWld4bTFJQUZiODZ1c0NoZEJWb3dQc2VVNy1ndjJvOVJ2bkNOSzIxZy1SVXZwajNEZzBrQ2FCUHBvdE9nM2pGcXpsbUtHXy1Obm1qTzJCSGRGWWt0LXpka2tjSjNqWVpPOE1KS3A4NjUtcFRLQ0lkTVBIN3c?oc=5",
+   "date": "2026-12-20T16:54:04.000Z"
   },
   {
    "topic": "Innovation",
@@ -210,13 +217,6 @@
    "source": "Innovation News Network",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZElKYzFmeWNoWUxOMWVodkRQZGhnc3NpZHd3SUdGVFNJYXV2MHlyd1d2eWNoTlA1eVNReTdvQk0tRjcycHNqRUQ4SlFESUkxenlfZmdPa2I4QVdlMjhDZ3hBMm1HSUxnQWJRUy1vdDNobkkyUndHX0p1TEs5cTA4SXg1Wms1eTdLTU84?oc=5",
    "date": "2026-12-17T14:10:04.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "EU puts €225M into 6G, including €53M for AI in networks",
-   "source": "mediasat.info",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGk3ZkliUUJVWjhMUzktMVliQ0Y2d3lHdWppYmY4d0V3TDJnNEhKc2xYWjhyajEyc3VRcXQ4Tk5uLTNYbmJWVjJyalJDandnMmFMV0M3aEpiSUFvLUVZb1NFN1FVdUI3RVRaMjRsZ0ExUmlyYVJmXzJ3Z1V0NUw1UFYwTE5tbWU1N0lkd0xMc1B3Qkp5SHFKM1g2dkxjS2c?oc=5",
-   "date": "2026-12-17T10:21:51.000Z"
   }
  ]
 }
