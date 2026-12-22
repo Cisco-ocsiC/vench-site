@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T12:17:49.998Z",
+ "updated": "2026-12-22T19:44:56.029Z",
  "items": [
   {
    "topic": "5G",
    "title": "How Fast Is 5G in 2026? SpeedGeo Analysis of 80 Countries",
    "source": "Nokiamob",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2dxdGJyYjJPTWI2NUJIc0MwZlBPYW1qSC1WU0V3ZnFlamx3NkFuMWtrNUh3bUh3Smd5UUNkU0FmTDdyUXNwdWk4Z2pidUNrS1ZobTc5cWNvXy1GYU5lanhNaUNIVmxCVFVjcVhXa2RLUlFOeFFfVURNXzNFS2piTUZDWTVrV1dPZVk1S0xzbHRzOFB6WTY1dGF1WGEyZHJnTXVHVWFmZFBGTDhrSDJzbnhUT2psRE4xUkdHN2Q4N1JSWGVGdGx4NGVOd3c?oc=5",
-   "date": "2026-12-22T09:39:49.000Z"
+   "date": "2026-12-22T09:39:31.000Z"
   },
   {
    "topic": "5G",
@@ -52,6 +52,20 @@
   },
   {
    "topic": "4G",
+   "title": "New open-source hack lets a $5 Wi-Fi chip connect to 4G with no modem or SIM, with a catch",
+   "source": "Notebookcheck",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3dPYldvd0lBSUlKMGVWZ1B4TTNnRzZpUjBPbDhaVENzcy1mWWFEdHpoWEN1V1BoQjB6bmtzUjJVZkU4c0NyQlZpUXJ2SkItNEVUNnU0UzFMLVg2ZW1hN1dnLWhVZ0U4TXRzamc3eGQ5eEZmbzh6T1JRTUpXdU9HdDFRMXhTV3Zrcm9tVWhQZFF1NWpveURtbmpSSEN3YUZyamJOekIwWGZ3NFpWSk5fQV9MNnp4c3J5RmR1YTB3b3ZyZXVPUzhTaFlFelhmZw?oc=5",
+   "date": "2026-12-22T05:13:00.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "GCT and Airfide Networks aim to bring ISAC sensing to FWA and mobile premises equipment",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWElNRGxHZ244VEhYUjlfZ2N0dVZHdF80QzJaVDMzRXN3OEg0ZUJiYXZiM2hXMFFDMmFSWG1BYkJILWIyN1NFMnNDc05EbEFhUkRTTVJZeURlZ2lNaW5yN0pyNmZ5SFQ2Mk9iT2ZRMnpfdElVNGlZT2h1VUFZeVRDVXlGLUlQcWE4Z2NpYi1GY2lHNXpCbXFGNW54MV9wVENXbVZMNEx2YmY3TUM5MFpZb05uaFRoNE9MVUhGbnVua2h2cDJxN1RvUF93?oc=5",
+   "date": "2026-12-21T15:49:36.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Shared Rural Network initiative lifts 4G coverage to 83%",
    "source": "Telecoms Tech News",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2YyWEVzUEJ4RklaVkVmaGw0bjFycHJFdE1SVExPV1ZPbWp2RFVrYXU4SlFMNUtya2ZBeS1JTzFaYmdPRHNmdU5aN25YOHBoakt5TVkxNTN3MVd3T3NyTTlONmY4WHpOSkQzdG90c3UzYWRBM19zRWVwNXVIQlV0U2pIU3ZjcXc0X3hsLWE5MDNXaWpIQzJrY3B3?oc=5",
@@ -72,25 +86,25 @@
    "date": "2026-12-21T10:33:20.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Deutsche Telekom to use Huawei equipment to upgrade mobile network - report",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlZhdXpudS1tR2pYcDg2OWtFYmEyTXVnd0ZtV1hJQm9zajl6b0VyS1RCZWtadzNueC1WYXBJR0NNaXRtUVotRGg1akNReEdnTS1KRWIwNmZNY25uREg1Si1maXZDY3N4ZnUyNmVsNFRrUFNjOWt0UXplNUYzTzduSmd6Q2twOG5kS0YyeURtVXh4R2NCZ0M5T0pUWTVxTGtXMDZqR1hTYWg1VTBVcTIxWkowSjhkT2c?oc=5",
-   "date": "2026-12-21T07:24:27.000Z"
+   "topic": "Optical fibre",
+   "title": "Quantum Teleportation Bridges Atomic And Telecom Fibre Wavelengths",
+   "source": "Quantum Zeitgeist",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdlJtY3d3dUxiX2NhT054OGkySVlGX2syMUJFN3FhZW1pYnJicHZVeDIta21lZE5hV01sRlBXc2Y4RXBVSTFQWlFyNUF3TTVXMm4tSmo0cWRBcDJlVC1CYnNGbWVFR1d1dXNMS01MaHl5UjloQ191N0xtUVoxZzNBVjBlc3lsOTlnejI1dktLQzItZw?oc=5",
+   "date": "2026-12-22T19:24:33.000Z"
   },
   {
-   "topic": "4G",
-   "title": "NoModem Runs 4G LTE on a $5 ESP32-S3 With No SIM",
-   "source": "TechnoSports Media Group",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMGVUekRnRDhFZkRBbG1YN0xYZ1k4eTZnQ19qbzBwYi14WW9IUHNBREtWMjVNYy14V1lKT2x4c2hLRGlyRU1zQzZvS29zX2lJdnNCdU43N2VvdGhz?oc=5",
-   "date": "2026-12-20T11:00:50.000Z"
+   "topic": "Optical fibre",
+   "title": "Vodafone Germany to expand fibre network in Saarbruecken with Meridiam",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLVJORF9ONWlCZ3Z6V0xESDlNaGxWMXdnaXFDS19pWTBMTkFXdEIwc2pleUo2VDlBMnNoYlVrOTM0VHM2NWJLQUd2RzFvcVUzOWJaMUM4czViTFlsZjMzTjV0Z0VScE5QZjBTQ2RyQ2JCNi1PeGZkN3FDSWRBMWxRNUswRWc4aUQzakRKZDNqeVlVLV80RHlkbFU2dkVFMjZ1UmhZT1dhS1BNSlZTNnZSUFdfOA?oc=5",
+   "date": "2026-12-22T16:00:49.000Z"
   },
   {
    "topic": "Optical fibre",
    "title": "First silicon-chip entangling gate for telecom quantum-dot photons",
    "source": "MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGlvRTNCNy1IaW5JN3l0ZWo1cW1xZkV1TEl4RnhpOFp1bXlWOUdpSklORy13eHJmdk9xcU1UTWcxQm9pc1l5WVpuN05RdUtzclpuekpnZ0RMUlFFYXhIcy1YV3hOZHZHOERWRnVDeDFrR2RXaDl3MTl5QVFSS1VRbUF0U01oNHNqVHI5RzFPTEU?oc=5",
-   "date": "2026-12-22T11:56:28.000Z"
+   "date": "2026-12-22T11:58:56.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -114,24 +128,10 @@
    "date": "2026-12-22T10:58:59.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "European Investment Bank provides €300m to finance Westconnect’s fibre-optic network expansion",
-   "source": "TelecomTV",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdHVGWko1TE9Ed1ZsT0ZMZUxuREh3eW1vblUwR0E2amQyMnZmSHA4UmhQVUVJbmZLS2hBVmlYbEg4dG05ZEtVNWM2amM3NG1CM1pfOTJQOVNNSmxTbnQ5MU4zNTJza3JCNVRvX19YNDJHNEZ5TE4xc3JxTUkxNUVkYlExb0F5ekRWZHNHSGRmaXlvSGNlNU1Pd1hRby04TFdFRkxZSGhrdWY2NHcxdjZTdUtUdEY0SmdBbU5OT21rMlE5NV9BTlNsbnRpZUx1WF83YldBZlFGTm13a3E2aUExM2VoSmRvUdIB6wFBVV95cUxQSUpUeG4xb2JMLVFoWDRlTGpPcGRGMFhBUkxkcjdrbW9VcVZGZERQS0ZBVVRFMk5qRm4wU3VOcjRuMTRBMHNYa1cwa3B5NEt2aGpBaXY0WU5ZbE1OVzdFb3pkcWFPdEZRMUJpTzRpSktWNzhXLUFqN2xOdldIV1drUDJGWG9rLVVhdkJ5cFh5Q2J4cEI2NF9ZbVJiVzBDWVRqdFk3bEFHS3dkWlAtVTRjV2QtWnJqc2E5ckdDUExFS1FCVmRjZ21sNmx6X0tHOG1Ra3Y0TGV2X0ltZ3dQZjdRRS1CTkxLSVZVLTdB?oc=5",
-   "date": "2026-12-22T09:11:53.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Gwalior Telecom Manufacturing Zone: India’s First TMZ, 29 Companies and Up to 20,000 Jobs. Here’s What It Means",
-   "source": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9SbDlmaHlqakhDdGlWa2c3RVAyYmFONENzcldOdFNsZmtENk9aQXZoSjluOGRiR0tHcU9n?oc=5",
-   "date": "2026-12-22T08:54:27.000Z"
-  },
-  {
    "topic": "DWDM",
    "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity",
-   "source": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1acHZZcGRDVWtyVGVScXRzdUdrVkIxY0k5SUxSeXhhdkFOMVRfeFIyTkZOWFdEU1k2cjVj?oc=5",
+   "source": "EquityBulls",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTZQUGdKZDl6amEzdkVZN2JTaVMxY0U3NFZZN09NZkgycFYxOGpHTlR1N3ZuOVFKSk9MM21kbnUyalNVdWJma3d1ejNzZDc1T2xRaUxWVklfSmJ6RWs4TDFBcTdUbzlwRDhRdlE1elEzNTFJRU9ZUlZXX3BmNlhIbWp0MFpaNGVJUU15dFA5YUREV1dlakVKVzF4UQ?oc=5",
    "date": "2026-12-21T17:45:21.000Z"
   },
   {
@@ -140,6 +140,13 @@
    "source": "TheWire.in",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPd0l4UnNoVEotQi0xRGQzZkZVcGlqS05hZElxRHlyREdGY3pBc05wNnBtMUJRaHpTWk8xMTZFS05xTzkzeWZtQm5jLVJDdmotaWlaNkpIdUJ0bjM5ZmZBdUozbXhNNGNOaXlmT1k3amJTS0pWM2drdkMzd0pFbkxXYV8yR0JKdHRZTVczRDgtMGtLODlQZlYwaVdyQkJFOWhabTJpeDdhWjhDTE5EbWZ6ZC0zZm1heTVxWTB3U2phWFVMUkpra2daR2xnV3RScTRMT3k0N0VOOVM3S2hMeC0tTXNwUDlrTVQ1OFgxblhtZkRjbkROQlJxWNIB-AFBVV95cUxPd0l4UnNoVEotQi0xRGQzZkZVcGlqS05hZElxRHlyREdGY3pBc05wNnBtMUJRaHpTWk8xMTZFS05xTzkzeWZtQm5jLVJDdmotaWlaNkpIdUJ0bjM5ZmZBdUozbXhNNGNOaXlmT1k3amJTS0pWM2drdkMzd0pFbkxXYV8yR0JKdHRZTVczRDgtMGtLODlQZlYwaVdyQkJFOWhabTJpeDdhWjhDTE5EbWZ6ZC0zZm1heTVxWTB3U2phWFVMUkpra2daR2xnV3RScTRMT3k0N0VOOVM3S2hMeC0tTXNwUDlrTVQ1OFgxblhtZkRjbkROQlJxWA?oc=5",
    "date": "2026-12-21T11:42:11.000Z"
+  },
+  {
+   "topic": "DWDM",
+   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for DCI",
+   "source": "tele.net",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmsxZ0lCbm5CcHNWQWlETGttTHQxRHgtZGhwbVFyVDlEUmo5S29kQmNGZFlXcFFiUHU5anFBdW1IMVFVYjJ6YWQ3WVIwaFdZRk1kYnFqSW9TYjJCczF5RzB5ekhvN3NXaEh5cEVhTHkwMFdEZXBrTkc2M1BpOFU0YTFFZENzdXFpTjBMNUhaRXBGelRDTUVFWGJ0V29SOHIxTmxRU29jS1VVcDhOcE1VN090ZHFmWDZVenVRUmlfcWFteUpkeEhKcTVjVnFmNU9H?oc=5",
+   "date": "2026-12-21T10:09:54.000Z"
   },
   {
    "topic": "DWDM",
