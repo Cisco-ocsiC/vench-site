@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T23:21:15.907Z",
+ "updated": "2026-12-22T04:45:39.323Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "Sky5G rebrands as it expands 5G across north west Queensland",
+   "source": "TelcoNews Australia",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHFEcjVhMUduR3NvZ1BDOVlXdVNzalU0V0hUc21HMENrdV9oc0lhUlE4c0JyQV9VeGxhMHRINVh1X0ZKbEMyN0llQlc3M2Q5WVJXNkdaR0I5ZG10aDNoajdJMndtVzQ1ZzlKQ1M2MGwzeVFDNXI2RkR1ZlM3eDE1VmVhZjUwanBKRGhLR3FwVFhEM2Znbmc?oc=5",
+   "date": "2026-12-22T03:47:00.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Telstra And Ericsson Let 5G Network Manage Its Own Energy Use",
+   "source": "SMBtech",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlNDd1A1WFpTWl9jeGtIeGUyVEZ2SjFJb1AxZzJQR0ZFVVd6cFNwUkFfWnRDdnJjeTVxczVXSlY5cmNuV1N1Mll0aEdyZXJEWXV0dXNCRWlzWEFsSk44WElNXzF0cmd6LTh5MDlPd3I2OHEyZXphbjJiS1dLZlcxQnFFNGZjcU82aVFUS25Vcw?oc=5",
+   "date": "2026-12-22T02:04:10.000Z"
+  },
   {
    "topic": "5G",
    "title": "Sateliot and the German Aerospace Center will test satellite communications of 5G and 6G",
@@ -30,32 +44,11 @@
    "date": "2026-12-20T19:53:26.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Telstra taps Ericsson to advance autonomous 5G management",
-   "source": "Computer Weekly",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjNaUWlWcmk0aTRPODBfMHpfRmt4N19TMU9MUmZZc2kzWjRKVzVrbjNLdHNrNnVEMmRZNHZqaFNrU2FJaHI5OFducV9lU3RHWmx5bUNvZU5yWUZOaEU5SnpYUlBTdDlIRHR6TXVBSjZ3aTZKQUI4UmdKelUxa0QyS0hyMlVjUGlPVHFrUEtEYjJteUtCZzVDMmo4UjBrT1dhWjZtX3Z3?oc=5",
-   "date": "2026-12-18T16:51:06.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Russia plans limit on foreign mobile traffic as VPN curbs tighten",
-   "source": "Yahoo News Australia",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCa2RUOUVVNFBVZGxlRlJKWWZtaHd0RjNQUXpJV3R1T0NRNUZhYV9KdzlpZmtWZ0lVMENYRVNHYXIwU0ktd2RTdEt5ci1YeTI4TllON3JwMWl4eHRKLS05cnVScFJJbFJsLTJ0S1dUYzZOT0ZHd1RMckpaa1lQc0k?oc=5",
-   "date": "2026-12-18T10:34:09.000Z"
-  },
-  {
    "topic": "4G",
-   "title": "GCT and Airfide Networks aim to bring ISAC sensing to FWA and mobile premises equipment",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWElNRGxHZ244VEhYUjlfZ2N0dVZHdF80QzJaVDMzRXN3OEg0ZUJiYXZiM2hXMFFDMmFSWG1BYkJILWIyN1NFMnNDc05EbEFhUkRTTVJZeURlZ2lNaW5yN0pyNmZ5SFQ2Mk9iT2ZRMnpfdElVNGlZT2h1VUFZeVRDVXlGLUlQcWE4Z2NpYi1GY2lHNXpCbXFGNW54MV9wVENXbVZMNEx2YmY3TUM5MFpZb05uaFRoNE9MVUhGbnVua2h2cDJxN1RvUF93?oc=5",
-   "date": "2026-12-21T15:41:28.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Vodafone completes PoC of AI-supported signal shaping at Athens mobile site",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMDg0Q3F3azdqNDJHQUpwNmxDVXExT2szeWlnSEVKLVdyOWRLdGRBZ1RVV2tMZjZoOVZLWW5FWkZDbllpSERCNTdTWUFFaWlKcGpEc0Z6STRKWHI0bWV6Nm5xUVlzN3B0aUJWcW52aDVINVJZOTlWdldzQ2hvbVJxX3czcTJId2lWamRZWlRacVprUWxoa2MybE01cWVINGhKWno1dWVMX0JzNnlXM290RUQ4V0Z5Z2lzc2c?oc=5",
-   "date": "2026-12-21T14:00:56.000Z"
+   "title": "Shared Rural Network initiative lifts 4G coverage to 83%",
+   "source": "Telecoms Tech News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2YyWEVzUEJ4RklaVkVmaGw0bjFycHJFdE1SVExPV1ZPbWp2RFVrYXU4SlFMNUtya2ZBeS1JTzFaYmdPRHNmdU5aN25YOHBoakt5TVkxNTN3MVd3T3NyTTlONmY4WHpOSkQzdG90c3UzYWRBM19zRWVwNXVIQlV0U2pIU3ZjcXc0X3hsLWE5MDNXaWpIQzJrY3B3?oc=5",
+   "date": "2026-12-21T14:33:47.000Z"
   },
   {
    "topic": "4G",
@@ -86,11 +79,32 @@
    "date": "2026-12-20T11:00:50.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Waystream subsidiary Tellus Fiber signs framework deal to supply SFPs for Dalarana regional network manager Kurbit",
+   "topic": "4G",
+   "title": "GCT and Airfide Networks aim to bring ISAC sensing to FWA and mobile premises equipment",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWTg3N0JuS243eVd5bzN6bUpVanBXTkVEN3hTU09SaVhuTUNqNEtVZEozczZ3OXJZRFFlT2RGZkUyVkh3NjNReHpfX2RKMms1MFJuRnVyOVZaMVNLOTZfWGdGUXdSaUhFazJJVmtReXk0TmpscU5xSFQyUVhVcFRlUFdZNC1SX3dpeFRUbE8xOGg1Q1hPQ3UtSVFXN1dhRUdKWW53aE42SnFGekdyekZ3RklXdHc3VjJSSC00YlRPQU5SLV81TERqR002ZHVkZlNxS3lMNjFHeW1oRXVoN1VObkcwcVNJZ1NxS2oxS3R3?oc=5",
-   "date": "2026-12-21T12:48:55.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWElNRGxHZ244VEhYUjlfZ2N0dVZHdF80QzJaVDMzRXN3OEg0ZUJiYXZiM2hXMFFDMmFSWG1BYkJILWIyN1NFMnNDc05EbEFhUkRTTVJZeURlZ2lNaW5yN0pyNmZ5SFQ2Mk9iT2ZRMnpfdElVNGlZT2h1VUFZeVRDVXlGLUlQcWE4Z2NpYi1GY2lHNXpCbXFGNW54MV9wVENXbVZMNEx2YmY3TUM5MFpZb05uaFRoNE9MVUhGbnVua2h2cDJxN1RvUF93?oc=5",
+   "date": "2026-12-20T08:00:00.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Telecom news: Primacom, Transcelestial, Dynasys Networks, BSNL Kerala, Robi, Banglalink",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNDloRExQS1Y5anc3b01kZVYxUEZUdWl5bm9vU2IzT09heldKQ0dUX1JlWUtDdFpnYmNjemdiSW43U3o4SVk4SUhhSjFJUUlfcUxjTkhnLWlsdTBkemY3ZmFFMnA1cUhqd0JmMEdKN09nbllKWUxHSWtXSmZUZzVfVlh4NWhQSGVEMW1SQ0NLQklKM0w2VnlPdWpXUTJfb0c0NmhkUTFGYVFRVDRqemtXN0ZPbHMtaXVl0gHAAUFVX3lxTE5BVWhDalZLOU5FLUY5cHpFZzNWdkpVQ3I1N2kzOWRzeDBvalU5SVpoMU1QUldab0NNRjdDTmNnODZaXzFrTGlBNmlzbkEyaWlza0FyNVkwSHFQYWNheWh6elZzZHJ3ZmpIMHRfaTVOWEZqaTRCbW03R0FQQWRvM05Xb0ZTTm5YUDRXVmhDUDFjTmg3S0N3YUxudWhtc0o4cXA3NzgzX3lqQWl2V0hZS2pEcmFaakhqT09JRXVSU0dSLQ?oc=5",
+   "date": "2026-12-22T01:13:15.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Telecom news: Nokia, Airtel Africa, Converge, Orange, Russia’s TTK and T8",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLTlDT1lmdVFWUkNtdUhiY05qc3VVM3RVSVAwdC0zWFNnYktsc3lqMGVxYTdiMTM2TmY2bUVYd0w2WlpENXhSRE1KNzVXbTgtVTNkcGNienhyZk5HcXcwSlRDd05kYU15RklKLTgxMy1EckZKN0cxT0JTdm12cnVVdXE5YXpBTXk1Mm9Ja2Z6V2VFenFpQ2hmWGpZeTNqY3BuTjZaLWtR0gGuAUFVX3lxTE9TT0oyb3ZycW5aVC1YTDVBcXBiNXAyRHUwdUhaTVlJdkh0ODB4OUx5VGpYVmdZTDVGaFZZSEoyZUphcm9mOXJuVmlJa1pBZ0o2c05zbXFCRWJaYzJCUHpnaEFodDFKUDBtcHpXQ3pzQngtYVpFdmlZOHFIVmhfNVhkSGo3dmU0SXBZQjZ1ZXB1NmRveE5hcWtjU1ZTM01aS05xc054NGpCYmdITFdDQQ?oc=5",
+   "date": "2026-12-22T01:07:02.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Telecom news: VodafoneZiggo and Ericsson, Global Fiber Peru, Jazz, du",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEtpZlhJSExWVlFvZzYxczdReHE1ekY3R3VxVEkwN0FKUWhvN1FGaGdoMk82TE5ubmExQ2tJTmdPcmZHWWc5aktDblJuR1BBSGw4SkdjYWZmXy0ybG1VVXZYeFdwdGRKU01XUmpRaVhBUFRKR0Y3bVpmQVl0eTZxamJVWmhnQ3F4aE04b1VvbFdYT052ZHRTaGdydjFvbmc4NWkw0gGrAUFVX3lxTE1hbllwdWtaWlNLZzBCb19fOFlVbEVwU20xZzFYcHN2ODVpdXRhQ2J6SzNUOXdNdUlOcW5KcnNaX0dqRWhzTGgzS0VwWFloLWJfVll1N3JJZ1pqVHpTMFB3U2t4a3RQOEF4OEVrWjhQOTNQalNXbEZ6cWJldllzdGREUWtuRUs4d01uMV84dTUxVjU5Nmp6cjZJdTdEajlUc25zdjBLUTJmSVJodw?oc=5",
+   "date": "2026-12-22T01:03:00.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -112,20 +126,6 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHRSYXBLTHcxOHJZc0d6X195dnBaZHI0Z0ZiNXpTSi14UmlxT1lNTUx1YXdQLTR6aXh6Qjc4UzdGSFpFZWZkdmdXdGhqc18xR1NpWmNCVGlCN1U2bjJyX3hLRUlJbjFULWpDa1UyRHpGN0ZiREZadlFMamh4SXZBQWVycW9iQjktTmt5dnJCdGVHQlVacjQwZDN2aTl0bnlkaWVTZXBULUYzU00?oc=5",
    "date": "2026-12-21T08:24:24.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "India-EU FTA to expand market access for homegrown telecom MSMEs, attract investments: TEPC",
-   "source": "ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUi1ZcFJfV29zYXBaUmRxbVpvN0NXaW55bmhXaFJ0RGE4YlV4REw5SnMycmx4Ulh2ZFdTd2JJV3VvZUxtTUlfX2lxampZcVBwNjB4eHotTkFxWHltNDhLUVVCZTRjQkpUbjl0TjZJS01LZTBHMHlQb244eXVwcWtzT0lFRkt0Q2M5NXY1MUtSOEVqN1pselRzNHZIcXd5SmZ2QzJUUnpaYU16a042UWpYcElzUVdnbnJ1dy1hemhhenJjYTZMSDk0R2JxTDhyZHB0dGh6M01JSWtubi15M25jV0dNLU9hMjYtQ3V3Z0JQNHZlamJ1RjVIQ0ZqWdIBgAJBVV95cUxQS2RFVVo1UWpIUnY5d1BwamF5aVFLbVEzV3lBR1BsS21Tang0Y0p0STRZeHNKVFp6eXlubENUa2M4UDc0aFc1SmlZZ2NXSERCbXFaSjk5Rlp3czVJOVNzSXEwdzREXzZvNGNjaGNibFk1RlZNdWUzMDUzZTI5TzE1QUdRcXpSaF9fbjhHWkJaZWpvOWtPa0gyR1d5WU9xRFJ6aUhURkI0QVM1SG9pRFc1OWQ4UURnZUFaT3l0cXRwM1pHdzdya3YtSGIzdEFtYVBVZUJUR3hlR3RHMEFnVGVaOTI3OUZEcGhHTnkwbjA2aXJWZlVRUHAxN1JJTDkyVEVw?oc=5",
-   "date": "2026-12-21T06:27:00.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "NTT demonstrates fivefold capacity increase over existing optical fibre",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzdIWUlrNWM5SDVHQk5CdFlycHZYU1gxNUwxZUcwVk9MRGsxTzJFcnJkZDd1UFVnUXZtUVlMeUlPVjQ4Z3Z6dzVZcHJfd0h0OGVGUlFRcGhFZUNUalJsMXFXbjc0bHNiSFV6bmlGdkhOU0ZBeEViclVXam1hbEh6eDJ4OEtnQ1MzTGVZRnRnblZYSDEzX0c0RzRnS3N5dkYySkRraldhYzJta0ZvcWZlNDBfZ3A?oc=5",
-   "date": "2026-12-21T05:48:13.000Z"
   },
   {
    "topic": "DWDM",
@@ -164,6 +164,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "India Endorses Global Call to Action for 6G Leadership and Security",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
+   "date": "2026-12-21T19:07:17.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
    "source": "The Record from Recorded Future News",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFkySG12SFpwRmd6RW1lWEt2UGJhbzRUbTlTZE43RDRZZjdUVnJMX1JXRFJObWJCWmpLSklnZkVfUndhMTNueHBXRGxocjB5OXo2TUxwdmhtYUItajB2X05ydXJJTTVLV0xKeWhUZ2ZhVnpDTG9FOHFjZWFIbEdnTFhMa2djZG5QcThR?oc=5",
@@ -175,13 +182,6 @@
    "source": "MyJoyOnline",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjZoRXY1ZXZnbGR4TlZqempmd09URDFmYlhkb0xuWncySGlqSUdfUE11Vi1iWGVqQWhsWjh3ME5EYjVvRy13RUMzTlhJZkxReTQ2Um9Dd3o1RUpoaHMwVmcyMmFrYm5wbTV4c1FGR2JzdzJPV0dvY2hoSjBlYVB2bjlxZkdOX1pxa2ViRXVXTjh1dnRFaVFtQQ?oc=5",
    "date": "2026-12-21T13:03:32.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "China starts 6G trials for industrial applications in Wuhan",
-   "source": "巴士的報",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzVNcXVLQThzTTZtYUwtUEN5c3NRbWdTaVpTZ2lCRkVtYkxhUlhJeTZnZnlEX3IxUkNudW5tUUxRSXN0RWJUUlU2R0N4bUNlc0l0M2xyaWdYVm5TbEJaNDd2QkxIeU5uY3pjMFoxbndMWHV1dnFleG5EVUVDQWtxTXo4VkZSUWd3R2RmWG5sREVNUzZFN0hmNDB6cHlwWDRkdDR1LWpndUdYRlhDZ2RYZg?oc=5",
-   "date": "2026-12-21T12:19:04.000Z"
   },
   {
    "topic": "Innovation",
