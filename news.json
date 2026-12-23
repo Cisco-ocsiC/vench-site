@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:30:12.958Z",
+ "updated": "2026-12-23T20:18:29.119Z",
  "items": [
   {
    "topic": "5G",
@@ -13,7 +13,7 @@
    "title": "NSW launches AUD 1.5 mln satellite and mobile trial on regional trains",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RRdzBPZUN5dVY5UlEwMFE2bW4tVzUxOHlVQXkzYXVkZXRYaVM5dDMwMWdyV0ZMVzNzeXF4VzF5VGNseG80bTU3VTVPakZ2QUpPcXZROF9jTDZQMG1jblo1NjBTZkZ0SllTY1kzcDdMbFFIeHpvLThnTjlJSkw4UjltbzAzZWV2Ylk4aXdSNWdYTWU4cmZfREpkcTR0UFg3bDNEcE1QSDNYVGNlckEyVTFn?oc=5",
-   "date": "2026-12-23T05:57:36.000Z"
+   "date": "2026-12-23T05:58:30.000Z"
   },
   {
    "topic": "5G",
@@ -21,6 +21,13 @@
    "source": "Yeni Safak English",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTNSdVl4XzJkX0d6SHBHODlTclh0UUhRdGstV3pUaW4yQW1qVTRwUjJxVmUyeVJraUpROWduY3BTdGpncDUyb0FsZFA4MXhIZEZReE1pS1ZQeUhudHdtVUUxNmt0MTZ5bDRCMF9SS0hUUk9rM3p6OGczTFpDdlVYQ215aG5CS1ZKUUZ3MlE3NFp3UWVyMHhwTHpCLTVaUQ?oc=5",
    "date": "2026-12-23T00:06:15.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Telecom Operators Seek New 5G Revenue Streams as Traffic in Spain Rises 56%",
+   "source": "International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRkVJc2ZPSF90ZElrYXZ2a2N5QVF3eTJIdXFrQmdWQnkyVEt6al9fVWI3XzlTOTNnRFVjaktiQWRUaHdUVlRqeE5aUUVtYnA1UU9DS1lqTTdrMjN1ZGVMUUVsMTFNVVE?oc=5",
+   "date": "2026-12-22T11:48:39.000Z"
   },
   {
    "topic": "5G",
@@ -35,13 +42,6 @@
    "source": "TelcoNews Australia",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUHFEcjVhMUduR3NvZ1BDOVlXdVNzalU0V0hUc21HMENrdV9oc0lhUlE4c0JyQV9VeGxhMHRINVh1X0ZKbEMyN0llQlc3M2Q5WVJXNkdaR0I5ZG10aDNoajdJMndtVzQ1ZzlKQ1M2MGwzeVFDNXI2RkR1ZlM3eDE1VmVhZjUwanBKRGhLR3FwVFhEM2Znbmc?oc=5",
    "date": "2026-12-22T03:47:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "Optus to end stadium naming rights partnership in 2027",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS1hqemVYLTl0M0RKdllNeDNtUXVrOVRHTGRacGJHalJuQzljMnFYSUs4c1hzemxhMFRzcTJoeFlva2xnOURtOF95c05IY2xJcFMwUVlvYjVibWN6YW5ma2Nzak5KcjRZUWN0RnA0dWtXaW16a1plMjRvSnZSc3VyTWlraWxaRHItMFZScDJqVGpSWldKdnVtY0RqM1k0dw?oc=5",
-   "date": "2026-12-21T05:33:12.000Z"
   },
   {
    "topic": "4G",
@@ -87,10 +87,24 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Amit Shah to perform bhoomi poojan of Telecom Manufacturing Zone with MP CM Mohan Yadav on Dec 24 in Gwalior",
+   "source": "Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdnRNWE9BQlVWSlA0SXhhN3VYQ1M1NEdrSVVzN3E3WEdvM0dZbE1RTGt6dTduaXZjM1NSM0c2eWlnNFpIdWltNHlVakFrc2lHUWd6NzNPQmdGN2l5NDhkX2F5RF8yT0tJZjI4djZUYnhfNklNbmNQMHl6X3BacVhyb2YtWDFxMTRxbFJhXy1xWWlOS0JpTk5Pb0dVc1NqaUhmU1NEU0R2Q013MFUwdmdMUm9ubzZuSktSX1hIblQwNGNKVDc2TGtObXFZb1p4UnBYR21jVmYtT2ZkUmYzblZ2cU9MNU9STm5jSHc?oc=5",
+   "date": "2026-12-23T17:18:00.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "Bhoomi poojan of Gwalior’s Telecom Manufacturing Zone by Amit Shah",
    "source": "The News Mill",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzJrZ3ZudUU4MUNCZ0lFZ1NBYXVNWUFqS09VOTRPOFBOMW03YzM4Qk1XcHBmMXllMkxRQ09fUy1ncVQtWk5QSXZaVmVDZlQ5Z0c4WFdabUxnWmlGLTJEQWJYZURwOXk0LTdsRnpZdVlqYmhzSFRELWVOMEZrMUtTcXdaR0N3aElqNUlvcmNGYXBXRlhfM21Oak1ILU1DN28?oc=5",
    "date": "2026-12-23T13:57:25.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Orange and SUEZ extend telecoms recycling partnership",
+   "source": "Recycling International",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0ZBN1Ftel95by1CUTIyRjlfV2RVcHNQbWZjall5ZXIySUFKZC10RlhTVElKaFNqWkhOenphNDZ0MmRXdEdGMm0zNWFKeWpJSS1UNjlreFNLOEhHOW1sTXJXbzgxeERvMU1nTUJCdDlheVozUFozbjd3VEdDTVpkc3lUWW1TM2FCc1dmcjZISGdJcFltVkx5al9HY1lxckR4S0NsdGFwUlI3ckN6ZGVCbzhyVWhvbUlZM3NjUUNLSl9fSm15WkQ0bXBzeVVyaHdCeHc?oc=5",
+   "date": "2026-12-23T12:20:08.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -101,31 +115,17 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "Telia Estonia expands fibre-optic network across 120 cities in 2026",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE9GNHphNTlkUGhBU0FSVjhJY0xOYmlaUzloWkNVQldoa2VsR0xJS0tyRzNlSURUN0RnWUg3ZXdzRVdvUmQ5TWZYY2IwY3R3emI0dUh5ekh1QVVkWmJxaXBrd19kTWZhUThNLW1vblE1SmV6b2VFUk1PT1lwZU1td0RJRW4xUXEtakJVVnotaFpxMTYwbldPSk9pQVYtOWE0TlZMSkZCTFBRWWExdkdJ?oc=5",
-   "date": "2026-12-23T07:54:23.000Z"
+   "title": "Gwalior Telecom Zone: ₹3,611 Crore Investment Proposals",
+   "source": "Dainik Jagran MP CG",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmJfVVl6NHdFaVlqRUR0bmF0QlpZc3RveDdiWXpwbElUSms0dVEwbDh5WkE1ellYSlhtX3d4RlV4XzZqUVBRWWZiYzNKX0VPSm5hZk4xYzNqMnBKeVNWdmlEZE9xWGZoVEVGVmlyVFVCaGV6dHRWSnFaZFJ2ZFZBcmRNLWZodV9SUmQxa0RETWRNOThNU0VyOWEwOWo0dy1LNExnZzhXSWtrU3BBX0M3RUtPTDRZbjlDcUE0OG9XMDNvaERQVlVncnI2cGY?oc=5",
+   "date": "2026-12-23T11:11:29.000Z"
   },
   {
    "topic": "Optical fibre",
-   "title": "Indian Telecom Equipment Makers Could Tap Billions of Dollars in Trade From 3 Deals: What Scindia Says It Means",
-   "source": "NiftyTrader",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRGJaV1VBYS03Y2hyaVJ6WXVJSVd2emxWNnFqdjJDMUl2bTBaN2lNU0tsR1BtLXNDU1lEQ2dFS0xKVldITkpVR0xHOXplZFNMNnBQdGdLbUduNFRJV2dwc0NIU2w0Wk1VcEZ1MURwcHlDYVh0ZEE?oc=5",
-   "date": "2026-12-23T06:44:16.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Extreme delays in government optical fiber project; plan to bring internet to villages left in limbo",
-   "source": "TechPana",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbVpqOEVJSHJVdkRCNXFGdjRna2VhTWFmY2IwZ01QbXZzd1czWEJscVBwaG5NQW5BRDQ0a25qdzc1VnFacVcydW5HRi1oQUJzQUZxdENXa0h0RW5ZY3h2YXdKcWhZeEM5TXlTM01IaWZoVUQ0aHVDdDRYUEE4cGlYc3hxbnRMZHhhQzFRejdXX1M0RzRtY1JpRFk0SkFkTmowaDNKbWt3RW41SFUyalktcGFDREE4N2E2OUFfNUwwTVN3WWRwZkVZTi1CWXdCQ0xoV1k5S25rWDItWU0xSnU0Rm1UclVfWVZCNVA4czBiakMtRkVRMXlmXzROU3cxWXlmVk9rX01SSFlaS2hOOUVEZjd3dFVOYWZ2ekdrOUpaalpOSjJIRkVudlBENXV3N29MUnlLSE1jYWVVbHNqVkE?oc=5",
-   "date": "2026-12-23T05:36:43.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Elsewedy Telecom Cables Signs Fibre Optic Supply Contract with Egypt’s EETC",
-   "source": "Wire & Cable India",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5T3BEdXBLOWs2bGVENEVTaURnRkU1NXk2NXF0c3pNOFRzTUlsWlhpOXdIVXRBTENKdHFJaFhMcEF0dFNBeVFvU2FOSGxfVXBwVjZqVWFDSTNhblpWVHJQOFBQaDlKZw?oc=5",
-   "date": "2026-12-23T05:20:35.000Z"
+   "title": "Safaricom expands 5G infrastructure as demand for faster broadband grows",
+   "source": "TechTrendsKE",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lOERDNkVXWS1LYm15bE1sLTF3NzVkSDRUQXByamdEUDBkaWZwVTk3d1FSYXRXQUUwOHduYVhpVEsxaEVOQ3NEZVlUbzRFd05wY19ncFZtS2hNQ0pVYlZwUllqYTlmS05yZFBsOFBFbw?oc=5",
+   "date": "2026-12-23T10:12:12.000Z"
   },
   {
    "topic": "DWDM",
@@ -166,8 +166,8 @@
    "topic": "Innovation",
    "title": "Côte d’Ivoire honours outgoing Moov Africa CEO for contribution to telecommunications sector",
    "source": "Tech Review Africa",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHhaNWNGaWtjX2NSV203c3hORWY2TUlGem9XODc5NUZpUnY3N3RHZmkySlFibk5ZVzdxOWJxcFNQNmRLbFVET1NWN3I5VEJqd3dicm5qMjBVOXJ1OGRYNVFUcV9vV2NKMi1MajNsbi11Uk9VUWlHVlhwR1prMXpfOEk3Xzdxa2YxX2FNdVdWZ295VWlfb0JyaUdDTFJtRVMxQzZMQTlqWEZOMkk3WWF1cHRIeWxvRTNXcUFGdWJZTzdTQWswUGMwdXV3?oc=5",
-   "date": "2026-12-23T12:29:13.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkQ3Q21KU1d2VXo4d3ROSkk1WWQtT1ZlaWJONXY1SV9QR1N5WndfUmI5TUo5Q3ZLbmNSd3pHMER1UXBSNGdKd0Y0TjNzdFMwX0lnZk56Tnh5RlJwbGRxZ2xTSTNRSGZCRGhkMjBiTjdYYks3d2tELUlKUmZ6VEVpeGNuWEU2NktYNkxfbnNaREdRVHpEVDBDWW54Rzgyc3M5QnA5cVpJdS1Bd0VFSlRLTHlkTDNkY09VMXBUQm5fel9EVUxGYlVzTw?oc=5",
+   "date": "2026-12-23T15:13:34.000Z"
   },
   {
    "topic": "Innovation",
@@ -206,13 +206,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "6G: what it is, when it will arrive and how electrification will make it possible",
-   "source": "Iberdrola",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYVl1Y3VibDkwb2RmeVFRTWtXTHhRM25jWGV1cG53OWJtNzdpdFowSFZoYTBZSGtiY1I1TDZMc0Z5RFpla3A2OFZ1LVJoa3pHbV9XLTV5UGFieVVDZlNqNTNLcDZlN0dDbmFENWE4RkVPRmNEMFNnNXBmQmRudzFSRmJiUQ?oc=5",
-   "date": "2026-12-21T20:20:53.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "India Endorses Global Call to Action for 6G Leadership and Security",
    "source": "DD News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
@@ -231,6 +224,13 @@
    "source": "MyJoyOnline",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMjZoRXY1ZXZnbGR4TlZqempmd09URDFmYlhkb0xuWncySGlqSUdfUE11Vi1iWGVqQWhsWjh3ME5EYjVvRy13RUMzTlhJZkxReTQ2Um9Dd3o1RUpoaHMwVmcyMmFrYm5wbTV4c1FGR2JzdzJPV0dvY2hoSjBlYVB2bjlxZkdOX1pxa2ViRXVXTjh1dnRFaVFtQQ?oc=5",
    "date": "2026-12-21T13:03:32.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Central China’s Hubei launches technology trial on 6G industrial scenario",
+   "source": "Global Times",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OaV9iUWlNb0RVZFZpSHBnWHh4RHRpR2VaVFNzOFlWVU5JWXFLU0hXWWp6XzVpZXdCY3ZBRXZYLV8ybENDNXo1X2J5Wl9iU0ZiZ3RvZjlfSkE2bzdGNEc2enV3?oc=5",
+   "date": "2026-12-21T10:27:00.000Z"
   }
  ]
 }
