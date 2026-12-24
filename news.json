@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:59:46.271Z",
+ "updated": "2026-12-24T07:06:37.019Z",
  "items": [
   {
    "topic": "5G",
@@ -59,13 +59,6 @@
   },
   {
    "topic": "4G",
-   "title": "Liberia Telecommunications Authority puts 15 rural sites on hold after cancelling 3 tenders",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbV92Z0taM3Z5Tzl6MXZuY1U2UUdYX1M2Zm9abnQxWVJzQnBIcGkwbWVhMjRsM2NHUWMzUzd5MW5GVEhXN2xqR3ZfVEdQZTRtRzcwTERObTVQcGY3Nzd5bnA3YnFxNHluSl9jTjZERXVJUVlBQUtQNTA4T0l1Z2FMWnZZR3FRQ3FCRnFKM25sUHdlVHhUR3MzLVlZRTJJS3VkNTJwYXZqN0ZqNm1nN3o5allrTTlfX1BPZzZlRzJiWnJDVHJVdmFudFMzOFRnQ2c?oc=5",
-   "date": "2026-12-22T09:19:28.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "New open-source hack lets a $5 Wi-Fi chip connect to 4G with no modem or SIM, with a catch",
    "source": "Notebookcheck",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3dPYldvd0lBSUlKMGVWZ1B4TTNnRzZpUjBPbDhaVENzcy1mWWFEdHpoWEN1V1BoQjB6bmtzUjJVZkU4c0NyQlZpUXJ2SkItNEVUNnU0UzFMLVg2ZW1hN1dnLWhVZ0U4TXRzamc3eGQ5eEZmbzh6T1JRTUpXdU9HdDFRMXhTV3Zrcm9tVWhQZFF1NWpveURtbmpSSEN3YUZyamJOekIwWGZ3NFpWSk5fQV9MNnp4c3J5RmR1YTB3b3ZyZXVPUzhTaFlFelhmZw?oc=5",
@@ -86,6 +79,27 @@
    "date": "2026-12-21T10:40:02.000Z"
   },
   {
+   "topic": "4G",
+   "title": "UK Shared Rural Network reaches 178 govt-funded mast upgrades",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2NOTnVmQXgycVdzUnFTc2gyYnY3b2hwTjJNeUhYZXNoRng5bTl5UEdub21vNXpTcUYyT25hU01acDNFdnJJZlkySVo2UDhkeFdrSi00MlA5TERkZXc1V1Jrc0drczZSeElSZDZjZEpaNXlGbkE1cWl0X3lVai1YS2s1ang2Y29FUzA1ZloxTWF4eUgyOUdhSlN0Rk9pYjVtUlN2SDVDWQ?oc=5",
+   "date": "2026-12-21T10:33:20.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "HM Amit Shah to lay foundation stone of telecom manufacturing zone in Gwalior today",
+   "source": "DD India",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXcyTVBISk03WmZ4X0lodGwxd1A1N2NtWjdzVDJzd2pGdnRuZVZ3YVFQN0hKYVoxbVlxbUlzT2ZUZ1FhcVlpZlRFNXhSZUI3WFRDYnRoY210ZHdNbk5Xa3dvVmZHZXlGbVlFVjgtTXdUazRWRGVCQmp2NU5BNnJzN0pOa3ZVS0NIUHF6U3IxamQzd1JqTzVsVk9FOXZ4cXk0SFZlOWREV2ltdjZZVlpaaGowSWo?oc=5",
+   "date": "2026-12-24T03:41:00.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "HM Amit Shah to visit Gwalior today, lay foundation stone of telecom manufacturing zone",
+   "source": "The Hans India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVjBnN1VUWWlBdTV6bFVNZTNDZ28xOGFyZzdpWVNOOHdzR05aeDQ5bTZzRlNLOGlzVDY4dVJzU3ZmeW42NktFWFZESFl1U2RqTVQzWEtpVk1UN0VGUFJFU01TYmxPUmN5eGh1WWRKVHY1OXltbTJMLVY1cFhPMkU1Yzk1MGFEMUFjMjFvM1FnMXFsSUs3TXVyNno4TnlxVERDZktOTXNEczVYdWFRa1pla2NNR0NLeE1Na3ZHclNyOW9hRXFEZEJCekxRall3MDd6MUE40gHYAUFVX3lxTE91MUZpX1UySlZQeEpobFI2QWRRUm9xcUVyMHVaalRDWll0Z1p4WnVaNnZmRElRWjlkdjNfcGNYQVgtNEE3WlBOQnpIMVl5LWJTVmdJSG9rQU50NDZ6LUVaQ2xSWXcxOWFyWFFkamlud1pRb241MTI4dkdITWRmcmRpYTJSaFVDNDRKUVhWdTViY05xamVxbDZLUDhnQjRDZEpoMHpKM1ZHYzU4eUN3U0xCa2lxVjc1OUhObkxXSjV3bjZiNGV5Qzc2VWNVLTJJdTI0cjhBNlR5eQ?oc=5",
+   "date": "2026-12-24T03:30:07.000Z"
+  },
+  {
    "topic": "Optical fibre",
    "title": "Amit Shah to perform bhoomi poojan of Telecom Manufacturing Zone with MP CM Mohan Yadav on Dec 24 in Gwalior",
    "source": "Big News Network.com",
@@ -101,13 +115,6 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "Orange and SUEZ extend telecoms recycling partnership",
-   "source": "Recycling International",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0ZBN1Ftel95by1CUTIyRjlfV2RVcHNQbWZjall5ZXIySUFKZC10RlhTVElKaFNqWkhOenphNDZ0MmRXdEdGMm0zNWFKeWpJSS1UNjlreFNLOEhHOW1sTXJXbzgxeERvMU1nTUJCdDlheVozUFozbjd3VEdDTVpkc3lUWW1TM2FCc1dmcjZISGdJcFltVkx5al9HY1lxckR4S0NsdGFwUlI3ckN6ZGVCbzhyVWhvbUlZM3NjUUNLSl9fSm15WkQ0bXBzeVVyaHdCeHc?oc=5",
-   "date": "2026-12-23T12:20:08.000Z"
-  },
-  {
-   "topic": "Optical fibre",
    "title": "Maroc Telecom to merge its Benin subsidiary with SBIN",
    "source": "Developing Telecoms",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT0ZGQzhyaHpWOWgyTnp4TUlKRjE2bEJ0MjBnTkRVYzJtV1NVaWZVemc1Q2IwSUtNUFluT2JHeU45OG45OU1jaVB1VGV6eG9Db2MwY1dIRDY5X3BwUk9rZGRlV3hlTWludFR0MXhCT2tpdTFvM09aQy1GWkMzWUl4bUppY3NJbTJLYUgtZmlKdmk0QW5HOVJjUnFaTXlUaW5sU0ZubVZMdmFpdnl6bkk0MTNseDBWZWxNTjI0dF9ISk5SRFF0aXNleHlmSTRsaVlCMkt3U2N3?oc=5",
@@ -119,13 +126,6 @@
    "source": "Dainik Jagran MP CG",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmJfVVl6NHdFaVlqRUR0bmF0QlpZc3RveDdiWXpwbElUSms0dVEwbDh5WkE1ellYSlhtX3d4RlV4XzZqUVBRWWZiYzNKX0VPSm5hZk4xYzNqMnBKeVNWdmlEZE9xWGZoVEVGVmlyVFVCaGV6dHRWSnFaZFJ2ZFZBcmRNLWZodV9SUmQxa0RETWRNOThNU0VyOWEwOWo0dy1LNExnZzhXSWtrU3BBX0M3RUtPTDRZbjlDcUE0OG9XMDNvaERQVlVncnI2cGY?oc=5",
    "date": "2026-12-23T11:11:29.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "9,000 kilometers of optical fiber network underground in Nepal",
-   "source": "TechPana",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOeFJuNE5jNUR3NXZrRWdjR0QxX0R0LVMyT29WeUo0OFdoa05KdThXUXdXaS0zbjVMZ1Q3N0Jmc2wwU1JvdVdiTmwyR1ltSzEtOVZSNjFsUDZ4TmptXzhtRGRZajh0UjZTX3VTRFlTaGxPQjJWUkRhZzRhQVNqSXVkOFhqYlhQNzdhOHAwa3NXOFktMVpZbWcwM2UxblExTFhVSnNyQmpPYTc2Ung3ZlYtVWhSbTNQQlNHLVRuVzRudldLZExWbG5mZHRwUjBWLXFxUGdGdGhreUlvejVNT2FJZUdhQVZVY01pT0cwTHRuNzVhVWRqQlE4dFFTZHVBZURRa2ZfY29BeFdRelJFMFBFZjJwUGl6Y3J3M3hCSDAtZjdGaWFQZ25RNzZtNHBHMXlKcTZ3TVlTZ05DM1RqNTlR?oc=5",
-   "date": "2026-12-23T10:28:15.000Z"
   },
   {
    "topic": "DWDM",
