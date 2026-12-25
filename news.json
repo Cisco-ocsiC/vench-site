@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:58:54.956Z",
+ "updated": "2026-12-25T07:25:08.102Z",
  "items": [
   {
    "topic": "5G",
@@ -80,17 +80,10 @@
   },
   {
    "topic": "4G",
-   "title": "NSW launches AUD 1.5 mln satellite and mobile trial on regional trains",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RRdzBPZUN5dVY5UlEwMFE2bW4tVzUxOHlVQXkzYXVkZXRYaVM5dDMwMWdyV0ZMVzNzeXF4VzF5VGNseG80bTU3VTVPakZ2QUpPcXZROF9jTDZQMG1jblo1NjBTZkZ0SllTY1kzcDdMbFFIeHpvLThnTjlJSkw4UjltbzAzZWV2Ylk4aXdSNWdYTWU4cmZfREpkcTR0UFg3bDNEcE1QSDNYVGNlckEyVTFn?oc=5",
-   "date": "2026-12-23T05:57:36.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzFGeG9wSk1ZVUl4NnB0ZVdMWUl4eU8tOWZNSUFyZGtXZl9lTGZOVU9LN09YQnNTblp4N0trY0JDQ2l6NmJMc0dMd2hoeExNd1FNODZkZVQ3b3lkS2FyUzRrQ1BBaHI5SkJXc28xYjlYX0F2UzRUV1VTUC1UalF6OXJWVllsQ1RQNHRsTERUTWZYNUJpRTFRSlY4WUpIOVczXy1DRF8zZzF4ZEo1OVc0ZUtydThKNE1sbXJvc0dR?oc=5",
-   "date": "2026-12-24T16:02:00.000Z"
+   "title": "Nokia to launch 4G service on the moon in collaboration with NASA",
+   "source": "TechPana",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPMnJDYnctVFZlYTVxZ3B2eWVTUGxzd2xlanhfOGwyTno3NXM5MkpGS2RVVUpOZW94ZloxUDcxb3ppbThNRmN3QWd1RFFZbkUzUENMUVREUExTNzVGVVZsTllhRUx4RnlpVFZ6ZmRvUmVYVnBPYnJfWmZvVFZCT1kydmxOVnBZRU1nOFgyRmM3ZDM1Z0lnVTU1LUVOWno1SmdCQ0R0YUZpdnpIc2FRb0ZyWmJiaDlhSjRkTlJITmpjSWRvRldOdzBiR2hKcmQ0b3hUcEdmYVNaNWViWDNqYWlhTDFOeE1uclFoeWpLay1qekNQamxXaWk1VVFqNVBxY2JRSUlOTWk3TE1IYWZtTFY1YVlnR0p2OW0zakxWTk1yUTdRVllrWlNmUXNobVpza2pSUl9TUnY2UUdQcUJHLVVwaHBObktBUmFr?oc=5",
+   "date": "2026-12-23T06:11:28.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -128,6 +121,13 @@
    "date": "2026-12-24T03:30:07.000Z"
   },
   {
+   "topic": "Optical fibre",
+   "title": "Telecom network news: SK Telecom, Singtel, Telecom Italia’s Sparkle, FCC",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaWt6OFRaYlBnbTZmR245UmZXTVBZQnVrNE1ScGp2Z2RNc2ExbXh1SUtsc3JJZGFROXd1MTFIVGN3S3c5dHlrcURZVEJkN2hRcEpsZWpPdlRHRXJHeGlDQ0dhdndPSXRWZlpVb0N1d3dZMWlTYmtlVlJVb29WUWFram41eHAwV3BOcUJadDczUUxMMlBzZ1B5aDFKcm4wbXJtZHgtNEpn0gGuAUFVX3lxTE0xNTNkUFk4VUdBV3JfTElIakhrZUF6Zmh3VnhMWjNXYUlFYVdJUHQxZEFXVmJ4SExqQzdHaTRvc2FnNnhteGxQX2NkQnAwd1cwU0x0cXNpWEs5bzFaRVRSbGNjeE9hQmFEUU5JMlBIc29TR2lTdlZaNGVleElZWkRjZF93aEVGNk0tYXdMMHZ5OWlYeVJLMllJOXZGS1k1ZFBZNlJ0NFNfbnhQWTZaQQ?oc=5",
+   "date": "2026-12-24T02:53:40.000Z"
+  },
+  {
    "topic": "DWDM",
    "title": "Tejas Networks Commissions 7 Tbps Long-Haul Optical Link for PowerTel",
    "source": "Machine Maker",
@@ -143,17 +143,17 @@
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
-   "source": "India's News.Net",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQW11Zmo5U2JIbmxvOVR2cHp0RDRkMmxxZmZVQ1U0NU45WjlaRElmYS1LZ0hvQWt0S21IWng0b1N2RW5LY3FIeS1KWFhZZldOalVGZWNsTjkzVVgxYWpuUFN6U2l6cm1EeGxIRmw4b285XzRqSDVtQWNQa21DUE5MOTdTWEhXemlCdDNiNkIwNlFiLVc4elJId3k0TzRWc2Rab2VEbFBrY0ozUnA1X1d3ZGl5YlFnRzFmLXNCU01QVnd2UW5MakZkdVJiWUpYaEozZjNkZkhURUN6Zl9qWl9DZlhUQXhJR2tod1NZZW0ybjJFak5hUzdn?oc=5",
-   "date": "2026-12-21T15:40:00.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for DCI",
    "source": "tele.net",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUmsxZ0lCbm5CcHNWQWlETGttTHQxRHgtZGhwbVFyVDlEUmo5S29kQmNGZFlXcFFiUHU5anFBdW1IMVFVYjJ6YWQ3WVIwaFdZRk1kYnFqSW9TYjJCczF5RzB5ekhvN3NXaEh5cEVhTHkwMFdEZXBrTkc2M1BpOFU0YTFFZENzdXFpTjBMNUhaRXBGelRDTUVFWGJ0V29SOHIxTmxRU29jS1VVcDhOcE1VN090ZHFmWDZVenVRUmlfcWFteUpkeEhKcTVjVnFmNU9H?oc=5",
    "date": "2026-12-21T10:09:54.000Z"
+  },
+  {
+   "topic": "DWDM",
+   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORW41MEtCMGJkUG56a3MydzNDQzZPSnUzWlcxUEc5aUpnVTFSNXlubi1uMDZLbU1nS0czcHYwSEFpQUF3eUs1RVdIX0pwWHhvb0tEeHlmcVJua3ItbFg0RmlqNkdPekFxa3ZoN1E2WENYMXdBZER0VlJXeElsa2w2NjRibVY1YnRSM1dfMnFCNmtUbDBJUFdlR2FLZW9BTXFsSjdMOWl2Q191NWFwVF9vZ1d0dnpBM3d0Y2JrTXdyYktfbS1OQlNDUGNDeWhpOEE4TEFERndNbmVOakNQMDBFQTNFcWotN2l5UkxIT0JkcWJ0c0d2RFpYZGZSTS03dUtUNGV0WGE0c04zcmJxNHBhZlNSc0ctbDR0bkFHY3p4d29zWExwbEU4YnR2VdIBsAJBVV95cUxOZUJiTE1hVkJRN0FqenpWWnhGeEJMY3AwbXJ5RkpFaVhmWEY2TkdsNGljVlgtdWdldUk4U2k0b0oyNE5uWnZibVdTeWk3U3pIeGxteFpndmVyX005TWw2N1hNc1gwUTFEVGFsd09QZzJ3akJZcWExZ0V4RjdoV2FrTE13aENkZnVidlZKUXYyREFKWmhzWk90LU4xa3VXVzNtMFQ0YmdJdUNQSWtZX3ZaanIzemhuSnhEYVFRSXdBbm5uYm95ZDNGUEZKZFFpQVJXcTVHVVVnMDRJNHZtRHpsWDE4dGt5REF0X0tZLTUzNExLYms4MVloUmpvdzlRaTFmaTNTZXdCcEZ1eEtqWUNPTzdESVVEc2JqQTNnWkNiUk9vODN2RGc0Y2hWSXEyNVc2?oc=5",
+   "date": "2026-12-21T10:00:13.000Z"
   },
   {
    "topic": "DWDM",
@@ -163,24 +163,31 @@
    "date": "2026-12-21T07:05:01.000Z"
   },
   {
-   "topic": "DWDM",
-   "title": "Tejas Networks Delivers Over 7 Tbps DWDM Link to PowerTel",
-   "source": "PSU Connect",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTDFHUENLOHREekJuMUJHYkc4UUJlM2tTb29tMUhNQXRwVXYwNG9iWV9Kc3dZc21jS1BfRkxKUjdpSC1nX0RFN1NBRU5PUDFzbG9McURVT0Y0WU1vYlJqbGs1bmJDVjlKY0ZLZmVLS0g2YzlBUnZvcHVJR09BY1RnRlhmWWxJMFNkOWtGTzJ1QmJEY2tubmZSbDZ5OWdNbzFQcTJKSUdqdw?oc=5",
-   "date": "2026-12-21T07:00:00.000Z"
+   "topic": "Innovation",
+   "title": "Competition deepens in telecom market as FlexMobile debuts",
+   "source": "Daily Trust",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXN1ZFQ5bS1hVG90WWNDdXh2ZzR5eTlHNERwQU5aYm9TMDNjN3dYUEdnem1JaEpFNmFCZGZLakh6dkNGcG13NmhRQVh2amZnNW8yeDdlczNoMlRQeVhsMFAxT3Y0NjlKeW05OEhvRFRxRXFWa3dvN2xlZFl5Zk9ZQ2t6WDkydWRwbmc?oc=5",
+   "date": "2026-12-25T04:05:34.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Govt rolls out revised Rs 203 crore TDIP scheme to boost 6G, indigenous telecom innovation",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVN1Rkl4N3M4V0pXRW43ci1sUWEwX3A2ODJkLWxHWVRqeUZYWEExcC1HYWpXSkNBZVlnQm52ZjdicHVmdHdfYWk5LXVsSEJHVVFKQl9zOHYwSjJMdlFKMUlqWl9lWWgtMlF6TUpqVkZhRUcyblJaSTZYRll3M0lqajRsa1ZtcU9wOFB3WmxDTjhLa1kyX2hiSHZNemZhZ0wtQkF5LVB5WjEtR2FoRTBiRVYtcWZ5QQ?oc=5",
+   "date": "2026-12-24T19:24:01.000Z"
   },
   {
    "topic": "Innovation",
    "title": "FlexMobile Enters Nigeria’s Telecoms Market as Competition Intensifies Among MTN, Airtel, Glo and T2",
    "source": "BrandCrunch Nigeria",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeU5IMmV5V0k0T2kyYUh0ZGh4RkI2NGxVSmtXcmRWM2t1Y04xeE1IUlRDRGJkMFNidlptajhhUk1VbEI3OE1hRzFGT0ZCVlU0eXZmcm9aN0pJSUlOWWtUSkd1VW5temNQOTZYYnlDVzVFZE1uU2xaeFhjemJFNnVuZVdfLTBJUERIU1VzUVA4ME0wQXZYWHF4ekJEeVE3TGFmN2tUQW9Gb0hidHpHY0YzZ19ZVVdlMTNHOFJDeUhZaWdLRzRsNGJpU0Q5YkJqRUUzU0HSAdcBQVVfeXFMUG5XbkZwWXlYU1hjeWFiS29KVUl0YTk3ZXNmOGZFV0EyY2k1dXU0azg4cGhhQkVUb2tiLUlSbGM4RW80b01GMmEyU3JaRWtIQzhld3dhaEVmNGxoSU9kVUtyN1lnTnBHVmlZWE5NYkVUS1BuSWdGOS1kaDZjYVdzOHdUbkdzb1MtZG4zTVhsdFdnWGVRajRaTmd4SFpmWkVVdHFfSnNjTEo4bG9Qa24wak5rS0ZYMWs1WEVjSmY1Ymx3YWN4MWNuendrdkZ1Wm5SbURQWTNZSGM?oc=5",
-   "date": "2026-12-24T14:48:41.000Z"
+   "date": "2026-12-24T17:18:15.000Z"
   },
   {
    "topic": "Innovation",
    "title": "Ciena vs. Lumentum: Which Optical Networking Stock Is the Better Buy?",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT3ZVOUlkcHZTdy01NnR1R1BORlRrdHZSYl9DZ2ZiVUlXR1ZacEhId3U5bGdaVkpEcEh5M3pyZnV6QnE5VjJXVV8xZVpTY1pYODE2RXdPMVo1NW1pLWlwR1pNWl9TVlZuMWdubGYzYjFTemYyWGtScXIyUUFxRkU4dkJhUG1BUGxhVzFKSXRsUW42MGVGRmlxOV92M1NsWHQtdmFmZTNiOHpHMFVLaWpyQlJDVzdhWFo2MUNxa2FWdw?oc=5",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFFiSF8yeG9LRGd0b29iMGV3b0ZKdVhWQjdxTVNPU2lwZTVSRGExYzUzX1lNQ0hHaFdRcGZtTXQ3UzY1WnMxb2t6MXBwbGxEekdWdWF4Z3JJcVR5RDYxRFJfUlRWckp6UjRDb0xTUERNRTYtalRBejA5WTVlSlBTUGhnd0VkOGNsRlZwQ0h5amNRLVBPdUE?oc=5",
    "date": "2026-12-24T13:14:00.000Z"
   },
   {
@@ -201,8 +208,8 @@
    "topic": "Innovation",
    "title": "Côte d’Ivoire honours outgoing Moov Africa CEO for contribution to telecommunications sector",
    "source": "Tech Review Africa",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkQ3Q21KU1d2VXo4d3ROSkk1WWQtT1ZlaWJONXY1SV9QR1N5WndfUmI5TUo5Q3ZLbmNSd3pHMER1UXBSNGdKd0Y0TjNzdFMwX0lnZk56Tnh5RlJwbGRxZ2xTSTNRSGZCRGhkMjBiTjdYYks3d2tELUlKUmZ6VEVpeGNuWEU2NktYNkxfbnNaREdRVHpEVDBDWW54Rzgyc3M5QnA5cVpJdS1Bd0VFSlRLTHlkTDNkY09VMXBUQm5fel9EVUxGYlVzTw?oc=5",
-   "date": "2026-12-23T15:13:34.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHhaNWNGaWtjX2NSV203c3hORWY2TUlGem9XODc5NUZpUnY3N3RHZmkySlFibk5ZVzdxOWJxcFNQNmRLbFVET1NWN3I5VEJqd3dicm5qMjBVOXJ1OGRYNVFUcV9vV2NKMi1MajNsbi11Uk9VUWlHVlhwR1prMXpfOEk3Xzdxa2YxX2FNdVdWZ295VWlfb0JyaUdDTFJtRVMxQzZMQTlqWEZOMkk3WWF1cHRIeWxvRTNXcUFGdWJZTzdTQWswUGMwdXV3?oc=5",
+   "date": "2026-12-23T12:29:13.000Z"
   },
   {
    "topic": "Innovation",
@@ -220,24 +227,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Thai Nguyen University congratulates the Military Industry and Telecommunications Group (Viettel) on the anniversary of the founding of the Vietnam People's Army.",
+   "title": "The Posts and Telecommunications Institute of Technology receives the Government's Emulation Flag for 2026.",
    "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMUMyekkyNzJhd1I3OGtIcUlrX1dOM2h0ejVWN1l6SHdBeGpmUXJaZ2IxaW40eHBMeExtMjdzXzlMSkVOSmlqTHNlVGw5WGNMWHNVYzFucVVWQVZmZTl4TFdFZDFzeUtBMjZFMjEwdXBPMmt3UFFlTlV0VHpoNW8wcUU3WEdFUElkY2pmcW5rb0hoOUt0NUd1QWU3RlBKRTY4VFU2dVREVll0bC10SEpoNFJOOWx2NUpqSVNNZmtBdDVpdVlxOGk5ek5RUTZnWHE3S2swUnNOU2xVQkwwNmtRNUYtOHNzaDM2R2VrVEtKODE?oc=5",
-   "date": "2026-12-22T08:44:56.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "NCA to officially launch Ghana’s 5G network this festive season – Sam George",
-   "source": "CediRates",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTmVjbV9HajBuOC1ndDhneEhLZjViUnpPQjRXMXFxdkZwcFprSERHVlJvS2ZJVEM4YXh0WHYydmg0WUNIbE1uRkgyaXU4WmlNaFM1UC1rYVl3MU5pSExVTlhTRGxNVFkxTDY1cjNSS0pKVWhHSUtKWGtlODZ3RExSQWhMQW5pMk9PMmd3eWlIU1NsWHRtdUwtaFI3NmEtRUpTX1Iw?oc=5",
-   "date": "2026-12-22T01:32:40.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India Endorses Global Call to Action for 6G Leadership and Security",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
-   "date": "2026-12-21T19:07:17.000Z"
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3NxalhDeTB4YV9YdjdiRmxfRXgxQUlDX3RjRTE4R3JhNkVoNmdpMVRHMzNEa3F0dktRVzBHMWZfNHY2THJZOUExTFc0SlUzZjd4Qm04aERudGRxZ1FFVE1hUC1mbmt3b1RnNjk5Q05PYmdwaHRDT1VUR1BzQW9PUWxmaHp5UGdzWFlKZ0d2eTJJWFl1MldnaHplVFpjbmlIcjc3RkM1aUlvOXph?oc=5",
+   "date": "2026-12-22T10:44:13.000Z"
   }
  ]
 }
