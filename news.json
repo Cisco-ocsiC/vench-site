@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:59:16.775Z",
+ "updated": "2026-12-26T00:56:18.604Z",
  "items": [
   {
    "topic": "5G",
@@ -45,13 +45,6 @@
   },
   {
    "topic": "4G",
-   "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlAyRFphVjBoU0VISzhsQldtNXhYVEtaZTF2Sml1NDNhTnh1czdGb1pJNVhialI3elRUX0VRTWlReF9EZm8tS0JaTUpBdFZ4X2hJWGVIdDJmTl9qZzZlUzZnc2xndTVZRlZpYm5zMVg5UTZJQXBFbVFmR2ZiVVBlX21Ia1pPZUpjMUZ4d184SVNOSEFwZDdzUVRwTDkxaXYzckVMSWZyVlVxZXZLOXB0ZnM3NHZiRENmUm5OdS1sZW1tOTRlSmVxOVBBS0JjVERyaU0zUFN30gHeAUFVX3lxTFBBWVl4amNselF0dVNxWk1sSnZJTVp0MHgtUV9Qd0xIb3Y2TUwtWGxCbHBCR0ZLTlpzcTlqZ1VNLWl1WEZ4OGdhdFF0Q1VoMTY0U0hHZHRRT1U0NUN1SGhkQ1JiYUZzVjZMeG9NeVJVcFZyNWlIalU5SE9iWVBGdFAtUVJRa1daQjlEZXk3UXFsYlB1YmtWSnY3cV9RMjlPcC1jSDR4bXA1ZjN0VGd4SEo1bjE5ZC04NVg5NVg5eEZwVVpoMWppYmc1TlBydFRwdl9IOGpya2JWdkZuZFpRQQ?oc=5",
-   "date": "2026-12-25T06:40:10.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "Telecom Network News: Zain, Syria Mobile Licence, MTN, Etisalat, Cisco, Maroc Telecom",
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGVUa1NMZUVINEgtTFRqVjFraXQ2LWVlYUpmWk1XQmhSOWFYaUZHQTkxQmhJV0FkQmxXbHIxeG02bFlNU0R1T1VqN1M5NHlyQm9FWXFtYTB0RHk5cm9Qd3FEbjJQb2EwMEdBMFFvZHpmTDJVNFRtQTJmUWJBQ2ViNXdZTmJIQU4xc25JZlNWd2pRamdWSnE4UWhxajFYWlBHYzBkRlA2VGN6V1FNbTJLbERzVm95UdIBvgFBVV95cUxQS3VuZkJXbWxOdGRPTlkzNWp6R3EyZVl1TlotbmI1VnZ5WG5GeHRBT2RhM2dKTDVFTzZTNEt6Wkg5Z2pkazZjNTdOMFJ5NjgzUnhFRk1jaERxU0VDamZoelFFblRYdE0zSmQyOHU0eGxGS0F4aDA2UVF6TWwzZktCc2FYck9rNmhfYWowdXc5b2dPd3RLdV9CZktNcXp0NDFPOFFTQmJScDUtYTkwNzBxSVRRRWFiSGZ5dTRQOWhn?oc=5",
@@ -84,6 +77,13 @@
    "source": "Tom's Hardware",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVERvTmxzREVIanZIbFJpTXU3VHpsZ1FZSmZ0U0ZuYWp3dUxVVXFJQWxWd0IyX2pIN3ZjQjVhcUk4M2hZc05FTHB0bTMyWTllMlZHV2lBVzJzay1vcjdydVVrVUppSXB3NFJCWFFFS19PUXFndWVPSjhDSHhoQW11QnROcWp1aE43ZmJadVpZTUxoUWo2MUViZUU3MkFfNnBRMDA0VFI2ajRoWk9TcEJRdjlPUUc1cjhEbVFzd0ZDSE4yd3E5b190RGFKbEZ3eWZiNVk5UjVDNDZDNXVkNDRPS3FFU1owaEwxdW5SUzFhMVRvb28?oc=5",
    "date": "2026-12-24T11:30:00.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Eir reports 19% increase in mobile data traffic over 12 months",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi1oVFdaazNSWDhGa280cUxRNXlYZ1ZTaEUyeG5jOFNLdGJiNVBCeU51cW9tTmRLeDJQM1RKdlplU1hUZG95T0QxTkRlczRXSzhxc25BUUJkdXRZcUFnc3hqMHVVbVQ5QUJrc3pfenhUR19PcDE0OXVVenBMM0hyaHpyaXMydjdXYWdEeERIUDF5TzV4UTl1SHdWTWZIcHYwRk1ybGZLWQ?oc=5",
+   "date": "2026-12-24T11:18:22.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -171,6 +171,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "FlexMobile Launches in Nigeria, Unveils Digital Ecosystem Combining Telecoms, Banking, E-Commerce",
+   "source": "Nigeria Communications Week",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT0J1N2h2cGVNUDVLcWpIMEQ1bmdkQ1FsOXljbC1KbW8zYVFIcnNZTnVZbVFHZjdSSVJqV3ROVFVWSm9ZRUh2RHVyNXFiUEZlaThZV2tuYm56WmZOeHNaME9pbzhZOGRXX0x5Zi1pV1VRSmhoYktYWm1PbEdmOWYteDdHa3g5aUdjTXVrckc0N1pLZk90TVlSRWdPVmYzUS1WZWVzVmU1Wi10SnNTMFVmM2Y5VWQwa19QdmJucmlydzVxWGxsR3RqdXVjWk5CR3pzYURYVWQ3Y0NyNENyVndraXNCRi0?oc=5",
+   "date": "2026-12-25T23:26:07.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Competition deepens in telecom market as FlexMobile debuts",
    "source": "Daily Trust",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXN1ZFQ5bS1hVG90WWNDdXh2ZzR5eTlHNERwQU5aYm9TMDNjN3dYUEdnem1JaEpFNmFCZGZLakh6dkNGcG13NmhRQVh2amZnNW8yeDdlczNoMlRQeVhsMFAxT3Y0NjlKeW05OEhvRFRxRXFWa3dvN2xlZFl5Zk9ZQ2t6WDkydWRwbmc?oc=5",
@@ -231,13 +238,6 @@
    "source": "News of Bahrain",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMWRmdG1IY2pyNmxsWUpnR0ltRmM2SFVQejFuQmpvUWNSU1oteFB6SjQxTjh3WWZVcXE0YXc1WmVqOEFvaE5XMFVFb08zV2JOR3BkVkNLQjhLR09EaDFNeWg0S2oyUmtFTDhCcFp3UjFWamhOaU5aZFpiLTNFdEQ4Y21yUUNZc1FWZ2RDUi03aXZVdEdDa2hiYTJHQW85SGVOOWNodG1ObmZLVTYzQ1I4YWNJVkJMelpBTUJCYTd0alJCX0VNU1JPR29RSWc4V1ZEWWJpV0ZNSDdHLW00Snpv?oc=5",
    "date": "2026-12-23T09:41:48.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "SK Telecom and Singtel Extend Strategic Partnership to Advance 6G, AI and Autonomous Network Technologies",
-   "source": "CXO Digitalpulse",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUtIUUQxeXlzQUZpYlV3SENzV0cwTjNSbzZLVmljSDU5QzhOY1lBVUdxX053ZTJvQVJOS3pEMlB4SzBCeXQzdnp2dnpiVXFiZGN1WnRWMUYtVWdGdXJQTzJpZXV5R3BmcXJmUkl4UEFjRzBFem1aZzJxQzJJdlZuTUh2SjcwRXhSa0NMVXJyQlByX3l2SmJLYWpBUmlkS001WjdESmJTWUtXbXlEbEtScnE1QzBVSXFoVU45WG0xUXpGOUFiN21ON09XQVM4SE9SQTV3?oc=5",
-   "date": "2026-12-23T06:15:58.000Z"
   }
  ]
 }
