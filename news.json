@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:56:18.604Z",
+ "updated": "2026-12-26T06:53:35.555Z",
  "items": [
   {
    "topic": "5G",
@@ -45,6 +45,13 @@
   },
   {
    "topic": "4G",
+   "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
+   "source": "TelecomLead",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlAyRFphVjBoU0VISzhsQldtNXhYVEtaZTF2Sml1NDNhTnh1czdGb1pJNVhialI3elRUX0VRTWlReF9EZm8tS0JaTUpBdFZ4X2hJWGVIdDJmTl9qZzZlUzZnc2xndTVZRlZpYm5zMVg5UTZJQXBFbVFmR2ZiVVBlX21Ia1pPZUpjMUZ4d184SVNOSEFwZDdzUVRwTDkxaXYzckVMSWZyVlVxZXZLOXB0ZnM3NHZiRENmUm5OdS1sZW1tOTRlSmVxOVBBS0JjVERyaU0zUFN30gHeAUFVX3lxTFBBWVl4amNselF0dVNxWk1sSnZJTVp0MHgtUV9Qd0xIb3Y2TUwtWGxCbHBCR0ZLTlpzcTlqZ1VNLWl1WEZ4OGdhdFF0Q1VoMTY0U0hHZHRRT1U0NUN1SGhkQ1JiYUZzVjZMeG9NeVJVcFZyNWlIalU5SE9iWVBGdFAtUVJRa1daQjlEZXk3UXFsYlB1YmtWSnY3cV9RMjlPcC1jSDR4bXA1ZjN0VGd4SEo1bjE5ZC04NVg5NVg5eEZwVVpoMWppYmc1TlBydFRwdl9IOGpya2JWdkZuZFpRQQ?oc=5",
+   "date": "2026-12-25T06:40:10.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Telecom Network News: Zain, Syria Mobile Licence, MTN, Etisalat, Cisco, Maroc Telecom",
    "source": "TelecomLead",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGVUa1NMZUVINEgtTFRqVjFraXQ2LWVlYUpmWk1XQmhSOWFYaUZHQTkxQmhJV0FkQmxXbHIxeG02bFlNU0R1T1VqN1M5NHlyQm9FWXFtYTB0RHk5cm9Qd3FEbjJQb2EwMEdBMFFvZHpmTDJVNFRtQTJmUWJBQ2ViNXdZTmJIQU4xc25JZlNWd2pRamdWSnE4UWhxajFYWlBHYzBkRlA2VGN6V1FNbTJLbERzVm95UdIBvgFBVV95cUxQS3VuZkJXbWxOdGRPTlkzNWp6R3EyZVl1TlotbmI1VnZ5WG5GeHRBT2RhM2dKTDVFTzZTNEt6Wkg5Z2pkazZjNTdOMFJ5NjgzUnhFRk1jaERxU0VDamZoelFFblRYdE0zSmQyOHU0eGxGS0F4aDA2UVF6TWwzZktCc2FYck9rNmhfYWowdXc5b2dPd3RLdV9CZktNcXp0NDFPOFFTQmJScDUtYTkwNzBxSVRRRWFiSGZ5dTRQOWhn?oc=5",
@@ -79,11 +86,18 @@
    "date": "2026-12-24T11:30:00.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Eir reports 19% increase in mobile data traffic over 12 months",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi1oVFdaazNSWDhGa280cUxRNXlYZ1ZTaEUyeG5jOFNLdGJiNVBCeU51cW9tTmRLeDJQM1RKdlplU1hUZG95T0QxTkRlczRXSzhxc25BUUJkdXRZcUFnc3hqMHVVbVQ5QUJrc3pfenhUR19PcDE0OXVVenBMM0hyaHpyaXMydjdXYWdEeERIUDF5TzV4UTl1SHdWTWZIcHYwRk1ybGZLWQ?oc=5",
-   "date": "2026-12-24T11:18:22.000Z"
+   "topic": "Optical fibre",
+   "title": "Gwalior to Emerge as Telecom Manufacturing Hub with ₹5,000 Crore Investment, 20,000 Jobs",
+   "source": "Bold News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUNEdFZOaklTUTNURWpTakQ4OVRvQkhlTm93UEVBeVdKZHZGZlU3S09ZSlc4dFFjMWhvRUVYMi1XcWRHbnpRaDlVV2FVbklJOG9rdDdxNEVyMkZ4a01GblREZXNrM3phM3dRcThJbW1TazhJTGFCZmJoNlI2cldJVk0xRFNYdUxhQ2l1aDE5R3JKajExaVRMeVNsakV6WkFBdXpDcWx4eGtsck5qUlBwY25DWlRTSVJkR3hCZGdR?oc=5",
+   "date": "2026-12-25T06:34:24.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Amit Shah Lays Foundation Stone For Telecom Zone In Gwalior",
+   "source": "Sarkaritel.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHhlc2RseVRqLWlSV0xzMTk1clpRamJmU2NMZGszaXJHa2tQTFVqYktVT2pkNGRreC1ZUVRYM0dVaTVRTXVIX3BJX3llMEZmX2x0Z2k2Nml4RTA3MXpqZjQtbHVQWVpfRHRCdzZpV2JwbExvQkp0TUZpMUxSTU9DY0NXVGM2Zw?oc=5",
+   "date": "2026-12-25T04:39:53.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -112,20 +126,6 @@
    "source": "IT Voice Media",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RMMVdGcG9aUkNUckNhMmNkRWwwdXpfaldTRldaQXN0YTc2N1lZX2E4Q0ZESklsY3pIR05yTkxFRFFNd19jVndXcDlaTVduVkRMSkxVYUhpeXNwREtZeEx5NmxzemxZeVo2LWtuRWtGR1hvcVVvc21QdnRyeUhyUDNfLURXVWt6RjVDUlh5VmlWdmhid2JlOE5sdVY0Zw?oc=5",
    "date": "2026-12-24T08:29:06.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "HM Amit Shah to lay foundation stone of telecom manufacturing zone in Gwalior today",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2VDZzc3eFhvc19mYWxnX1FlZWpiQ01UYmNocVluRmx5bkpfQ2paRVUyUk1RcE53RHZvcW51RHRiTnVGbTJDM2UzQUNEY0pNZ2d1SHp0ZE16VExlX3o3VHZ2TE9WLUZlQl84SDY3YnJsVGhmUFpleUpRU1F5X0Y0OG1YYU5ZY0JvUjhpM3BwNTZLNGZYWjNwZjRWOXRRbXBYR3BHMENtWmFsXzhuMWc?oc=5",
-   "date": "2026-12-24T03:47:36.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "HM Amit Shah to visit Gwalior today, lay foundation stone of telecom manufacturing zone",
-   "source": "The Hans India",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVjBnN1VUWWlBdTV6bFVNZTNDZ28xOGFyZzdpWVNOOHdzR05aeDQ5bTZzRlNLOGlzVDY4dVJzU3ZmeW42NktFWFZESFl1U2RqTVQzWEtpVk1UN0VGUFJFU01TYmxPUmN5eGh1WWRKVHY1OXltbTJMLVY1cFhPMkU1Yzk1MGFEMUFjMjFvM1FnMXFsSUs3TXVyNno4TnlxVERDZktOTXNEczVYdWFRa1pla2NNR0NLeE1Na3ZHclNyOW9hRXFEZEJCekxRall3MDd6MUE40gHYAUFVX3lxTE91MUZpX1UySlZQeEpobFI2QWRRUm9xcUVyMHVaalRDWll0Z1p4WnVaNnZmRElRWjlkdjNfcGNYQVgtNEE3WlBOQnpIMVl5LWJTVmdJSG9rQU50NDZ6LUVaQ2xSWXcxOWFyWFFkamlud1pRb241MTI4dkdITWRmcmRpYTJSaFVDNDRKUVhWdTViY05xamVxbDZLUDhnQjRDZEpoMHpKM1ZHYzU4eUN3U0xCa2lxVjc1OUhObkxXSjV3bjZiNGV5Qzc2VWNVLTJJdTI0cjhBNlR5eQ?oc=5",
-   "date": "2026-12-24T03:30:07.000Z"
   },
   {
    "topic": "DWDM",
@@ -229,8 +229,8 @@
    "topic": "Innovation",
    "title": "Côte d’Ivoire honours outgoing Moov Africa CEO for contribution to telecommunications sector",
    "source": "Tech Review Africa",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSHhaNWNGaWtjX2NSV203c3hORWY2TUlGem9XODc5NUZpUnY3N3RHZmkySlFibk5ZVzdxOWJxcFNQNmRLbFVET1NWN3I5VEJqd3dicm5qMjBVOXJ1OGRYNVFUcV9vV2NKMi1MajNsbi11Uk9VUWlHVlhwR1prMXpfOEk3Xzdxa2YxX2FNdVdWZ295VWlfb0JyaUdDTFJtRVMxQzZMQTlqWEZOMkk3WWF1cHRIeWxvRTNXcUFGdWJZTzdTQWswUGMwdXV3?oc=5",
-   "date": "2026-12-23T12:29:13.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkQ3Q21KU1d2VXo4d3ROSkk1WWQtT1ZlaWJONXY1SV9QR1N5WndfUmI5TUo5Q3ZLbmNSd3pHMER1UXBSNGdKd0Y0TjNzdFMwX0lnZk56Tnh5RlJwbGRxZ2xTSTNRSGZCRGhkMjBiTjdYYks3d2tELUlKUmZ6VEVpeGNuWEU2NktYNkxfbnNaREdRVHpEVDBDWW54Rzgyc3M5QnA5cVpJdS1Bd0VFSlRLTHlkTDNkY09VMXBUQm5fel9EVUxGYlVzTw?oc=5",
+   "date": "2026-12-23T15:14:19.000Z"
   },
   {
    "topic": "Innovation",
