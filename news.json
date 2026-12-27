@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:37:43.679Z",
+ "updated": "2026-12-27T16:43:36.147Z",
  "items": [
   {
    "topic": "5G",
@@ -45,6 +45,13 @@
   },
   {
    "topic": "4G",
+   "title": "SpaceX receives patent for laser technology to reduce 4G network congestion.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEVmREJpM0pyaGpXcEcxTlhXd3F5UTdTSk5wbDlycEY5U1kxYjd1QWVKdnFxZTdwaGQ5ZHFMVXduWVF3cGpVbVlGYVVzQWkzOHNIbEw1VXBPRnVwZGZObFVmUGg3eUJ6eDkyU0R1YVdhX3N1TXh1alNwS184SllJVzMyQlhONS1LY1dGYjZ3?oc=5",
+   "date": "2026-12-27T11:16:14.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "Best Phones for Rural Areas in India: 5 Smartphones with Wide Network Band Support",
    "source": "Timesbull",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOU5ITEJ0Q1VSTVhPZWxXaTRGOEVwR3luN21SOU9yUElZTnp1N29QcUxtQ1hlRVJ3X0FfajcyWHdmNmxiSU10WXgzR1lOWkN4a1ktZGtWbDB2a0N4YVY2cEJFX05RWm5oVlNLZUlqYnREcEthS01VeTc5aTkwbWw0QnNVR1J2RF8teVdRTEIxR2JDQTl1aC1QOWxUekU5QVZfZGlnT3hyS1RfekJv?oc=5",
@@ -79,18 +86,25 @@
    "date": "2026-12-24T12:14:27.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Best mobile network in Bhubaneswar: Jio leads 5G speed, Airtel tops coverage, Vodafone Idea excels in voice quality",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHdaN2hMX1h6YzdDTGluR2dYVWhVejRkRWZEQ0JWM3pjSUxNVGZLWjhHMWVvSmJLRkU3b3c5QV8zSl9NNFB4UXRGNEFjMW55MjZPa2oyVXZpNHZEcGg2NnkwcGFhWTdYRXFZMFhrWmNBLXVUU210c3hKNkNtdnhqbGQ1dTZBSDBmeDlrT3RLNG1zd09ONmhmUHZFSUpZTknSAacBQVVfeXFMT0ZEVVlaMDc2SnFQZm5lNmtHbW0wSWRfQVhOSzVUSUt3eDY3ajJ1NzdORDNyRW00UXFiX01fTURmMXlqdS1yNklnOGZVYzdsUlJpRUtXNXBfUmpEZ1h5bVJLamhrMTFia3NySzNxMU5uZkk4NGNna2NTNHlWODVOeVNIbnhfN1p4akhlc3V3UEk0QUpnX01tWXZFZGFYVE9Od3dBWlg0Sm8?oc=5",
-   "date": "2026-12-24T12:06:58.000Z"
+   "topic": "Optical fibre",
+   "title": "Nepal Telecom Launches Optical Fiber Backbone in Mangalsen-Rakam Karnali Section",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOclJRQU9jd05WZHc4SXFJYUtBVDN3OG1wbVdiRXpkOHFMN1hYWmQ2MS0tOE9EUW4zbkRzbkRCeHMxOEpRRGp6M1NGbnBYd21ITEZJdDUyekY4QW92QnBMMGdoaTYtaTcwTDAxeThxYl9DZXpMd1FaM2RiUFNKVjZMeFdmVS16d3RSb0xRSk82dzF2RGdNUW1fOXQxQjlaUjdTS2hDSjB4VTZDVmFPNmpuTXZPTUYtaUtBTkZHa0lYcEg?oc=5",
+   "date": "2026-12-27T14:38:31.000Z"
   },
   {
    "topic": "Optical fibre",
-   "title": "Government prioritises telecom infrastructure expansion in Karnali and Sudurpashchim: Minister Timilsina",
-   "source": "radionepalonline.com",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CeTBkYnE3c1NoMmt4UVhQOXFaOEhnWWpVNE1RUUVhcnpPZ0dMWWY4SjRtV3NnZjN0amZUMnJESkJSUGhPLXFrYTdlX1BOWVpFYTJDb0lDaXRDWFZfSEVuWnk3a3o?oc=5",
-   "date": "2026-12-27T02:15:29.000Z"
+   "title": "Nepal Telecom's optical fiber network comes into operation to expand quality telecommunication services in Karnali and Sudurpashchim.",
+   "source": "TechPana",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iNWNFMTdITWo5cVhRT2hRZ2FTaVptdjh3S0dFUDk1emx2dGRYQ0VuaEp3enlYQ21VdjhOZmhRS2N4ZnZhVW04elZ3dDhoOC1iNms2d0NZbnhqZHFIR2VMX1pGS2VYbm5xM2x3MU8wYjlKT20xYktFMnU5WQ?oc=5",
+   "date": "2026-12-27T11:55:13.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Bauchi: FG’s 90,000-km Fibre Optic Network Targets 170 Telecom Towers",
+   "source": "THISDAYLIVE",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzF0Yjc1NmxRRWU4WlJyZEMyMG1RblQya0p1ZkhVeTNueFpIREFuUW1hSk5oUFptUjJiN256bmNqOTZyZ093Z1R4N05PSG9DR3d3QzEtTTFEenN0bW8weGtxSFBOb0JSeHRBTmYtaDc0TnZVek5CSEVYb2w0emMxS0Z5UnRpUTB3VHVpY054cDJ6TVltYzVoVGM2ZElwRFo2b05NMF95MWF2QQ?oc=5",
+   "date": "2026-12-27T11:51:13.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -112,20 +126,6 @@
    "source": "Khabarhub",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6N0JMQWVPdUJvNDZFN2hlXzVNdFpWOTFycVVZdUNoeHJrUEo1ZXlwaHIyVlVQYjNIZlpRZFo4ek5FVnpCc2J3eFUxOVJHQThfNV93SWFDLWo?oc=5",
    "date": "2026-12-27T00:43:56.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Minister Dr Timilsina inaugurates Rakam-Mangalsen optical fibre project",
-   "source": "The Rising Nepal",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNmkwLW9fUjJiTG51SkQyYy1XZzJEWFExV1BEeDJQRzB4TnkyRjJ4WVNHQ1dKejNQMmYyalhzWDRsX3RCdEh3dTY4c2pCV3JJbTlYZHdB?oc=5",
-   "date": "2026-12-26T13:28:25.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Gwalior to Emerge as Telecom Manufacturing Hub with ₹5,000 Crore Investment, 20,000 Jobs",
-   "source": "Bold News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUNEdFZOaklTUTNURWpTakQ4OVRvQkhlTm93UEVBeVdKZHZGZlU3S09ZSlc4dFFjMWhvRUVYMi1XcWRHbnpRaDlVV2FVbklJOG9rdDdxNEVyMkZ4a01GblREZXNrM3phM3dRcThJbW1TazhJTGFCZmJoNlI2cldJVk0xRFNYdUxhQ2l1aDE5R3JKajExaVRMeVNsakV6WkFBdXpDcWx4eGtsck5qUlBwY25DWlRTSVJkR3hCZGdR?oc=5",
-   "date": "2026-12-25T06:34:24.000Z"
   },
   {
    "topic": "DWDM",
@@ -168,6 +168,13 @@
    "source": "Vietnam Economic Times",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TR2J4NUREMDdjM1RJTmhTckJYdVAxMFJTeHVOdlYxWXZtclB0N1F0LTlFZWlfTExtY3otTHFtSThfVG9qOWJSRk9kMHRNRG5wUWFpX3B0N05RUmFVbXBwWnpubEY5VzVrakRsdmJIOXoweGxQYTdXcmpn?oc=5",
    "date": "2026-12-27T07:00:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Etisalat UAE and Ericsson extend MoU to prepare for 6G network evolution",
+   "source": "SatellitePro ME",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
+   "date": "2026-12-26T13:21:27.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,13 +231,6 @@
    "source": "DD News",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVN1Rkl4N3M4V0pXRW43ci1sUWEwX3A2ODJkLWxHWVRqeUZYWEExcC1HYWpXSkNBZVlnQm52ZjdicHVmdHdfYWk5LXVsSEJHVVFKQl9zOHYwSjJMdlFKMUlqWl9lWWgtMlF6TUpqVkZhRUcyblJaSTZYRll3M0lqajRsa1ZtcU9wOFB3WmxDTjhLa1kyX2hiSHZNemZhZ0wtQkF5LVB5WjEtR2FoRTBiRVYtcWZ5QQ?oc=5",
    "date": "2026-12-24T19:24:01.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FlexMobile Enters Nigeria’s Telecoms Market as Competition Intensifies Among MTN, Airtel, Glo and T2",
-   "source": "BrandCrunch Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeU5IMmV5V0k0T2kyYUh0ZGh4RkI2NGxVSmtXcmRWM2t1Y04xeE1IUlRDRGJkMFNidlptajhhUk1VbEI3OE1hRzFGT0ZCVlU0eXZmcm9aN0pJSUlOWWtUSkd1VW5temNQOTZYYnlDVzVFZE1uU2xaeFhjemJFNnVuZVdfLTBJUERIU1VzUVA4ME0wQXZYWHF4ekJEeVE3TGFmN2tUQW9Gb0hidHpHY0YzZ19ZVVdlMTNHOFJDeUhZaWdLRzRsNGJpU0Q5YkJqRUUzU0HSAdcBQVVfeXFMUG5XbkZwWXlYU1hjeWFiS29KVUl0YTk3ZXNmOGZFV0EyY2k1dXU0azg4cGhhQkVUb2tiLUlSbGM4RW80b01GMmEyU3JaRWtIQzhld3dhaEVmNGxoSU9kVUtyN1lnTnBHVmlZWE5NYkVUS1BuSWdGOS1kaDZjYVdzOHdUbkdzb1MtZG4zTVhsdFdnWGVRajRaTmd4SFpmWkVVdHFfSnNjTEo4bG9Qa24wak5rS0ZYMWs1WEVjSmY1Ymx3YWN4MWNuendrdkZ1Wm5SbURQWTNZSGM?oc=5",
-   "date": "2026-12-24T17:18:15.000Z"
   }
  ]
 }
