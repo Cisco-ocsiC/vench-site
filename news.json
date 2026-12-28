@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:59:09.313Z",
+ "updated": "2026-12-28T19:47:24.011Z",
  "items": [
   {
    "topic": "5G",
@@ -24,13 +24,6 @@
   },
   {
    "topic": "5G",
-   "title": "‘Issues’: Telstra customers hit by outages",
-   "source": "The Australian",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM2RWaEhNb3NsZmJaLVBEWlRjQXVSS2RKaW45RFI0dG5ZN1pQNlRlaUQtS2plQlU0bjdOb19ncXdaRTZHdmpUcWJnbWJjQXBoSzlQeHFMcVBESEdZQ1lXY1VIOUdGa3hiYVF0c2xGQ0w5Slc0RnBMcmFneTVKUUNYNDRGaWh0QmVQSG1MYjFaWTJaV2JVTWpuNWxUejdyZUJBS0tYUnh0WUNoWmctYjRUVmJsMEVBTExEY09JSXlGUzE3RjlmVVYxQlJjNmRKN01NbFdCTUtNR1BtOUdOTnVvVGlMMl9QVTVsTmljZXBRbVVZZw?oc=5",
-   "date": "2026-12-26T14:09:52.000Z"
-  },
-  {
-   "topic": "5G",
    "title": "Telstra Restores Mobile Data Services in NSW and ACT",
    "source": "Oz Arab Media",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VMEZSUEZmMHQyMW14aTNXX01QcVV0TzdsT3padWJqX3pHNElzd2FzVTF0T2EwcmVpOHlOVk1wSmNKYUxGNTFqamZ2OHBTOWR4RFcyZ29Wd053VHQ3Q1cyMnYzYm4xeDVodUdEdmR3NWZQLTNHZE1iQTgwRFZ6MkE?oc=5",
@@ -44,6 +37,48 @@
    "date": "2026-12-26T11:17:01.000Z"
   },
   {
+   "topic": "5G",
+   "title": "Telstra 5G services restored",
+   "source": "News24",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbEl1aldtTTZfdjBGWDY4azBfYVVnam9oYWkzaWxDQXZCZnBwU29qSXpYMXhmbHgyVk9IR25sdkN4MmlKRGR5TjdzQThuSDdJbjNXcnEwQjFMWGpnNnZSR0NfdDZReU9pQ3ZZYXIxcUF4c0ZIVlRlMzEybUtfcklzQUNpclhXZWVyQTFOU3RMYldqLWxUV2QtWjZMOXllNTQxYVlWNEIyeGFKaVhu0gGyAUFVX3lxTE5hWV9LWkVseHEzUTQtZ1FxMzM2N2FBTmdvbzVaN21zeGcwUnlmaG15Y2dzT2FwajlabUd1UjJMX0R4Q3F5VFduNGktV3RMWThrUV9QWHdsRHZILTROOVJ4c3N2b0RtRTdQb3ZTbVg1RWo2Rlh0d052WENKY0hkc2YwNUxoemZZSnYzN3otekRXQ3NBN0VsRVhhY0hjU1dPd21mTlQ0NXBlQy0tN2gwVmc2N3c?oc=5",
+   "date": "2026-12-26T09:57:55.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Mexico lines up spectrum auction as mobile market reshuffles",
+   "source": "BNamericas",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWpsbmNfUFlTXzFNYWdEOE9OZjdRdWhjaDVlQWtlMVloOWFjN21YbldxS1JXZmNuYjVnZDlDc1d0WU9mb09wSXlIeVBxcnNCajFrZlphdEZINnlWcW5KUFhXcEZ4cWsyOGVjWnh5V0U4NVZRU19DVlc1YUpDNUNwOGxxYzkxZ1NXZFlfY2h0djR4QkhZS1JHSW5yRQ?oc=5",
+   "date": "2026-12-28T15:39:58.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Ethio telecom extends 4G LTE-advance connectivity to 18 more Ethiopian towns",
+   "source": "Tech Review Africa",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVC1nOWVNQTh2MUY5R3d3UWo4VlFYc2MxUExiY1F0Rzd4Rms1VDRLZTVoYkVYQkN4cjhmZVVvOWZPdTRmb3hOQnJQOVczN3hzbmlydFRqcjZYWk1DUEM1YlpBTWxxc3FnU0hZd0M0YzhtbDBNeWRGdmdCSTJTbWVHUi0tN2kyRVlLT0tGS2VnV3NEZlNfNkQ5Y2VQcTNMSmEwTzZJSG14M0U4Y1BuOXBBaGp1Ym9FUQ?oc=5",
+   "date": "2026-12-28T11:26:35.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "T2 tests Yadro 5G base station for compatibility with existing LTE network",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0J6TWpDY2ZaYUMwU1c2MEVWS0xwV29uSWszTG9hVEVnRUlfeDlGUzhGNktIcEQzd2hFcjg4QlpCMXNmT2g4dk43R1ZJZ3BuaWhuOGlISE52NE1CNktHNkJZa0MxXzhvdFJLazlHYm9YUU02NDdEeGRZMjVJWVhhRU5HTUo2LU9hcDFvZXR6eWFOUWtDY0twUFBOQ1d4dDRSc3h0NEZ2dUhkcElGU2lmRDNPVGlSM3JM?oc=5",
+   "date": "2026-12-28T10:18:54.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Netherlands mobile antenna sites rise to 15,746 in November",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVzBDalRTbzlETGZBYVNXTmtJbG5LMW5xM1EwM3l0SnNzenFTV2JFeGRhUm92MkRqMWNlbG1wQ1Fld2M3aGVRaGNfMkFiVTBWaTE2LXNDYVJnQlZ4enc3X2hGY05WQzhSN1YyMWh4MUVzNE1KcTBUa053VlRxdXk4THNPM0lmZE5DczAxUEhIZmlBblJBcTZyMzA4SUp4ajQzU09N?oc=5",
+   "date": "2026-12-28T10:13:21.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "LG & T-Mobile test smart telematics on 5G SA network",
+   "source": "TelcoNews Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2dVTjZiR3lFM2lvUGtRcERRNElzNGxXbzVmSkR3bUhFblZGcEtJcm9ReUFMWHVyWnJfdUVHR0VtMkRYV0ozYlFHc0dENHR4dnhFWW05RXRHSnhOc1hGYTkwOHlvWTZ4dkNCMUVHRVdiM2hzdk9rMEZHQmlXeTRYMTYwQ0J5N3VD?oc=5",
+   "date": "2026-12-28T09:15:00.000Z"
+  },
+  {
    "topic": "4G",
    "title": "What Is 5G UC? T-Mobile’s Faster 5G, but Not a Promise",
    "source": "Digital Boom",
@@ -51,39 +86,18 @@
    "date": "2026-12-28T08:04:11.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Ethio Telecom expands LTE-Advanced service to 18 more towns",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGxWWW1ZXzVNY2lMWXhuUkU3aG5JQTZISU9NTEpYMHdKeGhtSEtkYW8zMHoyRl85a2I0Z3liZHhlYi1kUVpXQlhnOWZyMjZiSmIzYV9MY0x1M3JVTktCcERySWk2UEg3OUg1ajJBLTBtVFlFZm5FMzU5ZF9jN2NLZ3VxeHF4Y2JnTXlKUXJDRmVOQnRPYnBXUmtTNTB2QXVCWXVLeQ?oc=5",
-   "date": "2026-12-28T07:51:13.000Z"
+   "topic": "Optical fibre",
+   "title": "Zong launches Pakistan’s first 5G FWA device to expand high-speed internet access",
+   "source": "Profit by Pakistan Today",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1Q0M3pNTzVuUUZNVGdwUzhWVC1vTFFKekg3Ynd6czFSY0ducWxFbURjUGU0dkhscG5fcVp3bmxrOXJ1MDJOQ2JwdXBROXhoaXpIVVJXYnlud216eWtpMjMzWkhCSlBXYkxHbjNHVlBwRi1MbDZyM1FlX3AyVTNwUzNHb1BsaE1abTBYTnV3TmpPQUdFRmtROFRmMllibk5UZDBUcFBKQjI1TjZ2ZkZLX2xXYUFVc095TzJkN2h4aXhDbzBtRWc?oc=5",
+   "date": "2026-12-28T18:40:42.000Z"
   },
   {
-   "topic": "4G",
-   "title": "OPPO A7 Pro 5G launching soon in Nepal: 8,000mAh Battery & 50MP Selfie Camera",
-   "source": "NepaliTelecom",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwQUNFYVZXSDJwR2lmcFN1NzItd2NhNVlZWWhlSVQwZGFDWTc5QmtSQ3Z0QnBEbExhNTZDNXlRVUhhZERGaWxQV3g1b1JpRUFjZDZNSzJKYUlCcGtxRjVDTWtUZnpMZTlLLWVj?oc=5",
-   "date": "2026-12-28T03:28:41.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "SpaceX receives patent for laser technology to reduce 4G network congestion.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEVmREJpM0pyaGpXcEcxTlhXd3F5UTdTSk5wbDlycEY5U1kxYjd1QWVKdnFxZTdwaGQ5ZHFMVXduWVF3cGpVbVlGYVVzQWkzOHNIbEw1VXBPRnVwZGZObFVmUGg3eUJ6eDkyU0R1YVdhX3N1TXh1alNwS184SllJVzMyQlhONS1LY1dGYjZ3?oc=5",
-   "date": "2026-12-27T11:16:14.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "How to Confirm 5G Support on Your Mobile Phone",
-   "source": "TechJuice",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zLUYzTHQxXzNXWnhhY3h0NmRNMkRTNXVPUGFxbWtubTdIcmt6bXRZdWwtUTByVVhjVndtbHpFZ1Y0VDh2bGIyT2dPblFqZkM5WEtJYTRiWGVESXVBMC1QRzQ0bHk0RU5xREVnM2M0eUZBa3BwdWFBU0w1NkY?oc=5",
-   "date": "2026-12-25T11:56:18.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONlAyRFphVjBoU0VISzhsQldtNXhYVEtaZTF2Sml1NDNhTnh1czdGb1pJNVhialI3elRUX0VRTWlReF9EZm8tS0JaTUpBdFZ4X2hJWGVIdDJmTl9qZzZlUzZnc2xndTVZRlZpYm5zMVg5UTZJQXBFbVFmR2ZiVVBlX21Ia1pPZUpjMUZ4d184SVNOSEFwZDdzUVRwTDkxaXYzckVMSWZyVlVxZXZLOXB0ZnM3NHZiRENmUm5OdS1sZW1tOTRlSmVxOVBBS0JjVERyaU0zUFN30gHeAUFVX3lxTFBBWVl4amNselF0dVNxWk1sSnZJTVp0MHgtUV9Qd0xIb3Y2TUwtWGxCbHBCR0ZLTlpzcTlqZ1VNLWl1WEZ4OGdhdFF0Q1VoMTY0U0hHZHRRT1U0NUN1SGhkQ1JiYUZzVjZMeG9NeVJVcFZyNWlIalU5SE9iWVBGdFAtUVJRa1daQjlEZXk3UXFsYlB1YmtWSnY3cV9RMjlPcC1jSDR4bXA1ZjN0VGd4SEo1bjE5ZC04NVg5NVg5eEZwVVpoMWppYmc1TlBydFRwdl9IOGpya2JWdkZuZFpRQQ?oc=5",
-   "date": "2026-12-25T06:40:10.000Z"
+   "topic": "Optical fibre",
+   "title": "Bauchi: FG’s 90,000-km Fibre Optic Network Targets 170 Telecom Towers",
+   "source": "THISDAYLIVE",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzF0Yjc1NmxRRWU4WlJyZEMyMG1RblQya0p1ZkhVeTNueFpIREFuUW1hSk5oUFptUjJiN256bmNqOTZyZ093Z1R4N05PSG9DR3d3QzEtTTFEenN0bW8weGtxSFBOb0JSeHRBTmYtaDc0TnZVek5CSEVYb2w0emMxS0Z5UnRpUTB3VHVpY054cDJ6TVltYzVoVGM2ZElwRFo2b05NMF95MWF2QQ?oc=5",
+   "date": "2026-12-28T10:53:01.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -108,24 +122,10 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "Bauchi: FG’s 90,000-km Fibre Optic Network Targets 170 Telecom Towers",
-   "source": "THISDAYLIVE",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdzF0Yjc1NmxRRWU4WlJyZEMyMG1RblQya0p1ZkhVeTNueFpIREFuUW1hSk5oUFptUjJiN256bmNqOTZyZ093Z1R4N05PSG9DR3d3QzEtTTFEenN0bW8weGtxSFBOb0JSeHRBTmYtaDc0TnZVek5CSEVYb2w0emMxS0Z5UnRpUTB3VHVpY054cDJ6TVltYzVoVGM2ZElwRFo2b05NMF95MWF2QQ?oc=5",
-   "date": "2026-12-27T11:51:13.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Govt committed to strengthening Telecommunications Infrastructure: Minister Timilsina",
-   "source": "Nepalnews.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV29SV3MzbXBWN3VUVHBMTi1NLTFHVWdiNjJ2OUNMUDFDR3dnYWU4ODZzNjJkclF0RmJoOUVwbVB1NGJ4WUVfRmlad0tOY0xGRnRBaTlnS2J0eHJFQ09FdVA3b0RzeEF1SWxDUXBvakxiOXhrWWtMR091Q1k0TDNQcU5fOXBFdC03MXNWMzN1cVluUHk2SlFGbTBkUFljZFVEUVIwQ3pLWFQ2TTVCMEpUMmI5M0JLRU9FcEhDVUhWLUV6QQ?oc=5",
-   "date": "2026-12-27T02:09:50.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Government committed to strengthening Telecom infrastructure: Minister Timilsina",
-   "source": "myRepublica",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNelhLd2IyUmk2UkRiX2ZIT05Uc3RFMFFzcGdiOGFqUHQ2VkNKRlhYeXdfVVpvanJoOXdQZU9wWTNEVGZOQVpBTWtqc1B6UTVQaFJDWEgyZUZIVDY4OHJWZmxSeFBCTW9MVjlfSDdxb1FnTmlsQ3cxdkotUWg3ZnFtUXFmdDI0NHJBQzNIOUpieVJHdzVoSUthM2MyWVRUa09vVnhCbzQ0LS0tRG5ucUNWRm9maGdTb002UkUwRjluanBLT3FvN1JVV0lB?oc=5",
-   "date": "2026-12-27T01:40:00.000Z"
+   "title": "Government prioritises telecom infrastructure expansion in Karnali and Sudurpashchim: Minister Timilsina",
+   "source": "radionepalonline.com",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CeTBkYnE3c1NoMmt4UVhQOXFaOEhnWWpVNE1RUUVhcnpPZ0dMWWY4SjRtV3NnZjN0amZUMnJESkJSUGhPLXFrYTdlX1BOWVpFYTJDb0lDaXRDWFZfSEVuWnk3a3o?oc=5",
+   "date": "2026-12-27T02:15:29.000Z"
   },
   {
    "topic": "DWDM",
@@ -163,6 +163,34 @@
    "date": "2026-12-21T07:05:01.000Z"
   },
   {
+   "topic": "DWDM",
+   "title": "Tejas Networks TEJASNET: Multi-Terabit DWDM Link for PowerTel DCI",
+   "source": "Kalkine India",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVdDeThwc01YSEM2cDVTV3N3RWRGSW0tMVVqSlhpMGZwNnpVOE5qTkFtWVpBYUh2blNScFJ3SHl6dDVOTHJpRGh6QWRxU3VGMG42WHJSUElXMjZqTkZhczlaU212WUozZWNPb3pZX3ZCQVU3OU9rOEFBaW9VMkJudWlvdlVsR1VGUDltSGlQOHl1T21uZUZmMVZVdDUyWUQtOTdVaVlNckpHQXI3Q1FNN1lPbnFabnVzcDhObkczbVJQZw?oc=5",
+   "date": "2026-12-21T07:05:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-12-28T10:52:34.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "UAE opens 6G spectrum tool to boost future mobile links",
+   "source": "Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjNQZUpiNVEyZllBLWFTYnF0dDNTY0ZDUzgtX1VLWndEZ2dRQl80Ri1oSUR3djd6cDBSU3NZS0cyN1RVa0RCUk55T2JLazVURjRqWGhxM0M2Yjh4UmJkM3VxVWpFemNIM1RHQWVXbG5yaThJZ0tDdkpWeUl2VWFFTk56dnc2RHctYmJHWVhFaGVvRnM4Ny15eUZVRGVNZ9IBrgFBVV95cUxNUWhiX1pVV2RiOGt4Z3F4VlVQd0gzZmk5SUxfajkwYTZZSUcxaGQ5UGhicDZwVWlic3doTVFROENMOVJsa1lNX2JjanJleWVLY0w3dThVTUdFVHZxY184QUh3LW9MZExGRFYzX3oydHE0ZmJGOVhXRjItOVZITGxXd243bTB3RkJ5cWtCSVRqb0lYUzdlWTdHQVA1Q2RUSmJpNDdrS042Q3FPWVJNMGc?oc=5",
+   "date": "2026-12-28T09:14:30.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Prysmian to acquire TKH Group’s optical fibre business for $240 million",
+   "source": "The Mighty 790 KFGO",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDVCcjhkMmItczFodGo3RjBJRHMyV0xOcDRyTTZkbkJMZU1rWHNtLWJQUkxTa0VwY09zckVTOXdNeUJyaU9sak1PUi1yOExiYm1ReFB1Y3dWOGxSZ19lY2NLREdjRHRVSDhCZmRDT0lnM25OcFpGTVl3T2pPX2dlUUNURFk3dTVsNW1HZnhZT2RoRExlVmtWR05zdjdiX1E?oc=5",
+   "date": "2026-12-28T09:01:05.000Z"
+  },
+  {
    "topic": "Innovation",
    "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum",
    "source": "ET Telecom",
@@ -192,13 +220,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "FlexMobile Launches in Nigeria: New Telecom Operator Unveiled in Lagos",
-   "source": "MSME Africa",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56X2txMlRuU2wtM0hmRTU2bzlGUWs3VF9tQjZrWno0TnBhR2diZEVHSDZ6dEt4X1VaR0UyWXhjS3dlUGRjbUNFREQ4MzNOQ1lnbE0yQ0dnLXRnSjhqbWd3SFZHcXg2Z2s?oc=5",
-   "date": "2026-12-26T10:40:18.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "China's MIIT Sets 2027 Agenda: Capacity Controls for Solar and Lithium Batteries, Faster Push on 6G and AI Computing Clusters",
    "source": "BigGo Finance",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pdm5zT2NKZjZLTXQzX0ZKb3JQN0dLRW5BdTIwVDg4b3QtVFdWWldDeHVaYjJIYjZtTDZGX1k1WHo0eUtBTUVOZ1VfZWg4clhEYkFZbUx1WDdRM1dId1FUcjRSOHdQVGhwY0ZWdTlkMFlpdEp2bkE?oc=5",
@@ -217,20 +238,6 @@
    "source": "عرب هاردوير",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GRFFfMG90bWZfZ0FuY0tnRlBwRy1ZTWJ4SFhyUVNjUlprQ01TZFhPMEZBOW05U0ZpQkhvT282cUxXX3dLVXRWd2RacGU2S2JueVlQNUtncTRlaVQ5NDhSdXgya1E4Vkt4YnVVQnVJcTNkUQ?oc=5",
    "date": "2026-12-25T20:06:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FlexMobile Unveils in Lagos, Promises new Experience in Telecoms Market",
-   "source": "THISDAYLIVE",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGx2Ykc3MlJjWWZxeGhrUjlqVkJWczRyVnFIbGV3WUdqM0F0U3FZRUh4anFmMkthQ1JaMnYxWHlNTGo2dDRKRjVXRjk4cEhsbTVKRE1rREc1cWpQV0RTQ0NmRk9CQ1J1c3FTYlZUc1J3TjRjN09qcFlKNlZMQ3dlenBSc0RZRHhZM0VpVmlBNUtqSnExSHItU1Ixd2JRbERGTE01M1lhSjdTQmFLc0tr?oc=5",
-   "date": "2026-12-25T17:44:08.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Competition deepens in telecom market as FlexMobile debuts",
-   "source": "Daily Trust",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXN1ZFQ5bS1hVG90WWNDdXh2ZzR5eTlHNERwQU5aYm9TMDNjN3dYUEdnem1JaEpFNmFCZGZLakh6dkNGcG13NmhRQVh2amZnNW8yeDdlczNoMlRQeVhsMFAxT3Y0NjlKeW05OEhvRFRxRXFWa3dvN2xlZFl5Zk9ZQ2t6WDkydWRwbmc?oc=5",
-   "date": "2026-12-25T05:55:43.000Z"
   }
  ]
 }
