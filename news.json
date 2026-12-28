@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:47:44.457Z",
+ "updated": "2026-12-28T08:59:09.313Z",
  "items": [
   {
    "topic": "5G",
@@ -24,6 +24,13 @@
   },
   {
    "topic": "5G",
+   "title": "‘Issues’: Telstra customers hit by outages",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM2RWaEhNb3NsZmJaLVBEWlRjQXVSS2RKaW45RFI0dG5ZN1pQNlRlaUQtS2plQlU0bjdOb19ncXdaRTZHdmpUcWJnbWJjQXBoSzlQeHFMcVBESEdZQ1lXY1VIOUdGa3hiYVF0c2xGQ0w5Slc0RnBMcmFneTVKUUNYNDRGaWh0QmVQSG1MYjFaWTJaV2JVTWpuNWxUejdyZUJBS0tYUnh0WUNoWmctYjRUVmJsMEVBTExEY09JSXlGUzE3RjlmVVYxQlJjNmRKN01NbFdCTUtNR1BtOUdOTnVvVGlMMl9QVTVsTmljZXBRbVVZZw?oc=5",
+   "date": "2026-12-26T14:09:52.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "Telstra Restores Mobile Data Services in NSW and ACT",
    "source": "Oz Arab Media",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VMEZSUEZmMHQyMW14aTNXX01QcVV0TzdsT3padWJqX3pHNElzd2FzVTF0T2EwcmVpOHlOVk1wSmNKYUxGNTFqamZ2OHBTOWR4RFcyZ29Wd053VHQ3Q1cyMnYzYm4xeDVodUdEdmR3NWZQLTNHZE1iQTgwRFZ6MkE?oc=5",
@@ -37,11 +44,25 @@
    "date": "2026-12-26T11:17:01.000Z"
   },
   {
-   "topic": "5G",
-   "title": "‘Issues’: Telstra customers hit by outages",
-   "source": "News.com.au",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZDRZeXVnNUcydmlUU2NyY1RUZ05UVnkzYS1Vc0pSTkJ1TVNhNC1WekxmajBnbU1pUnhCdE1JWnRJQThXbXV2cXhZbVNCMTIwb1NfRFptR0hsWXROQ2xVRmp2R2N0eFNTZU1oanBGU3Z1bmNkUlA3am9GWUZQQ1lmMTRZM0lmWkFzdkJCam9wMU43UFFjbWx2ZkRmanZ1WUFZSkNxejNsRzlzSGc0RW1tVWxMc2NoSXFzcUx1YmtPTkRBZ2F1MVY5alRTSXhfdkM1MkRqY0VvY1QxZlY5LWtwSDhVU1Y2Z9IB6wFBVV95cUxPaHdYRUtLLVZkcTRzX1hWT3k3T2E4VXBpNnlpX1loOXlGM2JpelpkZF9zUEdaSzdCdGt0RUd2QnM5Zldycm5FdVQ0YmNzVF9FaDZ4blphY2hYcDhvUWF1Y0lvRmFWcERTTFVkUkJySmhoRVhnblpqYmVhRXg1SUVJWE1OLU4yUl9iZ3N1c19XdTBXYm9KMnVWWUlvS3VnTndPR0gxRUFnVVJ0TEVSZGNFaUwtbUZMWDhRdjNvQUJYM3RjeHdIenZ1R1pPSU5MYnRNVlR4SzFQdUNTeVJxZDZ3cmN6c2JyVUh1NXRN?oc=5",
-   "date": "2026-12-26T10:00:33.000Z"
+   "topic": "4G",
+   "title": "What Is 5G UC? T-Mobile’s Faster 5G, but Not a Promise",
+   "source": "Digital Boom",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxMEFuVzlEUnFLTTZ0MXBTTFZsVFMxMnJiYXByd2drRm1tSDdEY25YVDlYSUhWMFVrSThQMGdCVVhqZFJmVDZEaGZSRHV6c1dqY05JQV8xZjRCUQ?oc=5",
+   "date": "2026-12-28T08:04:11.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "Ethio Telecom expands LTE-Advanced service to 18 more towns",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGxWWW1ZXzVNY2lMWXhuUkU3aG5JQTZISU9NTEpYMHdKeGhtSEtkYW8zMHoyRl85a2I0Z3liZHhlYi1kUVpXQlhnOWZyMjZiSmIzYV9MY0x1M3JVTktCcERySWk2UEg3OUg1ajJBLTBtVFlFZm5FMzU5ZF9jN2NLZ3VxeHF4Y2JnTXlKUXJDRmVOQnRPYnBXUmtTNTB2QXVCWXVLeQ?oc=5",
+   "date": "2026-12-28T07:51:13.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "OPPO A7 Pro 5G launching soon in Nepal: 8,000mAh Battery & 50MP Selfie Camera",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwQUNFYVZXSDJwR2lmcFN1NzItd2NhNVlZWWhlSVQwZGFDWTc5QmtSQ3Z0QnBEbExhNTZDNXlRVUhhZERGaWxQV3g1b1JpRUFjZDZNSzJKYUlCcGtxRjVDTWtUZnpMZTlLLWVj?oc=5",
+   "date": "2026-12-28T03:28:41.000Z"
   },
   {
    "topic": "4G",
@@ -65,25 +86,11 @@
    "date": "2026-12-25T06:40:10.000Z"
   },
   {
-   "topic": "4G",
-   "title": "Telecom Network News: Zain, Syria Mobile Licence, MTN, Etisalat, Cisco, Maroc Telecom",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGVUa1NMZUVINEgtTFRqVjFraXQ2LWVlYUpmWk1XQmhSOWFYaUZHQTkxQmhJV0FkQmxXbHIxeG02bFlNU0R1T1VqN1M5NHlyQm9FWXFtYTB0RHk5cm9Qd3FEbjJQb2EwMEdBMFFvZHpmTDJVNFRtQTJmUWJBQ2ViNXdZTmJIQU4xc25JZlNWd2pRamdWSnE4UWhxajFYWlBHYzBkRlA2VGN6V1FNbTJLbERzVm95UdIBvgFBVV95cUxQS3VuZkJXbWxOdGRPTlkzNWp6R3EyZVl1TlotbmI1VnZ5WG5GeHRBT2RhM2dKTDVFTzZTNEt6Wkg5Z2pkazZjNTdOMFJ5NjgzUnhFRk1jaERxU0VDamZoelFFblRYdE0zSmQyOHU0eGxGS0F4aDA2UVF6TWwzZktCc2FYck9rNmhfYWowdXc5b2dPd3RLdV9CZktNcXp0NDFPOFFTQmJScDUtYTkwNzBxSVRRRWFiSGZ5dTRQOWhn?oc=5",
-   "date": "2026-12-25T06:35:36.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Best mobile network in Tirupati and Tirumala: Jio leads 5G speed, Vodafone Idea tops call quality, BSNL struggles",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDJWRmZDakFUQ2hTeDZCcjZzS2gyVXJrdG91eldPZU5aLWNuRlEtWkhWd0Z6enY3ZEdseHM1aXlSaVRrQ0tIWld3VzVqdHhjQ2NNM2FhSlJXVEVJSFQ1aFpWZFhWV0xQTW5pY0dJV1dxQTFPRnpHLUs5eFpnTEJRX2c2SlRtRjdtazlfTjY3bFA5Z1dqTUZ4ejJjdERPTDVX0gGoAUFVX3lxTE4tNmQ2dDB3X0x4SnZ1RzlodFY2NjVxMG0tWHdRc3QzQkZTdXVHdElEX3R6SFhITnVWdFU3YjlyV0JDemJOdDNISEpMV1JRLVNtWWM4NHF2aFVobzRXcEc2dTI5TlAzYlo0ZXI5R2tRSjQxV0hzQmFGYnRQc1BLdXhTaWV0Qmo1ZkVJOG9xbnNqQ3RHekFjVUd0cTA5VHFvbXR4a2E3TXNqTw?oc=5",
-   "date": "2026-12-24T12:14:27.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "Best mobile network in Bhubaneswar: Jio leads 5G speed, Airtel tops coverage, Vodafone Idea excels in voice quality",
-   "source": "TelecomLead",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdHdaN2hMX1h6YzdDTGluR2dYVWhVejRkRWZEQ0JWM3pjSUxNVGZLWjhHMWVvSmJLRkU3b3c5QV8zSl9NNFB4UXRGNEFjMW55MjZPa2oyVXZpNHZEcGg2NnkwcGFhWTdYRXFZMFhrWmNBLXVUU210c3hKNkNtdnhqbGQ1dTZBSDBmeDlrT3RLNG1zd09ONmhmUHZFSUpZTknSAacBQVVfeXFMT0ZEVVlaMDc2SnFQZm5lNmtHbW0wSWRfQVhOSzVUSUt3eDY3ajJ1NzdORDNyRW00UXFiX01fTURmMXlqdS1yNklnOGZVYzdsUlJpRUtXNXBfUmpEZ1h5bVJLamhrMTFia3NySzNxMU5uZkk4NGNna2NTNHlWODVOeVNIbnhfN1p4akhlc3V3UEk0QUpnX01tWXZFZGFYVE9Od3dBWlg0Sm8?oc=5",
-   "date": "2026-12-24T12:06:58.000Z"
+   "topic": "Optical fibre",
+   "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum",
+   "source": "ET Telecom",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXE1SkdpN1RVbGFOelFfc3F2YUptczBXZFRoblBhNUdudTlrRUJIUzBQR08zamd3b1BVN2VpRmc5Ykw2M1duRFE3eGlMb0RNem96by1tSGc3MUN0NmJLXzZtbVltY1pQc0hFOWdPalJjRkE4WnlQMUlhQmFnSndiWXJxY2lxd2pGR3Fyb1JPQUd6dXZyd3l4VW1xMEw4dG1aajhTejNVbTRUNUJUUElaZE42dzB0Wkt2Y0V6UUlLRFpyWGdVRFRpdFhxREFhZFlLci11MEVXR2t0V2N5cmF3eWt6S1MxTUNFSFF0Z2lnVdIB-wFBVV95cUxQSG1jVk55LW0zUG93ai0wMm01T2RocEJoOFgyQm10V3Z5SFUtcnlNbFN4eXQ1dUhuVG5JenM1WEdZWHdvYWlnbzVQMTVUQnBOcmkyeG9tZmc4cVNfS2pmYWl4RFl1RTB2Q0ZmMEdLdjJYOUUtSFdoUTVqVlNoVnFRaDFQUUN6RTVvS1F3ZGYtSHFUSUhWNTRvcXVaaGNrUjJmNFBkVktjX2NNRWdnUnNLZjhCZEk0eWsyd3N1QnV4R0pOemV1QWx2bTh6N293cTliM3lrU0xmZDUyYm1HT3ZQemZxOUlyal9helh1bWl0LUhaWU1DYXZjUVpXVQ?oc=5",
+   "date": "2026-12-28T07:44:00.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -119,13 +126,6 @@
    "source": "myRepublica",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNelhLd2IyUmk2UkRiX2ZIT05Uc3RFMFFzcGdiOGFqUHQ2VkNKRlhYeXdfVVpvanJoOXdQZU9wWTNEVGZOQVpBTWtqc1B6UTVQaFJDWEgyZUZIVDY4OHJWZmxSeFBCTW9MVjlfSDdxb1FnTmlsQ3cxdkotUWg3ZnFtUXFmdDI0NHJBQzNIOUpieVJHdzVoSUthM2MyWVRUa09vVnhCbzQ0LS0tRG5ucUNWRm9maGdTb002UkUwRjluanBLT3FvN1JVV0lB?oc=5",
    "date": "2026-12-27T01:40:00.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
-   "source": "Khabarhub",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6N0JMQWVPdUJvNDZFN2hlXzVNdFpWOTFycVVZdUNoeHJrUEo1ZXlwaHIyVlVQYjNIZlpRZFo4ek5FVnpCc2J3eFUxOVJHQThfNV93SWFDLWo?oc=5",
-   "date": "2026-12-27T00:43:56.000Z"
   },
   {
    "topic": "DWDM",
@@ -164,8 +164,15 @@
   },
   {
    "topic": "Innovation",
+   "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum",
+   "source": "ET Telecom",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUXE1SkdpN1RVbGFOelFfc3F2YUptczBXZFRoblBhNUdudTlrRUJIUzBQR08zamd3b1BVN2VpRmc5Ykw2M1duRFE3eGlMb0RNem96by1tSGc3MUN0NmJLXzZtbVltY1pQc0hFOWdPalJjRkE4WnlQMUlhQmFnSndiWXJxY2lxd2pGR3Fyb1JPQUd6dXZyd3l4VW1xMEw4dG1aajhTejNVbTRUNUJUUElaZE42dzB0Wkt2Y0V6UUlLRFpyWGdVRFRpdFhxREFhZFlLci11MEVXR2t0V2N5cmF3eWt6S1MxTUNFSFF0Z2lnVdIB-wFBVV95cUxQSG1jVk55LW0zUG93ai0wMm01T2RocEJoOFgyQm10V3Z5SFUtcnlNbFN4eXQ1dUhuVG5JenM1WEdZWHdvYWlnbzVQMTVUQnBOcmkyeG9tZmc4cVNfS2pmYWl4RFl1RTB2Q0ZmMEdLdjJYOUUtSFdoUTVqVlNoVnFRaDFQUUN6RTVvS1F3ZGYtSHFUSUhWNTRvcXVaaGNrUjJmNFBkVktjX2NNRWdnUnNLZjhCZEk0eWsyd3N1QnV4R0pOemV1QWx2bTh6N293cTliM3lrU0xmZDUyYm1HT3ZQemZxOUlyal9helh1bWl0LUhaWU1DYXZjUVpXVQ?oc=5",
+   "date": "2026-12-28T07:44:00.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-   "source": "Traverse City Record-Eagle",
+   "source": "record-eagle.com",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbUpvZG5KV2trTzJ6ai1rZWtiSy0yT2x6ME1wQUtZcUV4U0VIajgzdHZFeVhpMGhXUkUyTXdkeDF2Zy1UVW1zSTRWSGdoRHlLREpWdVJSN3ExOW5oNU4tTlUwT3ZJN0NFMnh1YzZjY2w4RzhSWG1fbHBpNmN4YUJOS1NmaXJjSmppdUZJcnVQN0syb09aWUQydHdtS1BIczNKajBjQkN2aGZFaVFIM21jS01pQmRrQUx3WHV1WVhNNUFfTEtKeTJQLW1kX1lBOGpLVGlkVUF5Mi0wc3pua0NiM29ZVHFoT0JESXFqLVhySGdXWU5NZmhLa1llMDhjQTA5S0E?oc=5",
    "date": "2026-12-27T16:45:36.000Z"
   },
@@ -224,13 +231,6 @@
    "source": "Daily Trust",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOXN1ZFQ5bS1hVG90WWNDdXh2ZzR5eTlHNERwQU5aYm9TMDNjN3dYUEdnem1JaEpFNmFCZGZLakh6dkNGcG13NmhRQVh2amZnNW8yeDdlczNoMlRQeVhsMFAxT3Y0NjlKeW05OEhvRFRxRXFWa3dvN2xlZFl5Zk9ZQ2t6WDkydWRwbmc?oc=5",
    "date": "2026-12-25T05:55:43.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India Endorses Global Call to Action for 6G Leadership and Security",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVVc1ZTlwQURSTEdmVWpTNmIyRzR5MGczaUNRQmRrdjB4QmVTdVh6MGlBX2hQc21oc0N2Y1F3cTd0XzhJd2hOLXUzcEZEUVVDUGpHbW1MQ1VIM0c1WlVQVFQ1N3VhcVItSEJfczhKOXRSV2o1U20yOVNobUF3QjRVM3FmUGRnbzhmUllnQjZleGpydjZ0UzZ3aA?oc=5",
-   "date": "2026-12-25T05:16:06.000Z"
   }
  ]
 }
