@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:59:44.731Z",
+ "updated": "2026-12-30T05:20:44.328Z",
  "items": [
   {
    "topic": "5G",
@@ -45,20 +45,6 @@
   },
   {
    "topic": "4G",
-   "title": "How Android and 5G Handle Super Bowl Traffic Surges",
-   "source": "AndroidGuys",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFFJWjNLVmZHbFl0X3BPVnRMVHNJdXByQnV4THNldVJORUozTVNJV1haS2d6TWxlNzNaajM3dkhvRHk5RkFJd0g2RGctLWltYW03STY5ZG8wRXNucDRDOWQ2c2lJdEs2Ym54QlhfbVc3MDVtczR1VW4wVzhGVXBrQ1pBSllfdmJXZW83c2FKbFJncjBSMW56VDhJQUpRY3BVSlN0QV9QSl9jOGpDQU81OG13?oc=5",
-   "date": "2026-12-29T19:33:48.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
-   "source": "TechPowerUp",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDlYTndRaXNLZE8tTmxSVFZZQ1E2YnNXaDJhU0xWTFBuRERRVk9MMTR3NnpubDYwb19BMjM3OTlZdDRBUjNSZXpJYTNQdGEwY2ZjZnRnTUt0VjZ0NlJicFF2UlQ0YTlyM2RGbUswVEJDUDJ6MV9sS1JaMi1FcjlvY3RxSEZPekdPcmw3R0lCdWhNM2tSdDlINlI2VEI3MHByY3ItZmNaWWNYU0F2LUlRSlJWeER1QdIBuwFBVV95cUxNRlI1aUkxNGs4RmhQY1M0eGFueWZPMkpDMUpDZjRYMUUtNmdXRlh0b0wycWcwLXY3aFJSZDBvOHYtUG5JdzFzM19PVUFmYUdsbTFleFBYelJHM0Q0Tlp0Y1dmMXc2anNzdHVQT2ljNUpKYzY2NWlGRkdIVENBRklOWmlmTW5Rcl9VbVdaUE84TnI2MkhxV0JvSVBsS0dseF9nX1M5ekdPUHViWmJ4cmd5eDFhZ3Zxd0VPUV9B?oc=5",
-   "date": "2026-12-29T15:12:51.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "Nepal Telecom to Relocate 1,188 Mobile Site Equipment to 64 Districts",
    "source": "NepaliTelecom",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNmp1NEpaN1M1MlZJbVd1MGR5anVSdDVHYU1rZE1uOS1PSzZOdlJicGwxMVdKVFd4YWlRbjdTcVI0OVB3RnlWSnVjdXd5WHVkMFJUR1JuZTFnaUM0YnBUVzdJUTdFQUFrZFJ0cmw4R3ZIMG9pbzljdkg1LVA1Nk1RN1lwVndySU11N1FHd0ZZdkFHYldmTEN1dkJONEgxNElYVkl1NS0zb2JYSndvS0x0Wg?oc=5",
@@ -86,6 +72,27 @@
    "date": "2026-12-29T07:11:31.000Z"
   },
   {
+   "topic": "4G",
+   "title": "Mobile Network Coverage Reaches Nepal’s Popular Himalayan Trekking Routes",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazZuVUh0VzZWZmxFOWpGanppWUFJZUJwMDdYT1RqWk5wQkZVcUVlNDFBVHdIbDlwMGw4UjFhLTBYSUtTVkQ1YS1PcHc0cnQ4SmJQVWVQVTVBSGRaVC11RkFSOHYxdVB1T0hVWEkzbHZIZ0Rhem5zZzlya1lnbHpFTkhhMDVzNTlxTHRfWEdHRXUzLXJsMHl1bzFpMUU1b3Q4alROTXQ1bFY3aW95b2RxYW5BUGNPUQ?oc=5",
+   "date": "2026-12-29T04:55:45.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSUVKcmI2QUZ3b0R6OWkxTldPeTc1SDZiTzBLUEhfaF83ZnZkTDRqdmllVzZUVmR6ejdKWGxfY0J3dHpGMzN6QmJQc3dvTzRveVRJaXNKSmxvZlNDVld3cTZ6LWdIYzZjWlBIUm83ZXlNUGU4bTY2ZGNmTzRNQXFzTlFIbDhGWmdraDhv?oc=5",
+   "date": "2026-12-29T04:52:15.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Chad and Libya start work on cross-border fibre network",
+   "source": "Developing Telecoms",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZGh2STBGZTJQRVZ6X1k5TUVQRTBMeFZCNVc2X1BCZHRhTDU0Q3FSNnctOEgyS3lRRi1XbVozR3FTSjZpdmNVMV9kTy0zX0JyOEdnbTZSU1hwN1NyX2hBRTlUVmg0MTJYbG5uQ2hjcWZ3Qk13bVpvWW5Td0hBN1JXbWZJM0RDU2dWSndodDZ2czMxU3ppUWFmM1l6cm5wM0VJRE5Ebk1SNTZsN294Ujh2ZXo1V1M2QXhHX2dRbWpBVEVseDhrajluX2JaVzdXMDE5UWlobWZB?oc=5",
+   "date": "2026-12-30T04:11:19.000Z"
+  },
+  {
    "topic": "Optical fibre",
    "title": "Bauchi: FG’s 90,000-km Fibre Optic Network Targets 170 Telecom Towers",
    "source": "THISDAYLIVE",
@@ -108,24 +115,17 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Wireless internet launched for non-fibre areas",
+   "source": "Dawn",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vcnB6c3VadUZ3RG92SmpDZHJaX2VLcXdwaFlSYVBHMW1hS0I3WnNtbzVmVFZwaUlHU0F6czcwQm9aemE0QVVHOQ?oc=5",
+   "date": "2026-12-29T01:33:26.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "Industrial status sought for telecom",
    "source": "The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PQWNZWVBmQ0p0UHJHX1E0SWEzcHJyOUxTZDdmdDFhOGVtSTRtZXRSVEx2MnRrLVNHSFNfOXdtNGZENTZBUFktUzE4QmU0bW5tWU5iWU1jdUZzMWlheXZsZWsxQ1VrWW9tdXRoUmJub2RVTm1Sa0ZZMjBZX0VFQdIBhgFBVV95cUxNTVA5TU14SjBfbnE5UXZSUV9XaDFwZTl0T01LSGFrOUlwMDlZWTZLZzlwb0NlWmVBSWNHUFlMR2FpNHloRXZ0VUZIMkJBMllmdF9LbWZUbnpkalJib1o3ZjQ0eDFZOUFlOVlGaWpuRENVZVdNWEt4a3hkVi1CNFRpVnFRYWdVUQ?oc=5",
    "date": "2026-12-28T21:21:25.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Zong launches Pakistan’s first 5G FWA device to expand high-speed internet access",
-   "source": "Profit by Pakistan Today",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1Q0M3pNTzVuUUZNVGdwUzhWVC1vTFFKekg3Ynd6czFSY0ducWxFbURjUGU0dkhscG5fcVp3bmxrOXJ1MDJOQ2JwdXBROXhoaXpIVVJXYnlud216eWtpMjMzWkhCSlBXYkxHbjNHVlBwRi1MbDZyM1FlX3AyVTNwUzNHb1BsaE1abTBYTnV3TmpPQUdFRmtROFRmMllibk5UZDBUcFBKQjI1TjZ2ZkZLX2xXYUFVc095TzJkN2h4aXhDbzBtRWc?oc=5",
-   "date": "2026-12-28T18:40:42.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "2027 India telecom outlook: COAI, Ericsson, HFCL & others highlight 5G monetisation, AI, post-quantum",
-   "source": "ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcWwtNVRKVkF2MzZlNzVwY3JxWUxSV0ZaWWtsMFpyMFFheHRmdHBuWFpTV1VRVjRMQlFLeWYxMkNHOUExZGpSRkRFRWJfV19tbzdLZWstZHM3UXoxa094UWxwM3RrakJzMWg5VUg0ZUN3U3YwTVZCak9pZ0FmcWJNaEpfNzJFUUNleEVvOElIVTZLQWYxdzdYX2ZWcjc1cVE0MTBiSUZMeXNQZl9RalJoM3FsamxxMFFrYngybzlVS3NOdEVDWDRyblR3UVlwZmNuSlBrbXNselc0eHFGbExILTRnQVNDWW9xLWdac1g0U0ZrOGVITVHSAfsBQVVfeXFMUEhtY1ZOeS1tM1Bvd2otMDJtNU9kaHBCaDhYMkJtdFd2eUhVLXJ5TWxTeHl0NXVIblRuSXpzNVhHWVh3b2FpZ281UDE1VEJwTnJpMnhvbWZnOHFTX0tqZmFpeERZdUUwdkNGZjBHS3YyWDlFLUhXaFE1alZTaFZxUWgxUFFDekU1b0tRd2RmLUhxVElIVjU0b3F1Wmhja1IyZjRQZFZLY19jTUVnZ1JzS2Y4QmRJNHlrMndzdUJ1eEdKTnpldUFsdm04ejdvd3E5YjN5a1NMZmQ1MmJtR092UHpmcTlJcmpfYXpYdW1pdC1IWllNQ2F2Y1FaV1U?oc=5",
-   "date": "2026-12-28T07:44:00.000Z"
   },
   {
    "topic": "DWDM",
@@ -163,11 +163,11 @@
    "date": "2026-12-21T08:00:00.000Z"
   },
   {
-   "topic": "DWDM",
-   "title": "Tejas Networks TEJASNET: Multi-Terabit DWDM Link for PowerTel DCI",
-   "source": "Kalkine India",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVdDeThwc01YSEM2cDVTV3N3RWRGSW0tMVVqSlhpMGZwNnpVOE5qTkFtWVpBYUh2blNScFJ3SHl6dDVOTHJpRGh6QWRxU3VGMG42WHJSUElXMjZqTkZhczlaU212WUozZWNPb3pZX3ZCQVU3OU9rOEFBaW9VMkJudWlvdlVsR1VGUDltSGlQOHl1T21uZUZmMVZVdDUyWUQtOTdVaVlNckpHQXI3Q1FNN1lPbnFabnVzcDhObkczbVJQZw?oc=5",
-   "date": "2026-12-21T07:05:00.000Z"
+   "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2026-12-29T22:09:41.000Z"
   },
   {
    "topic": "Innovation",
@@ -217,13 +217,6 @@
    "source": "SatellitePro ME",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
    "date": "2026-12-28T21:00:56.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "India joins 24 countries in global initiative on 6G technology",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
-   "date": "2026-12-28T10:52:34.000Z"
   },
   {
    "topic": "Innovation",
