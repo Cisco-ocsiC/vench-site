@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:52:07.818Z",
+ "updated": "2026-12-31T22:24:46.787Z",
  "items": [
   {
    "topic": "5G",
@@ -17,6 +17,13 @@
   },
   {
    "topic": "5G",
+   "title": "D-Link Adds Two 5G and 4G Mobile Hotspots",
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XdWZ3WUlQTk5UbkJYTVNTbXpLNHhaOVhQbEY4NklRZFFFeEVMNGs0cFF2YlBVc0xURWZXdVdPcXktRks5ZHN0YTVUUC1ZUFdDWlcwNUtVWTBCc2VMRHpSeWJKMFNvN19fQVdKNTFUNk5kN1pIRHNYTkZyd1g?oc=5",
+   "date": "2026-12-29T07:12:06.000Z"
+  },
+  {
+   "topic": "5G",
    "title": "MTN Secures Final Clearance For N754bn Mafab Spectrum Transfer",
    "source": "Independent Newspaper Nigeria",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONm5rOVhSZTZodFVKVVlSXzd6SnpUWWd5ZDRfZndsODk4T19zTUxfdTdHMHE5Sm5ZQ2R0REpvYlg4MGRzRDZjUHRpWWVRUWJDTUVpcXpNMW5FT3R3MlE1RmgwYWZGUEtsd0h2SXlGelFhUjg2ZWNOWExZYjlWZFpaVkVMNjlLUXNNNno1eXlOUQ?oc=5",
@@ -31,17 +38,10 @@
   },
   {
    "topic": "5G",
-   "title": "Telstra outage: 4G and 5G mobile data restored in Australia",
-   "source": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnZhc0JwVkpnX3JtNmN6QjB0VXlFVkctUlFEWVVwcm5mNkVZVTJjUTBlMXdWQVVpLUFqYTVnUmUtNlVWUi11bkh0a3h0aG1wb0J6VG9SWTI2OHJDb2VHMzZXVjJ3bDBpOGduMno4b0cxTk1mSWdRY0oyMmdKLWNrTE5fOWhyaWp0TGloWlcyTVczcHo1R3YtaXJQNm9aTEdPdzkteFBsUE5OVXZoTGplNnVNdU1iN0hzcGwtdQ?oc=5",
-   "date": "2026-12-26T14:26:35.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "‘We apologise’: Telstra investigating mobile data outage",
-   "source": "News24",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPYV9LY0lYQ0xHSXQ3ZmRQb0o3VnprWlFrbFhVSGhoOXpVR3pHV1g5NzB5VnlISU9QeVhSWl9JWmNsY21QdG9wYURNSERaRkxJT1NzQzhIZ2ZLOVIzWDBoWkc4NG9MbUY2U1laNTNwUHBNNmo5TzZ2Z0ZVYkVlUGJrZmpqWFkxZmR3UF9SSmRzVDd5MXNGLTNjckNORHZOaGFXVWtkSDRHejA0eEFqZ21LWUpEUmtYclVmU3JEZXozSDUwVzNXRGRYbHFoS0tMaGlNRVNuVEVvWDZIS201djE3MkhpMk5GREUyWFhTNnZPa0g1bm5jamJhYkt1TkN0LTI2dUlUVGdOLTBqQ2xSM2cyUkhPQXNBclZINC1EUFYtaDNBdVFiTWhOSU9CQdIBsAJBVV95cUxOX3hObDNVYi1pVFQzR1VXRGdOMUIxR3hkSkhHa2cwaU9ydmtSc0c0Y09HeXNrSlo3RDdycmRWbTNILS12X2VYTnVWMEsycmlUdjd3WnJ0RDAzZXdDRW1lcWVCakZXY3hvMW1UdjdvMVIwcUwyR0NIcFZ3VjFLQzVxV1g5TnEzY1JaWVNwWHc1X0lnRnBpSjNDRWNBOEd5NjREZy15dE9SS1NQbFdUZjZueGEtTElscTNjRWg2OFYyaFVkYzVkQWxPTVFZX2k4N1hQUXJzdUlGVk1NdmtnYkc1OTFXczFkSGFNdkw5eVcwY0hTVFRSNExPTzgzSDZRYm85OUgxUXEzU2lvUWcwWjMwYl92cDFlNnhNbHRfYkk5cUVBRjVuUHVkWjVGRGZFOUNL?oc=5",
-   "date": "2026-12-26T11:17:01.000Z"
+   "title": "5G Home Internet: Optus AU$59 vs TPG AU$29.99 a Month",
+   "source": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGY4NmRnUVYyMmxvcDVyQXlPNWRpeXNwVFNMSnJ2V0J0Vl93RDBxTUU3MTNlQ3QwRmtwN2Y1TjlnaHVoQi1HT2VMeV9GLUtrb0kzelF6VGZVYVFXSFBtUlFiWV83X1N3R2trY1IxZEJmemJpZi12b2lEMnZBMG0ydmZiZkhLbzdRM19DMHRR?oc=5",
+   "date": "2026-12-27T15:46:08.000Z"
   },
   {
    "topic": "4G",
@@ -66,6 +66,13 @@
   },
   {
    "topic": "4G",
+   "title": "How to Confirm 5G Support on Your Mobile Phone",
+   "source": "TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zLUYzTHQxXzNXWnhhY3h0NmRNMkRTNXVPUGFxbWtubTdIcmt6bXRZdWwtUTByVVhjVndtbHpFZ1Y0VDh2bGIyT2dPblFqZkM5WEtJYTRiWGVESXVBMC1QRzQ0bHk0RU5xREVnM2M0eUZBa3BwdWFBU0w1NkY?oc=5",
+   "date": "2026-12-30T15:32:59.000Z"
+  },
+  {
+   "topic": "4G",
    "title": "T-Mobile leads Polish mobile broadband speeds in November",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJtdWt5QmU2dmVoeFlKb1M4N093MWVKaVBzRXNpZ1R5NGtYLXhSTXRTWUJTQ2R2NVh1Y0RJWFNxelJOYmMwQml2Rlpkc0p2WVQycXZCbXlrTVU4WUU0dzlZa3loXzFGYnFRMXAwNURJbE9XTXdEVmxWLVpwcGpTdXltMnUtTHhRUDR6R01UOTY0akdNaks3M2tCQlF1M01fbWc?oc=5",
@@ -77,13 +84,6 @@
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVFfZnJFRkh4cjhFcno5ZEpubVc1ZU93cGpEZ3I3Z1pEczhPX0dtNThBSFdySm5oRGtNUHRvbW5ONWU4YWFZWUprVmp0U2wtUmpTYk9hVWVIa2czZ01rN0xiNDZrUHpXbVRzUHF5VmFzQThmQmpUbnFXOFUxcWpEUjlRV2tWUjJTQ3JVUDc1b2MwekNv?oc=5",
    "date": "2026-12-30T11:33:27.000Z"
-  },
-  {
-   "topic": "4G",
-   "title": "NCC plans new policies to expand 5G access, ease 4G congestion",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOE5LaFZfUy1ETHZEZ0ZneDh4dzIxRWdYdm1Hb0pUU2VVbEZXcFJtdWtFSHpYRE1PWWVyeUp1Q1VsTngtcTZkUGFIZmRrMkZ4WTB3bkt3eXc1MzZoNllSZFdJTDBKVG9ybFNqRjEybU5MQjNFbHVhdzRsREE2TWFCVHZwU29ENjlvcDdtSFJCSzdQdkV0UlZKcXkzbzRFVWNFTWFYZnZOVQ?oc=5",
-   "date": "2026-12-30T11:27:12.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -167,7 +167,14 @@
    "title": "Côte d’Ivoire promotes four telecommunications and digital sector officials to commander rank",
    "source": "Tech Review Africa",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNjllNVBFcnhuSmN2SnJJZnYyVmRadzJVdHRNVThKZUZxMXhwWGhwd0dEejNac1VacUtJU180dWRNRnJzVHBGcjE2M3dUUXkyb1lIYzRLNkZSaERIYzI0N0tpaGlKVUFuYXN5a25FQkhnTnM1am1MZW42T3VubWgxX0lHaHFMZXNwd1Z0Z1ZUcF9mSlFDX3hfVVNxSThWQkFOT1Yxb2ZMVmd3N0prSDVCbTR4RWM0MXpNQzdSc3VLREstTkw5N0UzVUxhYw?oc=5",
-   "date": "2026-12-31T13:33:39.000Z"
+   "date": "2026-12-31T16:54:44.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Etisalat UAE and Ericsson extend MoU to prepare for 6G network evolution",
+   "source": "SatellitePro ME",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
+   "date": "2026-12-31T14:50:34.000Z"
   },
   {
    "topic": "Innovation",
@@ -187,14 +194,14 @@
    "topic": "Innovation",
    "title": "2027 to set stage for Indian telecom sector's intelligent digital future",
    "source": "ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR01sZTM5QjhwcFhHQ0l2Y2tEMEJaMnV2dlNUb2cyTTB2OTFPLWJocVNCV0txeEhkczB4MVJfREZTRmMyU2NCN0FyOTdneHRKREtOM21qWFg0V2lSQUdIWEVMUkxQNDJueHhzVnhvdk84QUFQMFNzQTM0b2Z6NUVGcU55eU50cVhmUmRtOWd4RHd1cUdyaU1tT3BsWVc2UHhBbHhiOS1IQV9uVGlET3ZrTmJaYzV5QWdNLW5ZMTR6dG8yRG12NXJIMFRVaVVaRzds0gHQAUFVX3lxTE1HTWxlMzlCOHBwWEdDSXZja0QwQloydXZ2U1RvZzJNMHY5MU8tYmhxU0JXS3F4SGRzMHgxUl9ERlNGYzJTY0I3QXI5N2d4dEpES04zbWpYWDRXaVJBR0hYRUxSTFA0Mm54eHNWeG92TzhBQVAwU3NBMzRvZno1RUZxTnl5TnRxWGZSZG05Z3hEd3VxR3JpTW1PcGxZVzZQeEFseGI5LUhBX25UaURPdmtOYlpjNXlBZ00tblkxNHp0bzJEbXY1ckgwVFVpVVpHN2w?oc=5",
-   "date": "2026-12-31T05:13:18.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFpjenR0eEI1X0g0MDRIaE9HUDFlQkxBcHA0cldJbEdDNlptTGFBalUyZ0lBTURIb0o1bkxHYUNxWlk2RThUNm5RR0hJNVVickRTVHl6T21PTHF1dWJoTHp0aXpwN2JSbzVFczVhTW5NQzBpVjZ6dHY1UkxtMWQxTDJjc05XelpocUMwOVZNT1d4dWF0TmIwZ2xpU1R5cWViUWhFOHJqeHV1R3N2YkR3bmQ3M2c3WmdIOTRxb1MtSE12UnhuY1E3dFdnSdIB0AFBVV95cUxNR01sZTM5QjhwcFhHQ0l2Y2tEMEJaMnV2dlNUb2cyTTB2OTFPLWJocVNCV0txeEhkczB4MVJfREZTRmMyU2NCN0FyOTdneHRKREtOM21qWFg0V2lSQUdIWEVMUkxQNDJueHhzVnhvdk84QUFQMFNzQTM0b2Z6NUVGcU55eU50cVhmUmRtOWd4RHd1cUdyaU1tT3BsWVc2UHhBbHhiOS1IQV9uVGlET3ZrTmJaYzV5QWdNLW5ZMTR6dG8yRG12NXJIMFRVaVVaRzds?oc=5",
+   "date": "2026-12-31T05:17:50.000Z"
   },
   {
    "topic": "Innovation",
    "title": "Nigeria's Telecoms Sector Records 14.61% Growth, ATCON Unveils 2027 Priorities",
    "source": "Nigeria Communications Week",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUGtpZFVoTG1tLW5OZWlxMFlEaUdIaHdvLXlKR29CdEdxVUFfTjVUY3pHTk1sMjBQVzY0cjJzMlNRelVkQ0RsS2ZPQVJQZUZ0d0FYOWp3X0RIWm5PV045eWxDa3lNcXdhcnRUc1o2VVpoa250ZXYzVWlfSlNrcmUwNFdOLW9vUjRxbk1HZjc5LVdsVDBhYy0tWk5QNEVZMGxoaWxRQ0gyaktqZFYwY2huX2VrOUpHOUhqMVYySm5VcTRJcXgwUFNGOHFR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWVSWDFMMVktNGhKRloxUHdqSUhtMGtIMHY2UWVRaUNmQzI5Z2xPZm41OTh4QjhsbnNNR2pkeDdPS0pyZmJSeU1jNEpwZ25kREUtZS1VTC1hMm5VUDVXcUYtZUtaN0NBdE1XNDV4N2pJTlZXbUxvOHNGRFF5X0FFODlGVnR2Z2hRUXZqVDlvNXM0OUtQQmdiU3JYdjNqcWhVM0taZjAwQkdiQ2lHYzNBZXZXN2JtaWN2Q2oxLU5veFZSR2pV?oc=5",
    "date": "2026-12-30T23:01:57.000Z"
   },
   {
@@ -224,13 +231,6 @@
    "source": "Global Times",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HR1hobFp5X0ZKZm00c3poUUhOZENITDBnRUNac2lPTzlteDN3WjdWVm1BTzJGYXgxWUVkcEF1bkNHaU9FdnBaYUdzV3Q0MTVJRGd4N0stWkhlTUFaNFRXc3Zn?oc=5",
    "date": "2026-12-29T12:07:00.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Shenandoah Telecommunications 10% Owners Report Share Buys",
-   "source": "StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaVk4RVlJTk1lelNaelhmaV9QWlNrck50c2tXZ1k3UW9aYVNORFFDbl9sdjZKRXZMdTRDeDBnRk90TURtRmZkWkZrX3BCbTh0NE8xZ3BJUFdUZGpuM3ZoRFFESDZ4Qy1DeFFXbzVOTDRwV2JhNTFSVmpjdjJjSEhBMVB1SExTMXdKMmp0THlmb05vOVRjcjUtOHRvOWFPLTROZE1OSHZWR0x0N0JNenBfSFFHbzRDam1aMEpSMENFUVlmTFpnZzJIYQ?oc=5",
-   "date": "2026-12-29T08:16:29.000Z"
   }
  ]
 }
