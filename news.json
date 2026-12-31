@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:21:06.312Z",
+ "updated": "2026-12-31T01:25:24.496Z",
  "items": [
   {
    "topic": "5G",
@@ -10,14 +10,7 @@
   },
   {
    "topic": "5G",
-   "title": "T-Mobile Anticipates Demand Inside F1 Las Vegas 5G",
-   "source": "JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGN0SlRtSWUwbUxGTkZLR3lITlZ2MnlEM3EtNy16VWVSOG1lX29qWWkwc3Q0Y2xMenA3dDdlZGl2MjAtOWw5VTF0X3hzcndDTEZuTjFFSGFfbjlfaXVEeWdCLVZCQ3U5T01meUhOZjlaa1IxZjV6YlJfVVZWZGJ2NzE0aTU?oc=5",
-   "date": "2026-12-29T11:33:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "D-Link Adds Two 5G and 4G Mobile Hotspots",
+   "title": "D-Link Adds 5G and 4G Hotspots for Travelers",
    "source": "JournalArta",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XdWZ3WUlQTk5UbkJYTVNTbXpLNHhaOVhQbEY4NklRZFFFeEVMNGs0cFF2YlBVc0xURWZXdVdPcXktRks5ZHN0YTVUUC1ZUFdDWlcwNUtVWTBCc2VMRHpSeWJKMFNvN19fQVdKNTFUNk5kN1pIRHNYTkZyd1g?oc=5",
    "date": "2026-12-29T07:12:06.000Z"
@@ -44,46 +37,60 @@
    "date": "2026-12-26T15:01:40.000Z"
   },
   {
+   "topic": "5G",
+   "title": "Telstra outage: 4G and 5G mobile data restored in Australia",
+   "source": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnZhc0JwVkpnX3JtNmN6QjB0VXlFVkctUlFEWVVwcm5mNkVZVTJjUTBlMXdWQVVpLUFqYTVnUmUtNlVWUi11bkh0a3h0aG1wb0J6VG9SWTI2OHJDb2VHMzZXVjJ3bDBpOGduMno4b0cxTk1mSWdRY0oyMmdKLWNrTE5fOWhyaWp0TGloWlcyTVczcHo1R3YtaXJQNm9aTEdPdzkteFBsUE5OVXZoTGplNnVNdU1iN0hzcGwtdQ?oc=5",
+   "date": "2026-12-26T14:26:35.000Z"
+  },
+  {
    "topic": "4G",
-   "title": "Croatian 5G speed reaches double 4G speed in H1",
+   "title": "Nothing Phone battery drain: how to run Carl Pei's 4G test",
+   "source": "Techish Kenya",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yUUFqQ0xEZXh6a0ROQmx6UzhjR3FNMXRmbXdkUXA5STE1VGltRjVrcUhyeWNOTTExSHdJRWFBVDlaWmVNMHNOTDlvamJGUGI3SDFuS0RGSEdQcHFkX1E1M21aZFM4c2NWcktQbmxpUlg2YTA?oc=5",
+   "date": "2026-12-30T19:15:00.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "T-Mobile leads Polish mobile broadband speeds in November",
    "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVFfZnJFRkh4cjhFcno5ZEpubVc1ZU93cGpEZ3I3Z1pEczhPX0dtNThBSFdySm5oRGtNUHRvbW5ONWU4YWFZWUprVmp0U2wtUmpTYk9hVWVIa2czZ01rN0xiNDZrUHpXbVRzUHF5VmFzQThmQmpUbnFXOFUxcWpEUjlRV2tWUjJTQ3JVUDc1b2MwekNv?oc=5",
-   "date": "2026-12-30T11:33:27.000Z"
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJtdWt5QmU2dmVoeFlKb1M4N093MWVKaVBzRXNpZ1R5NGtYLXhSTXRTWUJTQ2R2NVh1Y0RJWFNxelJOYmMwQml2Rlpkc0p2WVQycXZCbXlrTVU4WUU0dzlZa3loXzFGYnFRMXAwNURJbE9XTXdEVmxWLVpwcGpTdXltMnUtTHhRUDR6R01UOTY0akdNaks3M2tCQlF1M01fbWc?oc=5",
+   "date": "2026-12-30T15:23:18.000Z"
   },
   {
    "topic": "4G",
    "title": "NCC plans new policies to expand 5G access, ease 4G congestion",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOE5LaFZfUy1ETHZEZ0ZneDh4dzIxRWdYdm1Hb0pUU2VVbEZXcFJtdWtFSHpYRE1PWWVyeUp1Q1VsTngtcTZkUGFIZmRrMkZ4WTB3bkt3eXc1MzZoNllSZFdJTDBKVG9ybFNqRjEybU5MQjNFbHVhdzRsREE2TWFCVHZwU29ENjlvcDdtSFJCSzdQdkV0UlZKcXkzbzRFVWNFTWFYZnZOVQ?oc=5",
-   "date": "2026-12-30T11:26:15.000Z"
+   "date": "2026-12-30T11:27:12.000Z"
   },
   {
    "topic": "4G",
    "title": "Kazakhstan covers over half of all villages with fibre backbone, 71% have 4G",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWNOMVJWbDh5bHFXMnlyZy1HTDk2ZHI3YW5fNHB1ZEY4b0hOeklsZVgtUVpYR0xSd3Vfd0g2OUpZMGluaUF5YnQ1UjBycHpTRk01eEo0SXNFS2prVVNWdmRHaWFocjJtMnhPbG9yeFlhM2VENFhoUklPUmhJUHg3SGV3VGFjMDQ2TU8wUEZibmE5X29RN0EwRDVpd0MyQnpJU1JCdlhBUlUyaFBkU0Q5RjFabVdXNXdj?oc=5",
-   "date": "2026-12-30T10:18:45.000Z"
+   "date": "2026-12-30T10:20:31.000Z"
   },
   {
    "topic": "4G",
    "title": "Ghana plans national AI centre and rural 4G upgrade",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUndOb1FWWWlOQ0ZxZkxPWWQwNHBGMllxVGNoc0htU0RNTktzX1lWWjQ2OC1xTU5kRHBsTHFxUmhMZE1BbDNzLUg0SzVzX2dUdk9rX0pLWFdDTmRRMXhLRHpkbkRVMzE3TVdIZWstYnhmSUZERk9UZjRtU1NwNlRaclVoX0x4bi1VYm5hdFhsU19RSFVOUS02bU9n?oc=5",
-   "date": "2026-12-30T09:47:19.000Z"
+   "date": "2026-12-30T09:47:30.000Z"
   },
   {
    "topic": "4G",
-   "title": "How Mobile Number Portability Reshapes Nigeria’s Telecoms Market",
-   "source": "Independent Newspaper Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUmVKaGJnOFFYa3U2WGVMLW5GVUtFQUc2QTBGNWZRckY5d0w2bFVOWi1XS0N3emZ4NkpTRENWVHMwN2laNjhIRmhLcG1WUWk4NTY4SXBDVk96M0ROSUNUSmxDZ3NDRWRfelFDdHFwYTRDcFBTaUZmUEJtRk4wZmRaLUpNeHNMRGdwQzhSOUg4STU?oc=5",
-   "date": "2026-12-30T06:45:40.000Z"
+   "title": "MTC enhances Namibia’s mobile network with Twoobii-OneWeb LEO satellite backhaul",
+   "source": "MyBroadband",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNVNIYWl1NU9nZ2NVTkJodENvdmNCd2dJUkVLbGRzZ2UtRHA1U0hybWpBXzJyZTVTbVJPMG1nTEUyendhUkVXMzN0S1pBZHJ1dHJRVWI1LU9rai14cjd4U3VuS0FvUjhSckJIOFEwWkhvS2x3Wml1QzhpV1NJdDVNWlB1ZU4wVHo4Yy1zMkdXNC1mOGRVSmY1dXl0bV9ZNGZ2d2htZ0gycmxPUkJHbXNEOHVPU1l5ZXRCMUFqakxfbmNPbEFwMEY4SXZ3NFFhVHlO?oc=5",
+   "date": "2026-12-30T07:37:05.000Z"
   },
   {
-   "topic": "4G",
-   "title": "D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
-   "source": "TechPowerUp",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDlYTndRaXNLZE8tTmxSVFZZQ1E2YnNXaDJhU0xWTFBuRERRVk9MMTR3NnpubDYwb19BMjM3OTlZdDRBUjNSZXpJYTNQdGEwY2ZjZnRnTUt0VjZ0NlJicFF2UlQ0YTlyM2RGbUswVEJDUDJ6MV9sS1JaMi1FcjlvY3RxSEZPekdPcmw3R0lCdWhNM2tSdDlINlI2VEI3MHByY3ItZmNaWWNYU0F2LUlRSlJWeER1QdIBuwFBVV95cUxNRlI1aUkxNGs4RmhQY1M0eGFueWZPMkpDMUpDZjRYMUUtNmdXRlh0b0wycWcwLXY3aFJSZDBvOHYtUG5JdzFzM19PVUFmYUdsbTFleFBYelJHM0Q0Tlp0Y1dmMXc2anNzdHVQT2ljNUpKYzY2NWlGRkdIVENBRklOWmlmTW5Rcl9VbVdaUE84TnI2MkhxV0JvSVBsS0dseF9nX1M5ekdPUHViWmJ4cmd5eDFhZ3Zxd0VPUV9B?oc=5",
-   "date": "2026-12-29T15:12:51.000Z"
+   "topic": "Optical fibre",
+   "title": "DoT Drives Major Reforms to Strengthen India’s Telecom Sector",
+   "source": "https://www.newsage.in/",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITlBlaGctVmtTNGhLd0pCRUxDVm1NNV9vcFY0WG5TLTg0YjI0dDZwNVI1VTJaLWZjS3lXdldJeGJBTGl6M0ZjaThTOWdpU3dJc3JfWFg3aGdQcWhqLUJsRXpNaHBRVmkwNmIxbDlLN0RPQQ?oc=5",
+   "date": "2026-12-30T16:58:10.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -119,13 +126,6 @@
    "source": "Goa Chronicle",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEMwMWRNN0VKUjF2UW82Ry1TY0NiUmQ2YUhnenNONGVHVEs0d0hQc0tXdHFZNVktZEx3Vk94SVdYdG9IaVBEckJOTWkxRk5BSl9nMG1mcDNtNmJsV3VsSHdoRzBfNmR0b3pnYkswckVNS2wwQ1VSejNjZ1JLODJNN2o5SjhkaENOeXFuSXFfZzh2Qkhja1hfMQ?oc=5",
    "date": "2026-12-29T05:27:50.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Wireless internet launched for non-fibre areas",
-   "source": "Dawn",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vcnB6c3VadUZ3RG92SmpDZHJaX2VLcXdwaFlSYVBHMW1hS0I3WnNtbzVmVFZwaUlHU0F6czcwQm9aemE0QVVHOQ?oc=5",
-   "date": "2026-12-29T01:33:26.000Z"
   },
   {
    "topic": "DWDM",
@@ -168,6 +168,20 @@
    "source": "Sahi",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjZENUlLNlQ3b3VENkhsdDQyRXZMM01aQjVqM05PTHduWjY3SjdGT1ZsMGd2TWRSdklKa09aWkJ4TTBvb0V1aWwtWHpZRnZfMGxaT3I2UnA4S19JWlRXTUVvSmNBMGxITWRBU1MyVTlKUnhsa2pIdmxXdVhpaTcyTXQ3Z21qejJDdzRBZkNMcnJlNGd3YWpxTVN4SlFsbWg5X2xBdUhnZl93cWpOa3Jn?oc=5",
    "date": "2026-12-21T08:00:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Nigeria's Telecoms Sector Records 14.61% Growth, ATCON Unveils 2027 Priorities",
+   "source": "Nigeria Communications Week",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUGtpZFVoTG1tLW5OZWlxMFlEaUdIaHdvLXlKR29CdEdxVUFfTjVUY3pHTk1sMjBQVzY0cjJzMlNRelVkQ0RsS2ZPQVJQZUZ0d0FYOWp3X0RIWm5PV045eWxDa3lNcXdhcnRUc1o2VVpoa250ZXYzVWlfSlNrcmUwNFdOLW9vUjRxbk1HZjc5LVdsVDBhYy0tWk5QNEVZMGxoaWxRQ0gyaktqZFYwY2huX2VrOUpHOUhqMVYySm5VcTRJcXgwUFNGOHFR?oc=5",
+   "date": "2026-12-30T23:01:57.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Nigeria Records 167 Telecom Fibre Cuts Daily for Nine Months – ATCON",
+   "source": "Nigeria Communications Week",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzFIWXNCcmxFTE5wX01PWU11bTc0cmVRYmR0c0RDTmRONDNSR0hXdXdzZmJvTVVWSEM5eFlYekY3UzRrTEVveFJmNXp0SldUblpfZlRFZVB4c2N1cEYyQmFLaHUxQ0M5ZWZ4SnBTT3dqanhac1JxWDhUNm1HVEZ3UW16bEtJUFE3WXpiR1hoREVvN2Y3TFpaN2V5QjI4cDZkQUp0YkhCOEJHXzcxUTBzaU13TTNjRDlseGR3aFNvZw?oc=5",
+   "date": "2026-12-30T23:01:57.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,20 +238,6 @@
    "source": "SatellitePro ME",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
    "date": "2026-12-28T21:00:56.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Prysmian to acquire TKH Group’s optical fibre business for $240 million",
-   "source": "101 WIXX",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnNfd1AwVzdCX0RaY1kyRGVKYXNScThEWFAwdHQ0ZTdEQ1BQRHpVSGR2dDkxMDBMTmdQTl9ZWEMwYkxxcGZLLUd6NFQxZmhXYnhGXzVRaFdqdXgtcTlMT1k1ZFBhNF9HUjhqYTNRR3JMWmJZNVVLazZwbF8xZkZ1Y21EcVItYVN1SjByMTJnV0NtX180eHlGS0lYWFl5UzQ?oc=5",
-   "date": "2026-12-28T15:27:40.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "UAE opens 6G spectrum tool to boost future mobile links",
-   "source": "Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjNQZUpiNVEyZllBLWFTYnF0dDNTY0ZDUzgtX1VLWndEZ2dRQl80Ri1oSUR3djd6cDBSU3NZS0cyN1RVa0RCUk55T2JLazVURjRqWGhxM0M2Yjh4UmJkM3VxVWpFemNIM1RHQWVXbG5yaThJZ0tDdkpWeUl2VWFFTk56dnc2RHctYmJHWVhFaGVvRnM4Ny15eUZVRGVNZ9IBrgFBVV95cUxNUWhiX1pVV2RiOGt4Z3F4VlVQd0gzZmk5SUxfajkwYTZZSUcxaGQ5UGhicDZwVWlic3doTVFROENMOVJsa1lNX2JjanJleWVLY0w3dThVTUdFVHZxY184QUh3LW9MZExGRFYzX3oydHE0ZmJGOVhXRjItOVZITGxXd243bTB3RkJ5cWtCSVRqb0lYUzdlWTdHQVA1Q2RUSmJpNDdrS042Q3FPWVJNMGc?oc=5",
-   "date": "2026-12-28T09:14:30.000Z"
   }
  ]
 }
