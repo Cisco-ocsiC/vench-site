@@ -1,6 +1,13 @@
 {
- "updated": "2027-01-01T11:57:23.177Z",
+ "updated": "2027-01-01T19:22:32.139Z",
  "items": [
+  {
+   "topic": "5G",
+   "title": "AI and Next-Generation Networks Reshape Colombia’s Telecommunications Sector",
+   "source": "International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04d0RveHU3SUk1QklMT3BvanNnUVNNekF6QWxGNW0yMmFIeHFNdE4xS0RwSnhmX2JSM2ZfcS01WUJIcEliVTFNQkVYMFZQTW1mN0dwQjN2ZnVOS3VVMVduN3ZLSktETzQ?oc=5",
+   "date": "2026-12-31T04:45:38.000Z"
+  },
   {
    "topic": "5G",
    "title": "AI, digital lending and 5G to shape India's technology sector in 2027 as focus shifts to business value",
@@ -37,11 +44,11 @@
    "date": "2026-12-27T15:46:08.000Z"
   },
   {
-   "topic": "5G",
-   "title": "Telstra outage: 4G and 5G mobile data restored in Australia",
-   "source": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnZhc0JwVkpnX3JtNmN6QjB0VXlFVkctUlFEWVVwcm5mNkVZVTJjUTBlMXdWQVVpLUFqYTVnUmUtNlVWUi11bkh0a3h0aG1wb0J6VG9SWTI2OHJDb2VHMzZXVjJ3bDBpOGduMno4b0cxTk1mSWdRY0oyMmdKLWNrTE5fOWhyaWp0TGloWlcyTVczcHo1R3YtaXJQNm9aTEdPdzkteFBsUE5OVXZoTGplNnVNdU1iN0hzcGwtdQ?oc=5",
-   "date": "2026-12-26T14:26:35.000Z"
+   "topic": "4G",
+   "title": "OPPO A7 Pro 5G launched in Nepal: 8,000mAh Battery & 50MP Selfie Camera",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwQUNFYVZXSDJwR2lmcFN1NzItd2NhNVlZWWhlSVQwZGFDWTc5QmtSQ3Z0QnBEbExhNTZDNXlRVUhhZERGaWxQV3g1b1JpRUFjZDZNSzJKYUlCcGtxRjVDTWtUZnpMZTlLLWVj?oc=5",
+   "date": "2027-01-01T11:19:11.000Z"
   },
   {
    "topic": "4G",
@@ -79,25 +86,18 @@
    "date": "2026-12-30T15:32:59.000Z"
   },
   {
-   "topic": "4G",
-   "title": "T-Mobile leads Polish mobile broadband speeds in November",
-   "source": "Telecompaper",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdDJtdWt5QmU2dmVoeFlKb1M4N093MWVKaVBzRXNpZ1R5NGtYLXhSTXRTWUJTQ2R2NVh1Y0RJWFNxelJOYmMwQml2Rlpkc0p2WVQycXZCbXlrTVU4WUU0dzlZa3loXzFGYnFRMXAwNURJbE9XTXdEVmxWLVpwcGpTdXltMnUtTHhRUDR6R01UOTY0akdNaks3M2tCQlF1M01fbWc?oc=5",
-   "date": "2026-12-30T15:23:18.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Nepal Telecom Steps Up Telecom Service Quality Improvement in Karnali and Sudurpashchim",
-   "source": "NepaliTelecom",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemYwRXlpQW9TcjR5R1UwZjN1OVdNY1ltcThqd0M5N1dPWnZlbFhnSWNTaU9jdk5iY2IzN3I1aTdTTjZabDF3RHpaYTBuVDVqdUthdDc5MXZ6b0hUTlFZMG8zdmdKM0F6X3dHNUxPZW91czR1dTZyQmZCcjB4YjEwVmJWY3d1SGpfNjl3eXNHaU9TUHYtRU9sS2t4TnBMOThSeXJfV0RzRkxDNmxYRmhLc0xHUVFSa1Q5cmNBUUxldGc2YklodUhsTzdn?oc=5",
-   "date": "2027-01-01T09:46:13.000Z"
-  },
-  {
    "topic": "Optical fibre",
    "title": "OPINION | The invisible bottleneck: Why India’s next telecom leap depends on smarter fibre, not just more spectrum",
    "source": "The Week",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxjZHF3eUtCd0VuODE0Uzg3YVJhZDllc2d1U1Nva2dTMEU2S01yVHMxbllpUmJmRE84MGJFbWdCU0RnWk1qMXJqcU5iaVdtR0ROY3AycHYzLW9iS1M1alJCcXVQZG94SVU5MGk5STJKb1RVLWRlWWNEeXBZcDhYbkdjWGw5eWxYWEZqcjA2X1FnNXRNR1RKdkRLdWpyZFozUnZxMGhGc19hUWczWkRXcU1sLUZycnlqb2xnekdlUm1hS1M0MkhN0gHMAUFVX3lxTE9kX1p5alQ1T3p6bjI4dFp5SG8ySTF6OEtXZjlCRUJhZEJUUW9pWWZCemVlNXdUbm9qOXo0MGNzYThSOUpFTWVOekVhdzA0M2Fiek52bWtvMVFJMEJXQUxCRFNtekhlVDlhdWd1d2F3Mkw0d1pBRzNoZjZ5MHpGSk5EWjhxUFdJQy05Q0xZWDJrdi01X09VTFBoNXRZQVlHU3RqVHAwdDNNQjNJWDFIZThIT3VMZ05CcDJ3cF9Eczh3UVVSeE5UTWJkNXlsLQ?oc=5",
    "date": "2027-01-01T05:16:18.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Telecom Operators, Software Practitioners Seek Policy Support For Infrastructure, Local Innovations",
+   "source": "LEADERSHIP Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFVUNGtJRE9Yb2ZLc1V5bzVvUWNVLW9iajlOQmNEV1U0dzY4azFLQVk4RjJZTGRMR25GeFA1STVrMXlkRFd6bUw0MGY0T0ZRN1l4NWhZY0pTVlA1Vk9uN2VDNVplcmozbFpyNWpJUUFweUpidzBEcFRJWnAxY0FPZ1lHMXJNVVJTOXRQZVZnUndndngtVUdBMGk1bWY5SFVDUFByX2FRQUpYLTBoT1hWNGVzdlhacGFZZU1IOQ?oc=5",
+   "date": "2026-12-31T17:45:52.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -143,16 +143,16 @@
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
-   "source": "PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2p3LTllREZ5WU53N1RISVluQXV0T1h4TEJWdHhBQkNsc2l0ZTJSSWtlTTRpT3lQYmhTaGkyMU11OWVtRHJfcS1LdF9qdUMwOU9Xam5DdS1jNzZCLXJUNzVPRU9xX0x2di1DOWdSdDdPcWNKTDVJajc5X2ljMTlCUDBxak55TnNsbC1ZMlBBSzVyTVdkdDk4NkVDN3hZS0NCRW1jYkh4YUNkV1BtTThOMzlYX3dLTFpXYzUwcUJEWDljZm1pejJVMjE5OHRzZTZQWGUwS0thRlJpM1JlZ0xsZTNpY1VSZ0hzNkg5NkRvUUkwaFkxY0syZHUyV2VEWHVMZjNCRlJ1azlxMzZpN1E?oc=5",
-   "date": "2026-12-21T08:52:54.000Z"
-  },
-  {
-   "topic": "DWDM",
    "title": "Tejas Networks Deploys Multi-Terabit DWDM Link For PowerTel Data Center Connectivity",
    "source": "Sahi",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjZENUlLNlQ3b3VENkhsdDQyRXZMM01aQjVqM05PTHduWjY3SjdGT1ZsMGd2TWRSdklKa09aWkJ4TTBvb0V1aWwtWHpZRnZfMGxaT3I2UnA4S19JWlRXTUVvSmNBMGxITWRBU1MyVTlKUnhsa2pIdmxXdVhpaTcyTXQ3Z21qejJDdzRBZkNMcnJlNGd3YWpxTVN4SlFsbWg5X2xBdUhnZl93cWpOa3Jn?oc=5",
+   "date": "2026-12-21T08:00:00.000Z"
+  },
+  {
+   "topic": "DWDM",
+   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORW41MEtCMGJkUG56a3MydzNDQzZPSnUzWlcxUEc5aUpnVTFSNXlubi1uMDZLbU1nS0czcHYwSEFpQUF3eUs1RVdIX0pwWHhvb0tEeHlmcVJua3ItbFg0RmlqNkdPekFxa3ZoN1E2WENYMXdBZER0VlJXeElsa2w2NjRibVY1YnRSM1dfMnFCNmtUbDBJUFdlR2FLZW9BTXFsSjdMOWl2Q191NWFwVF9vZ1d0dnpBM3d0Y2JrTXdyYktfbS1OQlNDUGNDeWhpOEE4TEFERndNbmVOakNQMDBFQTNFcWotN2l5UkxIT0JkcWJ0c0d2RFpYZGZSTS03dUtUNGV0WGE0c04zcmJxNHBhZlNSc0ctbDR0bkFHY3p4d29zWExwbEU4YnR2VdIBsAJBVV95cUxOZUJiTE1hVkJRN0FqenpWWnhGeEJMY3AwbXJ5RkpFaVhmWEY2TkdsNGljVlgtdWdldUk4U2k0b0oyNE5uWnZibVdTeWk3U3pIeGxteFpndmVyX005TWw2N1hNc1gwUTFEVGFsd09QZzJ3akJZcWExZ0V4RjdoV2FrTE13aENkZnVidlZKUXYyREFKWmhzWk90LU4xa3VXVzNtMFQ0YmdJdUNQSWtZX3ZaanIzemhuSnhEYVFRSXdBbm5uYm95ZDNGUEZKZFFpQVJXcTVHVVVnMDRJNHZtRHpsWDE4dGt5REF0X0tZLTUzNExLYms4MVloUmpvdzlRaTFmaTNTZXdCcEZ1eEtqWUNPTzdESVVEc2JqQTNnWkNiUk9vODN2RGc0Y2hWSXEyNVc2?oc=5",
    "date": "2026-12-21T08:00:00.000Z"
   },
   {
@@ -161,6 +161,13 @@
    "source": "Kalkine India",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVdDeThwc01YSEM2cDVTV3N3RWRGSW0tMVVqSlhpMGZwNnpVOE5qTkFtWVpBYUh2blNScFJ3SHl6dDVOTHJpRGh6QWRxU3VGMG42WHJSUElXMjZqTkZhczlaU212WUozZWNPb3pZX3ZCQVU3OU9rOEFBaW9VMkJudWlvdlVsR1VGUDltSGlQOHl1T21uZUZmMVZVdDUyWUQtOTdVaVlNckpHQXI3Q1FNN1lPbnFabnVzcDhObkczbVJQZw?oc=5",
    "date": "2026-12-21T07:05:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "MobiFone's profits set a historic high in 2026, ranking 2nd in the entire telecommunications industry",
+   "source": "Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNmFITjRsZnhSZkxIZ2wwQThOWDdaOXEtVDAtYm5jSUFEN0JKS3hMTEVTekkxVHRlMnNiWDVtdm4wdTJoMk5relRZMEpJaXhlbG9BLXBOWG80MHBVaHdQekN1YU1lYWtxWTM2MHlUNkhCWmtfRi1YS3REUFNJVmlOSktkRFh4OHBWdFBySlhOb3pOa1Z2SnVTMW9xUHl4MHFUWHpSNVF0WElIR3lPV0E2bE1kby1pV0MySkdrMExrRUpUbVRqaXg2Ty1ZN1gyN0VWNGpSZ2pjUWFwdw?oc=5",
+   "date": "2027-01-01T13:35:48.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,13 +231,6 @@
    "source": "Nairametrics",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEZZTE0zNnE4MVNrdkc4UzRmLXlNbHJ0aDRTWmlJX2ZiOUFZWVlQajJudWlfS1AtWXVsZmJsZ25lX2NaRS0yc1FVR3Fhdkp2bDFjUVlsWDRjYWZoZzc0eHN4Y2pxRXhpVlVzS3ozaFRKdklTOHE2OGNncGFYV00yTjZIRlV3Z00tWHBBeDAzeUtReWhmcmtsQWVBMTBtQ1k2R1ZWdGN5eld0ZmV4NG5QWGhlOXhRMnRjWUY3Uk5GWW8?oc=5",
    "date": "2026-12-31T06:19:43.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "2027 to set stage for Indian telecom sector's intelligent digital future",
-   "source": "ET Telecom",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFpjenR0eEI1X0g0MDRIaE9HUDFlQkxBcHA0cldJbEdDNlptTGFBalUyZ0lBTURIb0o1bkxHYUNxWlk2RThUNm5RR0hJNVVickRTVHl6T21PTHF1dWJoTHp0aXpwN2JSbzVFczVhTW5NQzBpVjZ6dHY1UkxtMWQxTDJjc05XelpocUMwOVZNT1d4dWF0TmIwZ2xpU1R5cWViUWhFOHJqeHV1R3N2YkR3bmQ3M2c3WmdIOTRxb1MtSE12UnhuY1E3dFdnSdIB0AFBVV95cUxNR01sZTM5QjhwcFhHQ0l2Y2tEMEJaMnV2dlNUb2cyTTB2OTFPLWJocVNCV0txeEhkczB4MVJfREZTRmMyU2NCN0FyOTdneHRKREtOM21qWFg0V2lSQUdIWEVMUkxQNDJueHhzVnhvdk84QUFQMFNzQTM0b2Z6NUVGcU55eU50cVhmUmRtOWd4RHd1cUdyaU1tT3BsWVc2UHhBbHhiOS1IQV9uVGlET3ZrTmJaYzV5QWdNLW5ZMTR6dG8yRG12NXJIMFRVaVVaRzds?oc=5",
-   "date": "2026-12-31T05:17:50.000Z"
   }
  ]
 }
