@@ -1,13 +1,6 @@
 {
- "updated": "2027-01-01T03:23:49.695Z",
+ "updated": "2027-01-01T11:57:23.177Z",
  "items": [
-  {
-   "topic": "5G",
-   "title": "MTN Nigeria Doubles Its 5G Spectrum After Regulatory Approval",
-   "source": "The Daily Scrum News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdU5hSUEtUVpBS3A1dmVueWdOMFJFLUtCN2N5MFRyZ053bjBIRW9Gb2RBaDZNeW1lSXRhNFh2akJnNDhzcTZzR2NPR2ZqV2ZfZV9oWVE2dVBwUF8wZ05qZWJNMUpHakNQR2ZKNGE5VlFzamUwUXJ4c0FnbW11N1lTUTlMU3JfakxEdGJ4VEE5YWJfb2N0cS1xX3k3WG0?oc=5",
-   "date": "2026-12-30T07:25:26.000Z"
-  },
   {
    "topic": "5G",
    "title": "AI, digital lending and 5G to shape India's technology sector in 2027 as focus shifts to business value",
@@ -42,6 +35,13 @@
    "source": "shattered.io",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGY4NmRnUVYyMmxvcDVyQXlPNWRpeXNwVFNMSnJ2V0J0Vl93RDBxTUU3MTNlQ3QwRmtwN2Y1TjlnaHVoQi1HT2VMeV9GLUtrb0kzelF6VGZVYVFXSFBtUlFiWV83X1N3R2trY1IxZEJmemJpZi12b2lEMnZBMG0ydmZiZkhLbzdRM19DMHRR?oc=5",
    "date": "2026-12-27T15:46:08.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Telstra outage: 4G and 5G mobile data restored in Australia",
+   "source": "KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTnZhc0JwVkpnX3JtNmN6QjB0VXlFVkctUlFEWVVwcm5mNkVZVTJjUTBlMXdWQVVpLUFqYTVnUmUtNlVWUi11bkh0a3h0aG1wb0J6VG9SWTI2OHJDb2VHMzZXVjJ3bDBpOGduMno4b0cxTk1mSWdRY0oyMmdKLWNrTE5fOWhyaWp0TGloWlcyTVczcHo1R3YtaXJQNm9aTEdPdzkteFBsUE5OVXZoTGplNnVNdU1iN0hzcGwtdQ?oc=5",
+   "date": "2026-12-26T14:26:35.000Z"
   },
   {
    "topic": "4G",
@@ -87,6 +87,20 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Nepal Telecom Steps Up Telecom Service Quality Improvement in Karnali and Sudurpashchim",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemYwRXlpQW9TcjR5R1UwZjN1OVdNY1ltcThqd0M5N1dPWnZlbFhnSWNTaU9jdk5iY2IzN3I1aTdTTjZabDF3RHpaYTBuVDVqdUthdDc5MXZ6b0hUTlFZMG8zdmdKM0F6X3dHNUxPZW91czR1dTZyQmZCcjB4YjEwVmJWY3d1SGpfNjl3eXNHaU9TUHYtRU9sS2t4TnBMOThSeXJfV0RzRkxDNmxYRmhLc0xHUVFSa1Q5cmNBUUxldGc2YklodUhsTzdn?oc=5",
+   "date": "2027-01-01T09:46:13.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "OPINION | The invisible bottleneck: Why India’s next telecom leap depends on smarter fibre, not just more spectrum",
+   "source": "The Week",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxjZHF3eUtCd0VuODE0Uzg3YVJhZDllc2d1U1Nva2dTMEU2S01yVHMxbllpUmJmRE84MGJFbWdCU0RnWk1qMXJqcU5iaVdtR0ROY3AycHYzLW9iS1M1alJCcXVQZG94SVU5MGk5STJKb1RVLWRlWWNEeXBZcDhYbkdjWGw5eWxYWEZqcjA2X1FnNXRNR1RKdkRLdWpyZFozUnZxMGhGc19hUWczWkRXcU1sLUZycnlqb2xnekdlUm1hS1M0MkhN0gHMAUFVX3lxTE9kX1p5alQ1T3p6bjI4dFp5SG8ySTF6OEtXZjlCRUJhZEJUUW9pWWZCemVlNXdUbm9qOXo0MGNzYThSOUpFTWVOekVhdzA0M2Fiek52bWtvMVFJMEJXQUxCRFNtekhlVDlhdWd1d2F3Mkw0d1pBRzNoZjZ5MHpGSk5EWjhxUFdJQy05Q0xZWDJrdi01X09VTFBoNXRZQVlHU3RqVHAwdDNNQjNJWDFIZThIT3VMZ05CcDJ3cF9Eczh3UVVSeE5UTWJkNXlsLQ?oc=5",
+   "date": "2027-01-01T05:16:18.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "PST aims to complete fibre network in Polaniec municipality in February",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDB3TkJRbUZhWVAycnlxNFRKSk1SV0xNSFc2dFZsYjhMaHRzUUQwTURDdXVJOTlHLVZFalNpQ2FnajhLR1V3MVI5aDVMNWRsMWsyaXNNT1VBUXhNNm9yem1zRzNTWGQ1ZXUyd2JuWk9aTnJ2Z3J6LW5DSGdhTFI3d1BrbGtwbkpOUjZNTGZESUZTRXdkdVI1OThfVEdPSl9GY1BtVldpM0dvdlhqM1NKd1RiYW8?oc=5",
@@ -114,20 +128,6 @@
    "date": "2026-12-31T07:06:01.000Z"
   },
   {
-   "topic": "Optical fibre",
-   "title": "Nepal’s Telecom Industry in 2026: Major Highlights, Challenges and AI Developments",
-   "source": "NepaliTelecom",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkJGVWhsdEdwa0dXWERkNGhCbWpES043TXNDMXA4UWo0WXNhWkE3T1Vfd0lnQkx1OF9EVVRaZl96cmljaUo2di1YOW44TGszX0pNZExLN0NlcmdSNHBDMDNQVjN6NnI4Tk1tWXNzeGZJRktLMkkyZEZka3dhamY3WGdjZkp5cG5fQ0EyUUNGQ29OZjNH?oc=5",
-   "date": "2026-12-31T04:01:13.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "FROM FIBER TO FUTURE-READY NETWORKS: INSIGHTS FROM TELECOM LEADERSHIP | CEO Insights - business",
-   "source": "Magzter",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGljajZaZ2ZJd1k2aWUya2wxazkzQWNLSXV6U3docGZwM2J2dUJDVFlKaDVCelE1OVRxbUVlYkRJYzJ6aEFOOU5TQ2JQMmd3Z2ZwZUhtdzY3TjBqd1lRWUNNa2M1elN0eDdnTjg1d0NGRnpPSlJUSXAtWm9ESnFrWTJaUGtEM2h0VzNvZTA2Zy1xSzY2VWR6OXd0WU9OeC1lZXF1TmNPLTZwcFEwT3lBWlZHLUw5YVQ0VUI3UkV6c3FCMFNFR2pj?oc=5",
-   "date": "2026-12-30T21:44:28.000Z"
-  },
-  {
    "topic": "DWDM",
    "title": "Tejas Networks Commissions 7 Tbps Long-Haul Optical Link for PowerTel",
    "source": "Machine Maker",
@@ -143,16 +143,16 @@
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks Deploys Multi-Terabit DWDM Link For PowerTel Data Center Connectivity",
-   "source": "Sahi",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjZENUlLNlQ3b3VENkhsdDQyRXZMM01aQjVqM05PTHduWjY3SjdGT1ZsMGd2TWRSdklKa09aWkJ4TTBvb0V1aWwtWHpZRnZfMGxaT3I2UnA4S19JWlRXTUVvSmNBMGxITWRBU1MyVTlKUnhsa2pIdmxXdVhpaTcyTXQ3Z21qejJDdzRBZkNMcnJlNGd3YWpxTVN4SlFsbWg5X2xBdUhnZl93cWpOa3Jn?oc=5",
-   "date": "2026-12-21T08:00:00.000Z"
+   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
+   "source": "PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPa2p3LTllREZ5WU53N1RISVluQXV0T1h4TEJWdHhBQkNsc2l0ZTJSSWtlTTRpT3lQYmhTaGkyMU11OWVtRHJfcS1LdF9qdUMwOU9Xam5DdS1jNzZCLXJUNzVPRU9xX0x2di1DOWdSdDdPcWNKTDVJajc5X2ljMTlCUDBxak55TnNsbC1ZMlBBSzVyTVdkdDk4NkVDN3hZS0NCRW1jYkh4YUNkV1BtTThOMzlYX3dLTFpXYzUwcUJEWDljZm1pejJVMjE5OHRzZTZQWGUwS0thRlJpM1JlZ0xsZTNpY1VSZ0hzNkg5NkRvUUkwaFkxY0syZHUyV2VEWHVMZjNCRlJ1azlxMzZpN1E?oc=5",
+   "date": "2026-12-21T08:52:54.000Z"
   },
   {
    "topic": "DWDM",
-   "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORW41MEtCMGJkUG56a3MydzNDQzZPSnUzWlcxUEc5aUpnVTFSNXlubi1uMDZLbU1nS0czcHYwSEFpQUF3eUs1RVdIX0pwWHhvb0tEeHlmcVJua3ItbFg0RmlqNkdPekFxa3ZoN1E2WENYMXdBZER0VlJXeElsa2w2NjRibVY1YnRSM1dfMnFCNmtUbDBJUFdlR2FLZW9BTXFsSjdMOWl2Q191NWFwVF9vZ1d0dnpBM3d0Y2JrTXdyYktfbS1OQlNDUGNDeWhpOEE4TEFERndNbmVOakNQMDBFQTNFcWotN2l5UkxIT0JkcWJ0c0d2RFpYZGZSTS03dUtUNGV0WGE0c04zcmJxNHBhZlNSc0ctbDR0bkFHY3p4d29zWExwbEU4YnR2VdIBsAJBVV95cUxOZUJiTE1hVkJRN0FqenpWWnhGeEJMY3AwbXJ5RkpFaVhmWEY2TkdsNGljVlgtdWdldUk4U2k0b0oyNE5uWnZibVdTeWk3U3pIeGxteFpndmVyX005TWw2N1hNc1gwUTFEVGFsd09QZzJ3akJZcWExZ0V4RjdoV2FrTE13aENkZnVidlZKUXYyREFKWmhzWk90LU4xa3VXVzNtMFQ0YmdJdUNQSWtZX3ZaanIzemhuSnhEYVFRSXdBbm5uYm95ZDNGUEZKZFFpQVJXcTVHVVVnMDRJNHZtRHpsWDE4dGt5REF0X0tZLTUzNExLYms4MVloUmpvdzlRaTFmaTNTZXdCcEZ1eEtqWUNPTzdESVVEc2JqQTNnWkNiUk9vODN2RGc0Y2hWSXEyNVc2?oc=5",
+   "title": "Tejas Networks Deploys Multi-Terabit DWDM Link For PowerTel Data Center Connectivity",
+   "source": "Sahi",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjZENUlLNlQ3b3VENkhsdDQyRXZMM01aQjVqM05PTHduWjY3SjdGT1ZsMGd2TWRSdklKa09aWkJ4TTBvb0V1aWwtWHpZRnZfMGxaT3I2UnA4S19JWlRXTUVvSmNBMGxITWRBU1MyVTlKUnhsa2pIdmxXdVhpaTcyTXQ3Z21qejJDdzRBZkNMcnJlNGd3YWpxTVN4SlFsbWg5X2xBdUhnZl93cWpOa3Jn?oc=5",
    "date": "2026-12-21T08:00:00.000Z"
   },
   {
@@ -161,6 +161,27 @@
    "source": "Kalkine India",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVdDeThwc01YSEM2cDVTV3N3RWRGSW0tMVVqSlhpMGZwNnpVOE5qTkFtWVpBYUh2blNScFJ3SHl6dDVOTHJpRGh6QWRxU3VGMG42WHJSUElXMjZqTkZhczlaU212WUozZWNPb3pZX3ZCQVU3OU9rOEFBaW9VMkJudWlvdlVsR1VGUDltSGlQOHl1T21uZUZmMVZVdDUyWUQtOTdVaVlNckpHQXI3Q1FNN1lPbnFabnVzcDhObkczbVJQZw?oc=5",
    "date": "2026-12-21T07:05:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Govt Notifies Telecommunications Rules 2026 to Simplify Regulatory Framework for TV, Radio Broadcasting",
+   "source": "Lokmat Times",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMTNMYnhzY2taUzc0a2VISkNMVVJSb0NRU3J0eEZicGxJUl9GTDRkRDBBdm5ocHZVd0FTREphM2tRUW1mdHRETE5qU1hzQTZNNXpNek1KV3BoZzluQU5uczBQRFJfNHNDS29LcVhJY2x6dklNcUsyQjBqdG94bUlKNGpmVmNMQXRyQjRYWU9PT3A5ZWtzTXFxY3Q1WXF6a2RNVHFyYk9wck5PUzB0UkxkY3R4Ykd5V2xDMThSVXhQWEpjamFKeWR2SlIxMlJ0UkIzZWRSaHJUT21SWGpfUkI0WVo3c9IB6AFBVV95cUxQSm5KRWl0WVYwMlp3dC1NZXgwMkdQcTJXbi03WVM3RHFUQ3I0aEdlT0VsTXBJUHp1Rl9lTTh3ZUxyRl9LWXRnN1VsTW9zRGk1NGRQM0QwRVVxczhETHVFWnJLUEUxeHJFaC1Dc3hRV0VZQmFhcV95dXdZUDFCTUNlWHFkejJjZlZUQU5Rckg0X1JNWWtwT3dUb0xRZzdRM2NERlJ4M0J5VFlqMjU3RHZ4a2JvaEJOYkxoVlZfUHVnOGFZTndTbFNYcVdaUFNaYmpxVUlaTzVQeF9TdUUxVEV0cDNJWF84Q3ZQ?oc=5",
+   "date": "2027-01-01T08:22:15.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "SKT CEO Jung Jae-heon: “Telecom Innovation ... Let’s Reap the Rewards of AI Commercialization”",
+   "source": "매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBISVhrVDlHM1VLWHRBUl9pSjlpcG5Kcnl3T1VuV3VpRXNWT0NSQnJTTFA1ZFc5OFh6RHBuSmpYV09UbHhRdURYSUxGMA?oc=5",
+   "date": "2027-01-01T05:42:27.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "[New Year's Address] SKT CEO Jung Jae-heon: “Innovation Across All Areas of Telecom... Full-Scale Expansion of AI Commercialization”",
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYUzdLWnJPaXBKZ2ltLVFtYzdUek5yczdqdkdqTXNfdUVobmc4SkduQkNsNkRES0R0VldPUW1oLXVYRGJIQnN6ejFRMFRWT29iMm9YWnE0LUI?oc=5",
+   "date": "2027-01-01T03:51:31.000Z"
   },
   {
    "topic": "Innovation",
@@ -210,27 +231,6 @@
    "source": "ET Telecom",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMFpjenR0eEI1X0g0MDRIaE9HUDFlQkxBcHA0cldJbEdDNlptTGFBalUyZ0lBTURIb0o1bkxHYUNxWlk2RThUNm5RR0hJNVVickRTVHl6T21PTHF1dWJoTHp0aXpwN2JSbzVFczVhTW5NQzBpVjZ6dHY1UkxtMWQxTDJjc05XelpocUMwOVZNT1d4dWF0TmIwZ2xpU1R5cWViUWhFOHJqeHV1R3N2YkR3bmQ3M2c3WmdIOTRxb1MtSE12UnhuY1E3dFdnSdIB0AFBVV95cUxNR01sZTM5QjhwcFhHQ0l2Y2tEMEJaMnV2dlNUb2cyTTB2OTFPLWJocVNCV0txeEhkczB4MVJfREZTRmMyU2NCN0FyOTdneHRKREtOM21qWFg0V2lSQUdIWEVMUkxQNDJueHhzVnhvdk84QUFQMFNzQTM0b2Z6NUVGcU55eU50cVhmUmRtOWd4RHd1cUdyaU1tT3BsWVc2UHhBbHhiOS1IQV9uVGlET3ZrTmJaYzV5QWdNLW5ZMTR6dG8yRG12NXJIMFRVaVVaRzds?oc=5",
    "date": "2026-12-31T05:17:50.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Nigeria's Telecoms Sector Records 14.61% Growth, ATCON Unveils 2027 Priorities",
-   "source": "Nigeria Communications Week",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdWVSWDFMMVktNGhKRloxUHdqSUhtMGtIMHY2UWVRaUNmQzI5Z2xPZm41OTh4QjhsbnNNR2pkeDdPS0pyZmJSeU1jNEpwZ25kREUtZS1VTC1hMm5VUDVXcUYtZUtaN0NBdE1XNDV4N2pJTlZXbUxvOHNGRFF5X0FFODlGVnR2Z2hRUXZqVDlvNXM0OUtQQmdiU3JYdjNqcWhVM0taZjAwQkdiQ2lHYzNBZXZXN2JtaWN2Q2oxLU5veFZSR2pV?oc=5",
-   "date": "2026-12-30T23:01:57.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Nigeria Records 167 Telecom Fibre Cuts Daily for Nine Months – ATCON",
-   "source": "Nigeria Communications Week",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVW9nM01FbFpTMW1TNmY3Y1NHV1RGTkRmOUo0Y1A4Y3FqTzQzeThRMTVlTXQtMnJneVlWaGNnekYwSXNmZERyZ1pKQXdTaDl2eDJtUklOQXYweEpZY3E2NU5OWVFJM01FX3c1UDNzZFo5X0sweTNNYVd4RHlyYVc5NFpSZkhzMDdZUnRNX21QUkhRelBJWno0d2kwMXRpeElkaUIwcUYwZ0ZKTXpwemVhMUcwUE1KMERWYXc?oc=5",
-   "date": "2026-12-30T23:01:57.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "FlexMobile joins Nigeria’s telecom market",
-   "source": "Vanguard News",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMHMxaHp5UDNDQzNKR0R4U1RUU3hLR0FBZUhyZ0l6dTZXQ25KWjktZmVpa183LXRFelJZRFhyWEtwc1NNdDRVaUhJMXVpSUxwbWMyaFhNTTFFZElZY05mQ1AtXzlJdzkwTWdZeHFGZXdmN2twVzFUaVhyanlEaGZjSUNhSdIBiAFBVV95cUxOeWlMS2dxWFhQVmNmOGplUDJreHhKSVdXc21OcUZuanVHdXBnRUNkWTFJamdVTFJpb2I1WnRwcm5Ec0lmTEZCc2tIVk9Ob0JLOFhpUXVBSGxpQlM1enVkUEFucWhJZkFIQnRFTmF4TjRKLUVlYm44RkYtUk5MazFNZkRhSGdjSDRw?oc=5",
-   "date": "2026-12-29T16:08:06.000Z"
   }
  ]
 }
