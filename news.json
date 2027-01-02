@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:22:32.139Z",
+ "updated": "2027-01-02T00:58:30.698Z",
  "items": [
   {
    "topic": "5G",
@@ -14,13 +14,6 @@
    "source": "India's News.Net",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNGdOc0JsQXFhY0xRZklWejMzWjBLcjk4U0FUWWxzTjJ0M09WUFRPbEVQM1N3M3ItUWZUX2RZM1NFVXRsTXBUY2ZBekROUEppbjFwMWcyRHF5V0NXOFhzcE1QNURCOWNPQlJ2UGh0UkJoenZ2bEppUGUxeW5LOGlsS083MnZaTnU0Wkk1b3NhRXh2S3haRzVLNmkxTmtTOVV4ZkdoQWhybHNETEN3bEJfdi1xTEV2azlXLUw2c1I5N01CamowNm9US2NVeWN3N004S3lYUzBFZURmQQ?oc=5",
    "date": "2026-12-29T18:24:00.000Z"
-  },
-  {
-   "topic": "5G",
-   "title": "D-Link Adds Two 5G and 4G Mobile Hotspots",
-   "source": "JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XdWZ3WUlQTk5UbkJYTVNTbXpLNHhaOVhQbEY4NklRZFFFeEVMNGs0cFF2YlBVc0xURWZXdVdPcXktRks5ZHN0YTVUUC1ZUFdDWlcwNUtVWTBCc2VMRHpSeWJKMFNvN19fQVdKNTFUNk5kN1pIRHNYTkZyd1g?oc=5",
-   "date": "2026-12-29T07:12:06.000Z"
   },
   {
    "topic": "5G",
@@ -42,6 +35,13 @@
    "source": "shattered.io",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGY4NmRnUVYyMmxvcDVyQXlPNWRpeXNwVFNMSnJ2V0J0Vl93RDBxTUU3MTNlQ3QwRmtwN2Y1TjlnaHVoQi1HT2VMeV9GLUtrb0kzelF6VGZVYVFXSFBtUlFiWV83X1N3R2trY1IxZEJmemJpZi12b2lEMnZBMG0ydmZiZkhLbzdRM19DMHRR?oc=5",
    "date": "2026-12-27T15:46:08.000Z"
+  },
+  {
+   "topic": "5G",
+   "title": "Telstra Restores Mobile Data Services in NSW and ACT",
+   "source": "Oz Arab Media",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VMEZSUEZmMHQyMW14aTNXX01QcVV0TzdsT3padWJqX3pHNElzd2FzVTF0T2EwcmVpOHlOVk1wSmNKYUxGNTFqamZ2OHBTOWR4RFcyZ29Wd053VHQ3Q1cyMnYzYm4xeDVodUdEdmR3NWZQLTNHZE1iQTgwRFZ6MkE?oc=5",
+   "date": "2026-12-26T11:31:02.000Z"
   },
   {
    "topic": "4G",
@@ -87,17 +87,17 @@
   },
   {
    "topic": "Optical fibre",
+   "title": "Nepal Telecom Steps Up Telecom Service Quality Improvement in Karnali and Sudurpashchim",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemYwRXlpQW9TcjR5R1UwZjN1OVdNY1ltcThqd0M5N1dPWnZlbFhnSWNTaU9jdk5iY2IzN3I1aTdTTjZabDF3RHpaYTBuVDVqdUthdDc5MXZ6b0hUTlFZMG8zdmdKM0F6X3dHNUxPZW91czR1dTZyQmZCcjB4YjEwVmJWY3d1SGpfNjl3eXNHaU9TUHYtRU9sS2t4TnBMOThSeXJfV0RzRkxDNmxYRmhLc0xHUVFSa1Q5cmNBUUxldGc2YklodUhsTzdn?oc=5",
+   "date": "2027-01-01T09:46:13.000Z"
+  },
+  {
+   "topic": "Optical fibre",
    "title": "OPINION | The invisible bottleneck: Why India’s next telecom leap depends on smarter fibre, not just more spectrum",
    "source": "The Week",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbmxjZHF3eUtCd0VuODE0Uzg3YVJhZDllc2d1U1Nva2dTMEU2S01yVHMxbllpUmJmRE84MGJFbWdCU0RnWk1qMXJqcU5iaVdtR0ROY3AycHYzLW9iS1M1alJCcXVQZG94SVU5MGk5STJKb1RVLWRlWWNEeXBZcDhYbkdjWGw5eWxYWEZqcjA2X1FnNXRNR1RKdkRLdWpyZFozUnZxMGhGc19hUWczWkRXcU1sLUZycnlqb2xnekdlUm1hS1M0MkhN0gHMAUFVX3lxTE9kX1p5alQ1T3p6bjI4dFp5SG8ySTF6OEtXZjlCRUJhZEJUUW9pWWZCemVlNXdUbm9qOXo0MGNzYThSOUpFTWVOekVhdzA0M2Fiek52bWtvMVFJMEJXQUxCRFNtekhlVDlhdWd1d2F3Mkw0d1pBRzNoZjZ5MHpGSk5EWjhxUFdJQy05Q0xZWDJrdi01X09VTFBoNXRZQVlHU3RqVHAwdDNNQjNJWDFIZThIT3VMZ05CcDJ3cF9Eczh3UVVSeE5UTWJkNXlsLQ?oc=5",
    "date": "2027-01-01T05:16:18.000Z"
-  },
-  {
-   "topic": "Optical fibre",
-   "title": "Telecom Operators, Software Practitioners Seek Policy Support For Infrastructure, Local Innovations",
-   "source": "LEADERSHIP Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFVUNGtJRE9Yb2ZLc1V5bzVvUWNVLW9iajlOQmNEV1U0dzY4azFLQVk4RjJZTGRMR25GeFA1STVrMXlkRFd6bUw0MGY0T0ZRN1l4NWhZY0pTVlA1Vk9uN2VDNVplcmozbFpyNWpJUUFweUpidzBEcFRJWnAxY0FPZ1lHMXJNVVJTOXRQZVZnUndndngtVUdBMGk1bWY5SFVDUFByX2FRQUpYLTBoT1hWNGVzdlhacGFZZU1IOQ?oc=5",
-   "date": "2026-12-31T17:45:52.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -151,8 +151,8 @@
   {
    "topic": "DWDM",
    "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
-   "source": "Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORW41MEtCMGJkUG56a3MydzNDQzZPSnUzWlcxUEc5aUpnVTFSNXlubi1uMDZLbU1nS0czcHYwSEFpQUF3eUs1RVdIX0pwWHhvb0tEeHlmcVJua3ItbFg0RmlqNkdPekFxa3ZoN1E2WENYMXdBZER0VlJXeElsa2w2NjRibVY1YnRSM1dfMnFCNmtUbDBJUFdlR2FLZW9BTXFsSjdMOWl2Q191NWFwVF9vZ1d0dnpBM3d0Y2JrTXdyYktfbS1OQlNDUGNDeWhpOEE4TEFERndNbmVOakNQMDBFQTNFcWotN2l5UkxIT0JkcWJ0c0d2RFpYZGZSTS03dUtUNGV0WGE0c04zcmJxNHBhZlNSc0ctbDR0bkFHY3p4d29zWExwbEU4YnR2VdIBsAJBVV95cUxOZUJiTE1hVkJRN0FqenpWWnhGeEJMY3AwbXJ5RkpFaVhmWEY2TkdsNGljVlgtdWdldUk4U2k0b0oyNE5uWnZibVdTeWk3U3pIeGxteFpndmVyX005TWw2N1hNc1gwUTFEVGFsd09QZzJ3akJZcWExZ0V4RjdoV2FrTE13aENkZnVidlZKUXYyREFKWmhzWk90LU4xa3VXVzNtMFQ0YmdJdUNQSWtZX3ZaanIzemhuSnhEYVFRSXdBbm5uYm95ZDNGUEZKZFFpQVJXcTVHVVVnMDRJNHZtRHpsWDE4dGt5REF0X0tZLTUzNExLYms4MVloUmpvdzlRaTFmaTNTZXdCcEZ1eEtqWUNPTzdESVVEc2JqQTNnWkNiUk9vODN2RGc0Y2hWSXEyNVc2?oc=5",
+   "source": "The Tribune",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjdWNUR3MnFvY2FQbnVWTmpzajNSZnQtTXRIWE1MVzgyUzJjU1h3RWhvc1FVV01sNURPVFZ4MGNrWktpNjJXNlJoQjBSb2UtV2FCcXNQX0tISEM4emhEX3dmTnZlbEtsRmgza0RkQWY3ZDN6ZzkzV1dlY3J2c0VPdmwwd3ZvWXg5VGxoM3NTVmpyamR3akp3cV9EbzhLc0pDcnF3OGZYMUpsbW5RU3MtYUx1VEJxV2V3T0l4b3ZEVS0xWFRySzBvOElfT3lHYWFmQXUzT3Iwcl9zaG5iTnhsbUNjTjBWY1M2T3NfRXM4OVlUMC1xbDlka2hn0gH-AUFVX3lxTE5GQWR1bjUzV1RaM0dzNGlXcGZlYjVuS0ViLURCMEJiaUhEWm5ReUhsU1JabjQzcWNENV9ZemhScHJjbDJwdlFqWkNVeXhoTjBmdndkRGNhLTN2Q1ZwYk41NmI5a0dfaG4wbmUwVWhkT2plcUVPRDREZUVZZkhUT2tXdzVBVEZseVoycGdRTDdhTnFiVi1fNms1QWZ4QktOaGl6Q2pBYVAyZldnOXdIb0hPRFpGX0FnWlU1eW9LU05yN2U4SjFreEpVMGdvMnJ6MTR1X0xQdUw3WmJ3XzBDcENRT3g3QnN4cWVCWU9PRnVCaFdzTXhTLU10MzdhUGhR?oc=5",
    "date": "2026-12-21T08:00:00.000Z"
   },
   {
@@ -161,6 +161,13 @@
    "source": "Kalkine India",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVdDeThwc01YSEM2cDVTV3N3RWRGSW0tMVVqSlhpMGZwNnpVOE5qTkFtWVpBYUh2blNScFJ3SHl6dDVOTHJpRGh6QWRxU3VGMG42WHJSUElXMjZqTkZhczlaU212WUozZWNPb3pZX3ZCQVU3OU9rOEFBaW9VMkJudWlvdlVsR1VGUDltSGlQOHl1T21uZUZmMVZVdDUyWUQtOTdVaVlNckpHQXI3Q1FNN1lPbnFabnVzcDhObkczbVJQZw?oc=5",
    "date": "2026-12-21T07:05:00.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "India joins 24 countries in global initiative on 6G technology",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
+   "date": "2027-01-01T22:41:08.000Z"
   },
   {
    "topic": "Innovation",
@@ -224,13 +231,6 @@
    "source": "SatellitePro ME",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
    "date": "2026-12-31T14:50:34.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "Telecom operators to prioritise improved service quality, lower operating costs in 2027",
-   "source": "Nairametrics",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEZZTE0zNnE4MVNrdkc4UzRmLXlNbHJ0aDRTWmlJX2ZiOUFZWVlQajJudWlfS1AtWXVsZmJsZ25lX2NaRS0yc1FVR3Fhdkp2bDFjUVlsWDRjYWZoZzc0eHN4Y2pxRXhpVlVzS3ozaFRKdklTOHE2OGNncGFYV00yTjZIRlV3Z00tWHBBeDAzeUtReWhmcmtsQWVBMTBtQ1k2R1ZWdGN5eld0ZmV4NG5QWGhlOXhRMnRjWUY3Uk5GWW8?oc=5",
-   "date": "2026-12-31T06:19:43.000Z"
   }
  ]
 }
