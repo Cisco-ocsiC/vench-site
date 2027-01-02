@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:56:00.368Z",
+ "updated": "2027-01-02T19:47:21.635Z",
  "items": [
   {
    "topic": "5G",
@@ -45,10 +45,10 @@
   },
   {
    "topic": "4G",
-   "title": "5G Not Showing on Phone? 7 Settings to Check",
+   "title": "5G Not Showing? 7 Phone Settings to Check First",
    "source": "shattered.io",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObFJyaXNJMzdKMEEyLVlwMGQxTERGbEpXM1VGLUxxal9jX2hDWjhYSXNFWXdodkhCcWtMVjJZUDhNUF9ITzltM1FsVExSLUUtX1E0enVEYTZXTXdjbkFkWl9IZjRMdm9HWDAxaUN0N2swRG0zLUVVNDJpZWI1M21jX1JFWQ?oc=5",
-   "date": "2027-01-02T13:40:48.000Z"
+   "date": "2027-01-02T13:53:05.000Z"
   },
   {
    "topic": "4G",
@@ -73,10 +73,10 @@
   },
   {
    "topic": "4G",
-   "title": "Samsung Galaxy mobile data not working after update: 7 fixes before you reset network settings",
-   "source": "Sam Lover",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajd6OU1oOXZyUzlNOFhPSjdxdGZlQUFwaFotVm54ajFpSzFuS0xGUzFuRFM3NmJ4TEVHeGs2TFhqanl2dS1aTE1MdjYwVkVZQVA4andrc0c0N1hxVlNKZldnXzJEREtiREczOV94cTQ5cFQ5eWlDVDZCeDYweHVTR3VpaXpmTUNLaWhjUQ?oc=5",
-   "date": "2026-12-31T02:35:54.000Z"
+   "title": "Galaxy A17 5G vs A17 4G: One Chip, Big Differences",
+   "source": "Memeburn",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CYVMweld5aVEyeG1uWklyZzJGWU5CemtkVzF3MGVGZ3kwM1dqa1pEZXBKUTFJdW9ENXFxRFdWaFhDWGhhbVZ1Rk5HbHhWU0dMMl9FMEQtc04?oc=5",
+   "date": "2026-12-31T08:35:05.000Z"
   },
   {
    "topic": "4G",
@@ -101,13 +101,6 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "Telecom Operators, Software Practitioners Seek Policy Support For Infrastructure, Local Innovations",
-   "source": "LEADERSHIP Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVFVUNGtJRE9Yb2ZLc1V5bzVvUWNVLW9iajlOQmNEV1U0dzY4azFLQVk4RjJZTGRMR25GeFA1STVrMXlkRFd6bUw0MGY0T0ZRN1l4NWhZY0pTVlA1Vk9uN2VDNVplcmozbFpyNWpJUUFweUpidzBEcFRJWnAxY0FPZ1lHMXJNVVJTOXRQZVZnUndndngtVUdBMGk1bWY5SFVDUFByX2FRQUpYLTBoT1hWNGVzdlhacGFZZU1IOQ?oc=5",
-   "date": "2026-12-31T17:45:52.000Z"
-  },
-  {
-   "topic": "Optical fibre",
    "title": "PST aims to complete fibre network in Polaniec municipality in February",
    "source": "Telecompaper",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDB3TkJRbUZhWVAycnlxNFRKSk1SV0xNSFc2dFZsYjhMaHRzUUQwTURDdXVJOTlHLVZFalNpQ2FnajhLR1V3MVI5aDVMNWRsMWsyaXNNT1VBUXhNNm9yem1zRzNTWGQ1ZXUyd2JuWk9aTnJ2Z3J6LW5DSGdhTFI3d1BrbGtwbkpOUjZNTGZESUZTRXdkdVI1OThfVEdPSl9GY1BtVldpM0dvdlhqM1NKd1RiYW8?oc=5",
@@ -126,6 +119,13 @@
    "source": "MobiGyaan",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NaW5XRzJxbjNYbEtMbmg4SW1HeFhLSXU2TjZ4SVdHUGpQTXJFc0pELXkzX1BYTl9aSHFySUdNaUl4Y2xicVliZWg5blR6NmZNM3hMSDgxbUpTd1djN3d0ZENpWkY2cTIyQTlMbXhtNA?oc=5",
    "date": "2026-12-31T08:44:22.000Z"
+  },
+  {
+   "topic": "Optical fibre",
+   "title": "Nepal’s Telecom Industry in 2026: Major Highlights, Challenges and AI Developments",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkJGVWhsdEdwa0dXWERkNGhCbWpES043TXNDMXA4UWo0WXNhWkE3T1Vfd0lnQkx1OF9EVVRaZl96cmljaUo2di1YOW44TGszX0pNZExLN0NlcmdSNHBDMDNQVjN6NnI4Tk1tWXNzeGZJRktLMkkyZEZka3dhamY3WGdjZkp5cG5fQ0EyUUNGQ29OZjNH?oc=5",
+   "date": "2026-12-31T04:01:13.000Z"
   },
   {
    "topic": "DWDM",
@@ -192,13 +192,6 @@
   },
   {
    "topic": "Innovation",
-   "title": "Verizon Unveils Concept for AI Agent Telecom Plans",
-   "source": "BizCrush",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVaWI5Y2pEYmxHMEEyZ2h1M2tRRFhGTzZVS3AweVk3RFRoTkJRMWE3cHpnOTJSUWNnbmZnZ1FxYzQyaHJ2cjdqUHhYQ3pJSXVGd1FVMDJkT2tUTkU?oc=5",
-   "date": "2027-01-01T02:38:56.000Z"
-  },
-  {
-   "topic": "Innovation",
    "title": "[New Year's Message] SKT CEO Jung Jaeheon: \"We will turn telecom innovation and AI commercialization into tangible results\"",
    "source": "아시아경제",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxYllxVGlCTGtWOHFCVUx1VlJDRFRzMGF0dTdSRTlFcmxmdnZ2S19EU0Zpejlqa2FFR1Y0c1pXQlFVU093MjFGYjdTOUwwZTVDZmZaNE1mbnNCb0I1SUJvaFI5Y0s?oc=5",
@@ -213,6 +206,13 @@
   },
   {
    "topic": "Innovation",
+   "title": "Côte d’Ivoire promotes four telecommunications and digital sector officials to commander rank",
+   "source": "Tech Review Africa",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEpmdmJmYUZ2ZVViOGhmOU1JZG5wU1RaWjJ1Mi11TTZaeks4dkk1MDZ6b2NCcDRzaG1aNFV3YlVSaHBFQ3labTRIMzVoVDJOYUdZU2J3eHA3N20wNm5TVU9FblJIeFJwOVBUR2lXYzVvSFg4dEY5X3VmWVhnOXFBdENmRGFFSkQzSWRkd2xrWnlabVhRbjdfbi1rZXBseElfcWJnTC1rTXkwcm04dVFFWkJzT1k4TnVRR3JTTU1DSG1SeUNDSEg3TlVn?oc=5",
+   "date": "2026-12-31T16:54:44.000Z"
+  },
+  {
+   "topic": "Innovation",
    "title": "Etisalat UAE and Ericsson extend MoU to prepare for 6G network evolution",
    "source": "SatellitePro ME",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
@@ -220,10 +220,10 @@
   },
   {
    "topic": "Innovation",
-   "title": "Nigeria records 44,678 fibre cuts in nine months, says ATCON",
-   "source": "Business Hallmark",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPel9oWS1IUTBxXzhaRzlZalhrazJ6VlA3eUMzYmc5ZTd5cWdjWjJPUllaaE90NjJIQnN2b2JaQU16TFdWRWF0ZHRwMF9Rb3BCMkl3cnphdGoydHNNb0VVSzE2b0JKZXBCUnZzOWZqVngwRFZSdUdsT2VxelVXNjZVamRtVE5wVmxsY2FXVNIBjAFBVV95cUxPel9oWS1IUTBxXzhaRzlZalhrazJ6VlA3eUMzYmc5ZTd5cWdjWjJPUllaaE90NjJIQnN2b2JaQU16TFdWRWF0ZHRwMF9Rb3BCMkl3cnphdGoydHNNb0VVSzE2b0JKZXBCUnZzOWZqVngwRFZSdUdsT2VxelVXNjZVamRtVE5wVmxsY2FXVA?oc=5",
-   "date": "2026-12-31T13:44:57.000Z"
+   "title": "AI, 6G and chips: Hong Kong institutions pitch plans for university town sites",
+   "source": "South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT1BRcDJJR1JOdDgydm56dUZOWEQwQ01VbDNsTWRSNHJBdjRVMkc0MFVUNlFhRlBVWTZLSWpCWll0TnlEZzFaaHY3cU1Ib1E3cFUwd3VjRWxlOXd3NFpuRVFFRjVpSXhVbUUxbWs0YmNBdXI3SEhWVmg0S1lCeGVoNlZ0a19WQ1RTX0ptY2pPc1YtMTMxN0hNMXhZQzV4SWxoMl80d21yUTdLRTFQT05CSnFmUjJCQ2hyWVlRNEtDNWxQOHlIczY0akpQdUhXbmFsWFYyWlZn0gHWAUFVX3lxTE1KVjBSZGo4MTE5bGlRLThIbGNoVW9DUm1rc0NwWVlJVE9hY3cyZ01vMXcxS1VRUW9vXzlrVjQ4TmVCYk1uRUl6LVczeDM2Z0lWSVRIQmhWT2QzU0EzSDVvZ29GWlJ1cTdnLVVEMXE4Y25za211dG5HbFlDelFpeHVxVXZPYXBIOWcxVHplOUhoOEtaNjRUU2ZyN2IzWVZBc0JsSDBzX1VlMkNuMGNhMF8xWDc4d19vRi0tVFQ5SFdjN0xnUEtFMER2M184N1BNb0JLUk5Fbnc?oc=5",
+   "date": "2026-12-31T08:07:49.000Z"
   },
   {
    "topic": "Innovation",
