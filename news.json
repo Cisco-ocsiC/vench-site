@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:58:30.698Z",
+ "updated": "2027-01-02T07:29:55.886Z",
  "items": [
   {
    "topic": "5G",
@@ -73,17 +73,17 @@
   },
   {
    "topic": "4G",
-   "title": "Nothing Phone battery drain: how to run Carl Pei's 4G test",
-   "source": "Techish Kenya",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yUUFqQ0xEZXh6a0ROQmx6UzhjR3FNMXRmbXdkUXA5STE1VGltRjVrcUhyeWNOTTExSHdJRWFBVDlaWmVNMHNOTDlvamJGUGI3SDFuS0RGSEdQcHFkX1E1M21aZFM4c2NWcktQbmxpUlg2YTA?oc=5",
-   "date": "2026-12-30T19:15:00.000Z"
-  },
-  {
-   "topic": "4G",
    "title": "How to Confirm 5G Support on Your Mobile Phone",
    "source": "TechJuice",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zLUYzTHQxXzNXWnhhY3h0NmRNMkRTNXVPUGFxbWtubTdIcmt6bXRZdWwtUTByVVhjVndtbHpFZ1Y0VDh2bGIyT2dPblFqZkM5WEtJYTRiWGVESXVBMC1QRzQ0bHk0RU5xREVnM2M0eUZBa3BwdWFBU0w1NkY?oc=5",
    "date": "2026-12-30T15:32:59.000Z"
+  },
+  {
+   "topic": "4G",
+   "title": "List of 69 Telecom Startups in Ghana & Market Trends (Dec 2026)",
+   "source": "Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZTdnTW5tTVpJTVhTMERHWDBkZmsxNGxzeFR4RllsQlhrMm1CWFJSckdESzZPa2ZJczhCRmlER3JrMmxYN2ZFX2lJRl96RExKTXlWSUlUand1VTNfaG5faEpmcmIteWpHZDdrSzV4T2pYXzVnZW1pMFVQTklIR29Rbm9ITlkzbjVGV0JTR3VfTzcxbUlvX3RJZndYLXFRVi1hYWc?oc=5",
+   "date": "2026-12-30T11:50:17.000Z"
   },
   {
    "topic": "Optical fibre",
@@ -122,10 +122,17 @@
   },
   {
    "topic": "Optical fibre",
-   "title": "India Expands 5G Network to 99.9% of Districts, Telecom Infrastructure Sees Major Growth in 2026",
-   "source": "Bold News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkFjZWxlUllUR2FzelNLVmNkRXluNVRoc1puSm9SMnZOejNNeDRfTlpUX1VVUS1EZHh4VWU3cTBRUmNkdUVPUXZRckFDbFg0QllnOEN0SUxfOHMyZnQyQlJZNDhPNDRWNGZQakd4RkNJdE5sdm5pXy1Ia1dBMzEyY3Y3M2FQWkZrRnc4UUlTSW5MTnBRRmowVUd2cDljRzNrbWplT1BkamtrU0NMWVd3eUVrZ2FZMGRkdC1WS1BpVQ?oc=5",
-   "date": "2026-12-31T07:06:01.000Z"
+   "title": "Nepal’s Telecom Industry in 2026: Major Highlights, Challenges and AI Developments",
+   "source": "NepaliTelecom",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkJGVWhsdEdwa0dXWERkNGhCbWpES043TXNDMXA4UWo0WXNhWkE3T1Vfd0lnQkx1OF9EVVRaZl96cmljaUo2di1YOW44TGszX0pNZExLN0NlcmdSNHBDMDNQVjN6NnI4Tk1tWXNzeGZJRktLMkkyZEZka3dhamY3WGdjZkp5cG5fQ0EyUUNGQ29OZjNH?oc=5",
+   "date": "2026-12-31T04:01:13.000Z"
+  },
+  {
+   "topic": "DWDM",
+   "title": "Tejas supplies 7 Gbps data centre link for telecoms arm of state-controlled power firm",
+   "source": "Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWEhBRFJ0ZW4tdEhDOUlwY2I5dElJenpmelp1V096eEFOaUdBU3FrRUNSNk1LSXZKbTJaSnMySmgzVExjOWlnQzZvd0laQ2R3SEZiN1FpdUdScFAwdjR0TFNLaFdDV0hiLUFrRlJsbDJmSGkwYzlzdG5hS3JURDJDV1dndEs3THpsMGNjcG1sTnZWMk85VjZuR0traWFwcVlJZk1JWFZNQlMwT29kU2tXcmRvaGdUTFVKd3d0RXNmLUtiOS00Tm41cg?oc=5",
+   "date": "2026-12-30T08:00:00.000Z"
   },
   {
    "topic": "DWDM",
@@ -151,8 +158,8 @@
   {
    "topic": "DWDM",
    "title": "Tejas Networks successfully delivers a multi-terabit, long-haul DWDM link to PowerTel for Data Center Interconnectivity (DCI)",
-   "source": "The Tribune",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWjdWNUR3MnFvY2FQbnVWTmpzajNSZnQtTXRIWE1MVzgyUzJjU1h3RWhvc1FVV01sNURPVFZ4MGNrWktpNjJXNlJoQjBSb2UtV2FCcXNQX0tISEM4emhEX3dmTnZlbEtsRmgza0RkQWY3ZDN6ZzkzV1dlY3J2c0VPdmwwd3ZvWXg5VGxoM3NTVmpyamR3akp3cV9EbzhLc0pDcnF3OGZYMUpsbW5RU3MtYUx1VEJxV2V3T0l4b3ZEVS0xWFRySzBvOElfT3lHYWFmQXUzT3Iwcl9zaG5iTnhsbUNjTjBWY1M2T3NfRXM4OVlUMC1xbDlka2hn0gH-AUFVX3lxTE5GQWR1bjUzV1RaM0dzNGlXcGZlYjVuS0ViLURCMEJiaUhEWm5ReUhsU1JabjQzcWNENV9ZemhScHJjbDJwdlFqWkNVeXhoTjBmdndkRGNhLTN2Q1ZwYk41NmI5a0dfaG4wbmUwVWhkT2plcUVPRDREZUVZZkhUT2tXdzVBVEZseVoycGdRTDdhTnFiVi1fNms1QWZ4QktOaGl6Q2pBYVAyZldnOXdIb0hPRFpGX0FnWlU1eW9LU05yN2U4SjFreEpVMGdvMnJ6MTR1X0xQdUw3WmJ3XzBDcENRT3g3QnN4cWVCWU9PRnVCaFdzTXhTLU10MzdhUGhR?oc=5",
+   "source": "Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORW41MEtCMGJkUG56a3MydzNDQzZPSnUzWlcxUEc5aUpnVTFSNXlubi1uMDZLbU1nS0czcHYwSEFpQUF3eUs1RVdIX0pwWHhvb0tEeHlmcVJua3ItbFg0RmlqNkdPekFxa3ZoN1E2WENYMXdBZER0VlJXeElsa2w2NjRibVY1YnRSM1dfMnFCNmtUbDBJUFdlR2FLZW9BTXFsSjdMOWl2Q191NWFwVF9vZ1d0dnpBM3d0Y2JrTXdyYktfbS1OQlNDUGNDeWhpOEE4TEFERndNbmVOakNQMDBFQTNFcWotN2l5UkxIT0JkcWJ0c0d2RFpYZGZSTS03dUtUNGV0WGE0c04zcmJxNHBhZlNSc0ctbDR0bkFHY3p4d29zWExwbEU4YnR2VdIBsAJBVV95cUxOZUJiTE1hVkJRN0FqenpWWnhGeEJMY3AwbXJ5RkpFaVhmWEY2TkdsNGljVlgtdWdldUk4U2k0b0oyNE5uWnZibVdTeWk3U3pIeGxteFpndmVyX005TWw2N1hNc1gwUTFEVGFsd09QZzJ3akJZcWExZ0V4RjdoV2FrTE13aENkZnVidlZKUXYyREFKWmhzWk90LU4xa3VXVzNtMFQ0YmdJdUNQSWtZX3ZaanIzemhuSnhEYVFRSXdBbm5uYm95ZDNGUEZKZFFpQVJXcTVHVVVnMDRJNHZtRHpsWDE4dGt5REF0X0tZLTUzNExLYms4MVloUmpvdzlRaTFmaTNTZXdCcEZ1eEtqWUNPTzdESVVEc2JqQTNnWkNiUk9vODN2RGc0Y2hWSXEyNVc2?oc=5",
    "date": "2026-12-21T08:00:00.000Z"
   },
   {
@@ -168,13 +175,6 @@
    "source": "News On AIR",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5",
    "date": "2027-01-01T22:41:08.000Z"
-  },
-  {
-   "topic": "Innovation",
-   "title": "MobiFone's profits set a historic high in 2026, ranking 2nd in the entire telecommunications industry",
-   "source": "Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNmFITjRsZnhSZkxIZ2wwQThOWDdaOXEtVDAtYm5jSUFEN0JKS3hMTEVTekkxVHRlMnNiWDVtdm4wdTJoMk5relRZMEpJaXhlbG9BLXBOWG80MHBVaHdQekN1YU1lYWtxWTM2MHlUNkhCWmtfRi1YS3REUFNJVmlOSktkRFh4OHBWdFBySlhOb3pOa1Z2SnVTMW9xUHl4MHFUWHpSNVF0WElIR3lPV0E2bE1kby1pV0MySkdrMExrRUpUbVRqaXg2Ty1ZN1gyN0VWNGpSZ2pjUWFwdw?oc=5",
-   "date": "2027-01-01T13:35:48.000Z"
   },
   {
    "topic": "Innovation",
@@ -201,7 +201,7 @@
    "topic": "Innovation",
    "title": "[New Year's Message] SKT CEO Jung Jaeheon: \"We will turn telecom innovation and AI commercialization into tangible results\"",
    "source": "아시아경제",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9odGtYY3FRSFYzRWdPMkh3dWx1ejBQR2Q4LWZZU1ptVXNfMHRqZjFfUXhwOWFtMGloYjFCTnZ2YWw4X2JvUUxSWDVCSG50VDE4SDdYQUZfM0dUcGVFWVliNGROQnZkd3Zx?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxYllxVGlCTGtWOHFCVUx1VlJDRFRzMGF0dTdSRTlFcmxmdnZ2S19EU0Zpejlqa2FFR1Y0c1pXQlFVU093MjFGYjdTOUwwZTVDZmZaNE1mbnNCb0I1SUJvaFI5Y0s?oc=5",
    "date": "2027-01-01T02:15:09.000Z"
   },
   {
@@ -231,6 +231,13 @@
    "source": "SatellitePro ME",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnRlczdvbHVaeFJkRlRXTXJsU29iaFJFc3A4cTExMTBfMnpKVjc3dzRmSXB5bTNicHpIZzFhdmhaREpJa3pkX3pFWU5pN2lhUnBfaGZxMFNCLTVRcGtrVFNzcDNBM0xIZlhHV2pYRkFILXFGZGF2MmxyTzBsaW9ScXBGUE9scHM1NTBuODhoVVdjcFR4Y041V002RVJ5TTNxOTlWdTRKc24?oc=5",
    "date": "2026-12-31T14:50:34.000Z"
+  },
+  {
+   "topic": "Innovation",
+   "title": "Telecom operators to prioritise improved service quality, lower operating costs in 2027",
+   "source": "Nairametrics",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEZZTE0zNnE4MVNrdkc4UzRmLXlNbHJ0aDRTWmlJX2ZiOUFZWVlQajJudWlfS1AtWXVsZmJsZ25lX2NaRS0yc1FVR3Fhdkp2bDFjUVlsWDRjYWZoZzc0eHN4Y2pxRXhpVlVzS3ozaFRKdklTOHE2OGNncGFYV00yTjZIRlV3Z00tWHBBeDAzeUtReWhmcmtsQWVBMTBtQ1k2R1ZWdGN5eld0ZmV4NG5QWGhlOXhRMnRjWUY3Uk5GWW8?oc=5",
+   "date": "2026-12-31T06:19:43.000Z"
   }
  ]
 }
